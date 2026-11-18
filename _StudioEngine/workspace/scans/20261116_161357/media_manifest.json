@@ -1,0 +1,51 @@
+{
+  "created_at": "2026-11-16T16:13:59",
+  "source_root": "C:\\davinci ai\\_FRAME_TEST",
+  "assets": [
+    {
+      "asset_id": "A0001",
+      "filename": "IMG_2828 - Copy.MOV",
+      "path": "C:\\davinci ai\\_FRAME_TEST\\IMG_2828 - Copy.MOV",
+      "type": "video",
+      "extension": ".mov",
+      "size_bytes": 5575545,
+      "modified": "2026-08-17T23:51:29",
+      "duration_s": 4.8,
+      "video_codec": "hevc",
+      "audio_codec": "aac",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "pixel_format": "yuv420p10le",
+      "color_primaries": "bt2020",
+      "color_transfer": "arib-std-b67",
+      "color_space": "bt2020nc",
+      "bit_depth": null,
+      "audio_channels": 2,
+      "sample_rate": "48000",
+      "has_audio": true,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "rotation": 0,
+      "scene_count": 1
+    },
+    {
+      "asset_id": "A0002",
+      "filename": "IMG_2835 - Copy.HEIC",
+      "path": "C:\\davinci ai\\_FRAME_TEST\\IMG_2835 - Copy.HEIC",
+      "type": "photo",
+      "extension": ".heic",
+      "size_bytes": 2093222,
+      "modified": "2026-08-18T00:01:41",
+      "width": 4032,
+      "height": 3024,
+      "format": "HEIF",
+      "mode": "RGB",
+      "camera_make": "Apple",
+      "camera_model": "iPhone 13 mini",
+      "date_taken": "2026:08:18 00:01:41",
+      "orientation_applied": true,
+      "thumbnail": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\workspace\\scans\\20261116_161357\\thumbnails\\0002_IMG_2835 - Copy.jpg"
+    }
+  ],
+  "asset_count": 2
+}

@@ -1,0 +1,370 @@
+## new rc=0
+{
+  "created": true,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}
+
+
+## title rc=0
+{
+  "added": "text",
+  "clipId": "clip_608bec39",
+  "trackId": "v0",
+  "startSec": 0
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_5fb1a51e",
+  "mediaId": "m_ddea32020564",
+  "trackId": "v0",
+  "startSec": 2.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_608bec39",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_ac3d98c7",
+  "mediaId": "m_f63ae2a8b831",
+  "trackId": "v0",
+  "startSec": 6.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_5fb1a51e",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_9b57be85",
+  "mediaId": "m_bb6002ca6a34",
+  "trackId": "v0",
+  "startSec": 10.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_ac3d98c7",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_119942ab",
+  "mediaId": "m_6d84f34f7160",
+  "trackId": "v0",
+  "startSec": 14.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_9b57be85",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_15248a1a",
+  "mediaId": "m_cd124e91daf5",
+  "trackId": "v0",
+  "startSec": 18
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_119942ab",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_bf5c45df",
+  "mediaId": "m_fcbbd83c2bf3",
+  "trackId": "v0",
+  "startSec": 21.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_15248a1a",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_2ae04830",
+  "mediaId": "m_5e5dc059a272",
+  "trackId": "v0",
+  "startSec": 25
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_bf5c45df",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_6370f8fc",
+  "mediaId": "m_ee27ec6f22c3",
+  "trackId": "v0",
+  "startSec": 28.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_2ae04830",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## end rc=0
+{
+  "added": "text",
+  "clipId": "clip_eca24a9a",
+  "trackId": "v0",
+  "startSec": 32
+}
+
+
+## end_transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_6370f8fc",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## show rc=0
+{
+  "rev": 40,
+  "durationSec": 34.4,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_608bec39",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "RIVER RESET"
+        },
+        {
+          "id": "clip_5fb1a51e",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 6.5,
+          "durationSec": 4,
+          "label": "m_ddea32020564"
+        },
+        {
+          "id": "clip_ac3d98c7",
+          "kind": "media",
+          "startSec": 6.5,
+          "endSec": 10.5,
+          "durationSec": 4,
+          "label": "m_f63ae2a8b831"
+        },
+        {
+          "id": "clip_9b57be85",
+          "kind": "media",
+          "startSec": 10.5,
+          "endSec": 14.5,
+          "durationSec": 4,
+          "label": "m_bb6002ca6a34"
+        },
+        {
+          "id": "clip_119942ab",
+          "kind": "media",
+          "startSec": 14.5,
+          "endSec": 18,
+          "durationSec": 3.5,
+          "label": "m_6d84f34f7160"
+        },
+        {
+          "id": "clip_15248a1a",
+          "kind": "media",
+          "startSec": 18,
+          "endSec": 21.5,
+          "durationSec": 3.5,
+          "label": "m_cd124e91daf5"
+        },
+        {
+          "id": "clip_bf5c45df",
+          "kind": "media",
+          "startSec": 21.5,
+          "endSec": 25,
+          "durationSec": 3.5,
+          "label": "m_fcbbd83c2bf3"
+        },
+        {
+          "id": "clip_2ae04830",
+          "kind": "media",
+          "startSec": 25,
+          "endSec": 28.5,
+          "durationSec": 3.5,
+          "label": "m_5e5dc059a272"
+        },
+        {
+          "id": "clip_6370f8fc",
+          "kind": "media",
+          "startSec": 28.5,
+          "endSec": 32,
+          "durationSec": 3.5,
+          "label": "m_ee27ec6f22c3"
+        },
+        {
+          "id": "clip_eca24a9a",
+          "kind": "text",
+          "startSec": 32,
+          "endSec": 34.4,
+          "durationSec": 2.4,
+          "label": "BREATHE IT IN"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_119942ab",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_15248a1a",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_2ae04830",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_5fb1a51e",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_608bec39",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_6370f8fc",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_9b57be85",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_ac3d98c7",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_bf5c45df",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}
+
+
+## still_duration_patch rc=0
+Extended 10 still-image source references to 6 seconds
+
+## fcpxml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S09_River_Reset\\S09_River_Reset.fcpxml",
+  "format": "fcpxml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S09_River_Reset\\S09_River_Reset.fcpxml"
+  ],
+  "durationSec": 32,
+  "notes": [
+    "Text background boxes aren't carried: Basic Title has no box, so captions and titles show without theirs. Add one in the editor."
+  ]
+}
+
+
+## xmeml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S09_River_Reset\\S09_River_Reset.xml",
+  "format": "xmeml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S09_River_Reset\\S09_River_Reset.xml",
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S09_River_Reset\\S09_River_Reset.srt"
+  ],
+  "durationSec": 32,
+  "notes": [
+    "Text clips on the picture track become a background-color matte; their words are in the SRT captions.",
+    "A transition between a clip with sound and one without isn't carried on that track.",
+    "Text is written as SRT captions next to the XML (words and timing only — not color, size, position or background). Import the .srt into the editor and put it on a caption or subtitle track."
+  ]
+}

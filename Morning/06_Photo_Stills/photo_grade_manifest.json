@@ -1,0 +1,3126 @@
+{
+  "count": 195,
+  "square_variants": 6,
+  "images": [
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3108.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "01_The_Way_to_the_Clouds",
+      "style": "cinematic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3108__01_The_Way_to_the_Clouds__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 740729
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3182.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "01_The_Way_to_the_Clouds",
+      "style": "cinematic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3182__01_The_Way_to_the_Clouds__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 584011
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3207.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "01_The_Way_to_the_Clouds",
+      "style": "cinematic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3207__01_The_Way_to_the_Clouds__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 567780
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3414.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "01_The_Way_to_the_Clouds",
+      "style": "cinematic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3414__01_The_Way_to_the_Clouds__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1153488
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3439.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "01_The_Way_to_the_Clouds",
+      "style": "cinematic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3439__01_The_Way_to_the_Clouds__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 641885
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3445.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "01_The_Way_to_the_Clouds",
+      "style": "cinematic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3445__01_The_Way_to_the_Clouds__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 390978
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3501.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "01_The_Way_to_the_Clouds",
+      "style": "cinematic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3501__01_The_Way_to_the_Clouds__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 602983
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3258.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "01_The_Way_to_the_Clouds",
+      "style": "cinematic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3258__01_The_Way_to_the_Clouds__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 713309
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3565.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "01_The_Way_to_the_Clouds",
+      "style": "cinematic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3565__01_The_Way_to_the_Clouds__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 261375
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3594.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "01_The_Way_to_the_Clouds",
+      "style": "cinematic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3594__01_The_Way_to_the_Clouds__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 401315
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2877 - Copy.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2877 - Copy__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 758047
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2895 - Copy.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2895 - Copy__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 697351
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2900 - Copy.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2900 - Copy__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 855863
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2905 - Copy.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2905 - Copy__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 566354
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2910 - Copy.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2910 - Copy__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 778208
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2928.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2928__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 682172
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3516.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3516__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 877778
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3518.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3518__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 551084
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3525.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3525__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 443164
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3535.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3535__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 506683
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3542.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3542__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 458783
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3552.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3552__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 415730
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3561.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3561__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 163632
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3563.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3563__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 197597
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3565.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3565__02_Shillong_After_Dark__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 261298
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2985.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "03_Monsoon_Miles",
+      "style": "adventure",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2985__03_Monsoon_Miles__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1284537
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2986.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "03_Monsoon_Miles",
+      "style": "adventure",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2986__03_Monsoon_Miles__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1142717
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2987.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "03_Monsoon_Miles",
+      "style": "adventure",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2987__03_Monsoon_Miles__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1312651
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3332.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "03_Monsoon_Miles",
+      "style": "adventure",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3332__03_Monsoon_Miles__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1084187
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3408.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "03_Monsoon_Miles",
+      "style": "adventure",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3408__03_Monsoon_Miles__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1345727
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3414.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "03_Monsoon_Miles",
+      "style": "adventure",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3414__03_Monsoon_Miles__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1192714
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3421.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "03_Monsoon_Miles",
+      "style": "adventure",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3421__03_Monsoon_Miles__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1153070
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3485.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "03_Monsoon_Miles",
+      "style": "adventure",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3485__03_Monsoon_Miles__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 489133
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3508.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "03_Monsoon_Miles",
+      "style": "adventure",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3508__03_Monsoon_Miles__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 890274
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3509.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "03_Monsoon_Miles",
+      "style": "adventure",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3509__03_Monsoon_Miles__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 914336
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3511.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "03_Monsoon_Miles",
+      "style": "adventure",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3511__03_Monsoon_Miles__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1041660
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2848 - Copy.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2848 - Copy__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 458403
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2928.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2928__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 676982
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2945.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2945__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 503895
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3108.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3108__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 734175
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3120.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3120__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 731599
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3132.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3132__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 511077
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3135.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3135__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 864099
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3139.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3139__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 773025
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3182.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3182__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 576037
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3184.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3184__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 521784
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3235.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3235__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 574528
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3246.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3246__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 691730
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3248.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3248__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 725313
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3257.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3257__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 705285
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3285.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3285__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 490371
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3365.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3365__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 826127
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3367.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3367__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 864557
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3369.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3369__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 850611
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3371.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3371__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 914936
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3379.jpg",
+      "source_size": [
+        2316,
+        3088
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3379__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 535266
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3381.jpg",
+      "source_size": [
+        2316,
+        3088
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3381__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 728540
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3391.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3391__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 711363
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3542.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "04_People_Places_Memories",
+      "style": "warm",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3542__04_People_Places_Memories__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 455935
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3207.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3207__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 567434
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3414.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3414__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1155054
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3421.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3421__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1113366
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3433.jpg",
+      "source_size": [
+        2316,
+        3088
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3433__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 556645
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3434.jpg",
+      "source_size": [
+        2316,
+        3088
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3434__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 589783
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3439.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3439__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 647081
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3445.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3445__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 396031
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3446.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3446__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 412708
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3455.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3455__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 686173
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3461.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3461__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 695852
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3481.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3481__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 458234
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3485.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3485__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 474380
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3501.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3501__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 606536
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3508.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3508__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 873690
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3509.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3509__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 900570
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3511.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3511__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1011068
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3518.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3518__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 547963
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3552.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "05_The_Quieter_Side",
+      "style": "scenic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3552__05_The_Quieter_Side__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 421508
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3108.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S01_Meghalaya_in_Motion",
+      "style": "social",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3108__S01_Meghalaya_in_Motion__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 639133
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3439.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S01_Meghalaya_in_Motion",
+      "style": "social",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3439__S01_Meghalaya_in_Motion__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 668935
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3501.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S01_Meghalaya_in_Motion",
+      "style": "social",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3501__S01_Meghalaya_in_Motion__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 545761
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2877 - Copy.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_2877 - Copy__S02_Shillong_After_Dark__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 661322
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2900 - Copy.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_2900 - Copy__S02_Shillong_After_Dark__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 539505
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3516.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3516__S02_Shillong_After_Dark__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 810452
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3525.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3525__S02_Shillong_After_Dark__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 457832
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3565.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S02_Shillong_After_Dark",
+      "style": "dark",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3565__S02_Shillong_After_Dark__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 239573
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3408.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S03_The_Road_to_the_Hills",
+      "style": "adventure",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3408__S03_The_Road_to_the_Hills__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 1172137
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3439.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S04_Golden_Hour",
+      "style": "scenic",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3439__S04_Golden_Hour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 637102
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3445.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S04_Golden_Hour",
+      "style": "scenic",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3445__S04_Golden_Hour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 394069
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3446.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S04_Golden_Hour",
+      "style": "scenic",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3446__S04_Golden_Hour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 384896
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3455.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S04_Golden_Hour",
+      "style": "scenic",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3455__S04_Golden_Hour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 689916
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3461.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S04_Golden_Hour",
+      "style": "scenic",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3461__S04_Golden_Hour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 666418
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3481.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S04_Golden_Hour",
+      "style": "scenic",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3481__S04_Golden_Hour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 425493
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3501.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S04_Golden_Hour",
+      "style": "scenic",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3501__S04_Golden_Hour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 519852
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2848 - Copy.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S05_Friends_on_the_Road",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_2848 - Copy__S05_Friends_on_the_Road__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 488858
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2928.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S05_Friends_on_the_Road",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_2928__S05_Friends_on_the_Road__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 629696
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2945.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S05_Friends_on_the_Road",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_2945__S05_Friends_on_the_Road__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 444024
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3108.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S05_Friends_on_the_Road",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3108__S05_Friends_on_the_Road__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 597430
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3120.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S05_Friends_on_the_Road",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3120__S05_Friends_on_the_Road__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 553486
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3132.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S05_Friends_on_the_Road",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3132__S05_Friends_on_the_Road__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 557344
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3182.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S05_Friends_on_the_Road",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3182__S05_Friends_on_the_Road__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 501070
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3542.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S05_Friends_on_the_Road",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3542__S05_Friends_on_the_Road__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 432027
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2905 - Copy.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S06_Guwahati_City_Pulse",
+      "style": "social",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_2905 - Copy__S06_Guwahati_City_Pulse__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 649815
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3257.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S06_Guwahati_City_Pulse",
+      "style": "social",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3257__S06_Guwahati_City_Pulse__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 657193
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2985.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S07_Monsoon_Mood",
+      "style": "dreamy",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_2985__S07_Monsoon_Mood__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 1297718
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3485.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S07_Monsoon_Mood",
+      "style": "dreamy",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3485__S07_Monsoon_Mood__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 474721
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3235.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S08_Culture_in_Colour",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3235__S08_Culture_in_Colour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 493982
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3246.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S08_Culture_in_Colour",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3246__S08_Culture_in_Colour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 635606
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3248.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S08_Culture_in_Colour",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3248__S08_Culture_in_Colour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 630630
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3257.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S08_Culture_in_Colour",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3257__S08_Culture_in_Colour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 618254
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3365.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S08_Culture_in_Colour",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3365__S08_Culture_in_Colour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 810345
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3367.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S08_Culture_in_Colour",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3367__S08_Culture_in_Colour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 866756
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3369.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S08_Culture_in_Colour",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3369__S08_Culture_in_Colour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 912329
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3371.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S08_Culture_in_Colour",
+      "style": "warm",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3371__S08_Culture_in_Colour__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 929029
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3207.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S09_River_Reset",
+      "style": "scenic",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3207__S09_River_Reset__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 575372
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3414.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S09_River_Reset",
+      "style": "scenic",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3414__S09_River_Reset__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 1234959
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3421.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S09_River_Reset",
+      "style": "scenic",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3421__S09_River_Reset__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 1239571
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3433.jpg",
+      "source_size": [
+        2316,
+        3088
+      ],
+      "edit": "S09_River_Reset",
+      "style": "scenic",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3433__S09_River_Reset__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 540182
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3577.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S10_The_Journey_Home",
+      "style": "dreamy",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3577__S10_The_Journey_Home__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 694627
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3594.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S10_The_Journey_Home",
+      "style": "dreamy",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3594__S10_The_Journey_Home__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 327591
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3595.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S10_The_Journey_Home",
+      "style": "dreamy",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3595__S10_The_Journey_Home__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 306358
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2848 - Copy.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S11_Memories_in_Monochrome",
+      "style": "noir",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_2848 - Copy__S11_Memories_in_Monochrome__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 424036
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2928.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S11_Memories_in_Monochrome",
+      "style": "noir",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_2928__S11_Memories_in_Monochrome__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 499532
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3108.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S11_Memories_in_Monochrome",
+      "style": "noir",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3108__S11_Memories_in_Monochrome__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 482845
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3182.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S11_Memories_in_Monochrome",
+      "style": "noir",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3182__S11_Memories_in_Monochrome__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 428902
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3207.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S11_Memories_in_Monochrome",
+      "style": "noir",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3207__S11_Memories_in_Monochrome__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 420992
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3439.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S11_Memories_in_Monochrome",
+      "style": "noir",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3439__S11_Memories_in_Monochrome__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 538098
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3525.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S11_Memories_in_Monochrome",
+      "style": "noir",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3525__S11_Memories_in_Monochrome__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 371944
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3542.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S11_Memories_in_Monochrome",
+      "style": "noir",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3542__S11_Memories_in_Monochrome__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 377367
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3565.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S11_Memories_in_Monochrome",
+      "style": "noir",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3565__S11_Memories_in_Monochrome__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 192234
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2847 - Copy.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_2847 - Copy__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 501276
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2877 - Copy.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_2877 - Copy__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 612273
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2928.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_2928__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 596301
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2985.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_2985__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 1222144
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3108.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3108__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 558384
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3182.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3182__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 474966
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3246.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3246__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 600409
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3258.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3258__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 582432
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3365.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3365__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 767378
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3439.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3439__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 589390
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3501.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3501__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 479656
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3516.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3516__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 747869
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3565.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3565__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 223195
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3594.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "S12_The_Trip_in_Frames",
+      "style": "vintage",
+      "aspect": "short",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_9x16\\IMG_3594__S12_The_Trip_in_Frames__1080x1920.jpg",
+      "output_size": [
+        1080,
+        1920
+      ],
+      "bytes": 306296
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3207.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3207__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 541716
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3414.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3414__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1112299
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3421.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3421__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1071918
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3433.jpg",
+      "source_size": [
+        2316,
+        3088
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3433__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 531807
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3434.jpg",
+      "source_size": [
+        2316,
+        3088
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3434__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 563339
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3439.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3439__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 623041
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3445.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3445__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 372678
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3446.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3446__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 393274
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3455.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3455__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 656923
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3461.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3461__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 668468
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3481.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3481__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 432943
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3485.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3485__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 452356
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3501.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3501__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 578987
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3508.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3508__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 843371
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3509.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3509__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 866423
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3511.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3511__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 976851
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3518.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3518__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 520253
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3552.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L06_Luxury_The_Quiet_Luxury",
+      "style": "luxury",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3552__L06_Luxury_The_Quiet_Luxury__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 400552
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2985.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L07_Documentary_Road_Journal",
+      "style": "documentary",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2985__L07_Documentary_Road_Journal__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1255987
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2986.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L07_Documentary_Road_Journal",
+      "style": "documentary",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2986__L07_Documentary_Road_Journal__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1103624
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2987.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L07_Documentary_Road_Journal",
+      "style": "documentary",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2987__L07_Documentary_Road_Journal__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1283642
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3332.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L07_Documentary_Road_Journal",
+      "style": "documentary",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3332__L07_Documentary_Road_Journal__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1055136
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3408.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L07_Documentary_Road_Journal",
+      "style": "documentary",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3408__L07_Documentary_Road_Journal__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1305717
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3414.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L07_Documentary_Road_Journal",
+      "style": "documentary",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3414__L07_Documentary_Road_Journal__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1155798
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3421.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L07_Documentary_Road_Journal",
+      "style": "documentary",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3421__L07_Documentary_Road_Journal__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1113406
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3485.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L07_Documentary_Road_Journal",
+      "style": "documentary",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3485__L07_Documentary_Road_Journal__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 473363
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3508.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L07_Documentary_Road_Journal",
+      "style": "documentary",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3508__L07_Documentary_Road_Journal__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 875426
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3509.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L07_Documentary_Road_Journal",
+      "style": "documentary",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3509__L07_Documentary_Road_Journal__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 901604
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3511.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L07_Documentary_Road_Journal",
+      "style": "documentary",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3511__L07_Documentary_Road_Journal__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 1010349
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2848 - Copy.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2848 - Copy__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 425985
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2928.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2928__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 637463
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2945.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_2945__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 466306
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3108.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3108__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 681656
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3120.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3120__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 685049
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3132.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3132__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 480625
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3135.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3135__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 803783
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3139.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3139__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 724309
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3182.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3182__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 541634
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3184.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3184__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 490062
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3235.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3235__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 545141
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3246.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3246__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 646318
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3248.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3248__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 678209
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3257.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3257__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 656045
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3285.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3285__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 456766
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3365.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3365__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 776080
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3367.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3367__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 808573
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3369.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3369__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 798902
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3371.jpg",
+      "source_size": [
+        3024,
+        4032
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3371__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 859411
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3379.jpg",
+      "source_size": [
+        2316,
+        3088
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3379__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 497052
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3381.jpg",
+      "source_size": [
+        2316,
+        3088
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3381__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 679305
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3391.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3391__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 662209
+    },
+    {
+      "source": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3542.jpg",
+      "source_size": [
+        4032,
+        3024
+      ],
+      "edit": "L08_Nostalgic_The_Days_We_Carry",
+      "style": "nostalgic",
+      "aspect": "long",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\06_Photo_Stills\\Graded_16x9\\IMG_3542__L08_Nostalgic_The_Days_We_Carry__1920x1080.jpg",
+      "output_size": [
+        1920,
+        1080
+      ],
+      "bytes": 430643
+    }
+  ]
+}

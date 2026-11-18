@@ -1,0 +1,314 @@
+{
+  "version": 1,
+  "rev": 14,
+  "entries": [
+    {
+      "id": "op_79d4e3f7",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_2847 - Copy.mp4"
+      },
+      "result": {
+        "mediaId": "m_f0ed153cac81",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_2847 - Copy.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:30.571Z"
+    },
+    {
+      "id": "op_59437b39",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_2877.mp4"
+      },
+      "result": {
+        "mediaId": "m_3eed1feb7bfd",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_2877.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:30.776Z"
+    },
+    {
+      "id": "op_c61c0f0c",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_2928.mp4"
+      },
+      "result": {
+        "mediaId": "m_94d576a77b47",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_2928.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:30.990Z"
+    },
+    {
+      "id": "op_ca3f3288",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_2985.mp4"
+      },
+      "result": {
+        "mediaId": "m_302aec2bcad8",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_2985.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:31.212Z"
+    },
+    {
+      "id": "op_6537dbcd",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3108.mp4"
+      },
+      "result": {
+        "mediaId": "m_882911087ead",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3108.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:31.422Z"
+    },
+    {
+      "id": "op_3511a4bd",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3182.mp4"
+      },
+      "result": {
+        "mediaId": "m_e285f146b3f8",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3182.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:31.618Z"
+    },
+    {
+      "id": "op_804aead0",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3246.mp4"
+      },
+      "result": {
+        "mediaId": "m_28f3e39398f6",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3246.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:31.824Z"
+    },
+    {
+      "id": "op_872d17da",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3258.mp4"
+      },
+      "result": {
+        "mediaId": "m_911b68ed4645",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3258.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:32.018Z"
+    },
+    {
+      "id": "op_53d8739a",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3365.mp4"
+      },
+      "result": {
+        "mediaId": "m_6b4142c3665b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3365.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:32.223Z"
+    },
+    {
+      "id": "op_8adcc612",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3439.mp4"
+      },
+      "result": {
+        "mediaId": "m_cec8c0b11874",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3439.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:32.422Z"
+    },
+    {
+      "id": "op_1f970fbc",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3501.mp4"
+      },
+      "result": {
+        "mediaId": "m_d87ba106378a",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3501.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:32.617Z"
+    },
+    {
+      "id": "op_5899fa30",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3516.mp4"
+      },
+      "result": {
+        "mediaId": "m_cf5e94f004c5",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3516.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:32.836Z"
+    },
+    {
+      "id": "op_2fe609b2",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3565.mp4"
+      },
+      "result": {
+        "mediaId": "m_8268d795f69a",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3565.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:33.032Z"
+    },
+    {
+      "id": "op_555cad3b",
+      "timestamp": "2026-11-15T17:49:33.226Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3594.mp4"
+      },
+      "result": {
+        "mediaId": "m_d5b2ca3be626",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S12_The_Trip_in_Frames\\imports\\photos_portrait\\IMG_3594.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      }
+    }
+  ]
+}

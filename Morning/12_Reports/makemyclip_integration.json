@@ -1,0 +1,15 @@
+﻿{
+    "sourceMediaFolder":  "C:\\davinci ai\\_VideoProductionStudio\\Morning\\01_Source_References\\Media",
+    "musicHardlinksCreated":  0,
+    "workspace":  "C:\\davinci ai\\_VideoProductionStudio\\Morning",
+    "sourceHardlinksCreated":  0,
+    "configBackup":  "C:\\Tools\\Obscura\\VideoProductionStudio\\mcp\\video-production-studio.local.json.bak_20261117",
+    "hardlinkErrors":  [
+
+                       ],
+    "sourcePolicy":  "Hard links only, original source files are not copied over or modified.",
+    "sourceAlreadyPresent":  144,
+    "makeMyClipCli":  "C:\\Users\\AMITH REDDY YANALA\\AppData\\Roaming\\npm\\node_modules\\@makemyclip\\editor\\dist\\cli.js",
+    "whisperCli":  "MISSING",
+    "makeMyClipMcpConfig":  "C:\\Tools\\Obscura\\VideoProductionStudio\\mcp\\video-production-studio.local.json"
+}

@@ -1,0 +1,95 @@
+{
+  "video2x_exe_exists": true,
+  "rife_mcp_script_exists": true,
+  "video2x_version": {
+    "exit": 0,
+    "stdout": "Video2X version 6.4.0\n",
+    "stderr": ""
+  },
+  "video2x_devices": {
+    "exit": 0,
+    "stdout": "0. AMD Radeon(TM) 610M\n\tType: Integrated GPU\n\tVulkan API Version: 1.4.315\n\tDriver Version: 2.0.353\n\tDevice ID: 0x164e\n1. NVIDIA GeForce RTX 5070 Laptop GPU\n\tType: Discrete GPU\n\tVulkan API Version: 1.4.351\n\tDriver Version: 616.368.0\n\tDevice ID: 0x2d18\n",
+    "stderr": ""
+  },
+  "rife_sample_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "7.966667",
+      "size": "16331883"
+    }
+  },
+  "rife_sample_decode": {
+    "returncode": 0,
+    "stderr": ""
+  },
+  "rife_contact_sheet": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\rife_slowmotion_before_after.jpg",
+  "vfx_mcp_initialize": {
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": {
+      "protocolVersion": "2025-11-25",
+      "capabilities": {
+        "tools": {
+          "listChanged": false
+        }
+      },
+      "serverInfo": {
+        "name": "morning-studio-vfx",
+        "version": "1.0.0"
+      }
+    }
+  },
+  "vfx_mcp_tools": [
+    "vfx_capabilities",
+    "vfx_probe",
+    "rife_slow_motion"
+  ],
+  "vfx_mcp_capabilities": {
+    "jsonrpc": "2.0",
+    "id": 3,
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"comfyui\": \"http://127.0.0.1:8188\", \"comfyui_online\": true, \"rife_models\": [\"rife_v4.26.safetensors\"], \"rife_4_26_ready\": true, \"rife_model_bytes\": 22674688, \"comfy_queue_running\": 0, \"comfy_queue_pending\": 0, \"ffmpeg\": true, \"ffprobe\": true, \"video2x_exe\": \"C:\\\\Tools\\\\Obscura\\\\VideoProductionStudio\\\\tools\\\\video2x-6.4.0\\\\video2x.exe\", \"video2x_available\": true}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "data": {
+          "comfyui": "http://127.0.0.1:8188",
+          "comfyui_online": true,
+          "rife_models": [
+            "rife_v4.26.safetensors"
+          ],
+          "rife_4_26_ready": true,
+          "rife_model_bytes": 22674688,
+          "comfy_queue_running": 0,
+          "comfy_queue_pending": 0,
+          "ffmpeg": true,
+          "ffprobe": true,
+          "video2x_exe": "C:\\Tools\\Obscura\\VideoProductionStudio\\tools\\video2x-6.4.0\\video2x.exe",
+          "video2x_available": true
+        }
+      },
+      "isError": false
+    }
+  }
+}

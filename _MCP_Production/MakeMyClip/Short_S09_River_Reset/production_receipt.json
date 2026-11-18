@@ -1,0 +1,213 @@
+{
+  "id": "S09_River_Reset",
+  "workspace": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S09_River_Reset",
+  "links": 8,
+  "missing": [],
+  "segments_requested": 8,
+  "segments_added": 8,
+  "durationSec": 29.5,
+  "formats": {
+    "fcpxml": {
+      "exported": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S09_River_Reset\\S09_River_Reset.fcpxml",
+      "format": "fcpxml",
+      "files": [
+        "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S09_River_Reset\\S09_River_Reset.fcpxml"
+      ],
+      "durationSec": 27.4,
+      "notes": [
+        "Text background boxes aren't carried: Basic Title has no box, so captions and titles show without theirs. Add one in the editor."
+      ],
+      "exists": true,
+      "bytes": 6311
+    },
+    "xmeml": {
+      "exported": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S09_River_Reset\\S09_River_Reset.xml",
+      "format": "xmeml",
+      "files": [
+        "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S09_River_Reset\\S09_River_Reset.xml",
+        "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S09_River_Reset\\S09_River_Reset.srt"
+      ],
+      "durationSec": 27.4,
+      "notes": [
+        "A transition between a clip with sound and one without isn't carried on that track.",
+        "Text is written as SRT captions next to the XML (words and timing only — not color, size, position or background). Import the .srt into the editor and put it on a caption or subtitle track."
+      ],
+      "exists": true,
+      "bytes": 19942
+    }
+  },
+  "edit_response": {
+    "applied": 19,
+    "document": {
+      "rev": 2,
+      "durationSec": 29.5,
+      "canvas": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 30
+      },
+      "tracks": [
+        {
+          "id": "v0",
+          "kind": "video",
+          "clips": [
+            {
+              "id": "clip_001",
+              "kind": "media",
+              "startSec": 0,
+              "endSec": 4
+            },
+            {
+              "id": "clip_002",
+              "kind": "media",
+              "startSec": 4,
+              "endSec": 8
+            },
+            {
+              "id": "clip_003",
+              "kind": "media",
+              "startSec": 8,
+              "endSec": 12
+            },
+            {
+              "id": "clip_004",
+              "kind": "media",
+              "startSec": 12,
+              "endSec": 15.5
+            },
+            {
+              "id": "clip_005",
+              "kind": "media",
+              "startSec": 15.5,
+              "endSec": 19
+            },
+            {
+              "id": "clip_006",
+              "kind": "media",
+              "startSec": 19,
+              "endSec": 22.5
+            },
+            {
+              "id": "clip_007",
+              "kind": "media",
+              "startSec": 22.5,
+              "endSec": 26
+            },
+            {
+              "id": "clip_008",
+              "kind": "media",
+              "startSec": 26,
+              "endSec": 29.5
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "video",
+          "clips": [
+            {
+              "id": "opening_title",
+              "kind": "text",
+              "startSec": 0.6,
+              "endSec": 3.8000000000000003
+            },
+            {
+              "id": "closing_tagline",
+              "kind": "text",
+              "startSec": 26.7,
+              "endSec": 29.099999999999998
+            }
+          ]
+        }
+      ],
+      "exportable": true,
+      "blockers": []
+    }
+  },
+  "state": {
+    "rev": 2,
+    "durationSec": 29.5,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "tracks": [
+      {
+        "id": "v0",
+        "kind": "video",
+        "clips": [
+          {
+            "id": "clip_001",
+            "kind": "media",
+            "startSec": 0,
+            "endSec": 4
+          },
+          {
+            "id": "clip_002",
+            "kind": "media",
+            "startSec": 4,
+            "endSec": 8
+          },
+          {
+            "id": "clip_003",
+            "kind": "media",
+            "startSec": 8,
+            "endSec": 12
+          },
+          {
+            "id": "clip_004",
+            "kind": "media",
+            "startSec": 12,
+            "endSec": 15.5
+          },
+          {
+            "id": "clip_005",
+            "kind": "media",
+            "startSec": 15.5,
+            "endSec": 19
+          },
+          {
+            "id": "clip_006",
+            "kind": "media",
+            "startSec": 19,
+            "endSec": 22.5
+          },
+          {
+            "id": "clip_007",
+            "kind": "media",
+            "startSec": 22.5,
+            "endSec": 26
+          },
+          {
+            "id": "clip_008",
+            "kind": "media",
+            "startSec": 26,
+            "endSec": 29.5
+          }
+        ]
+      },
+      {
+        "id": "t1",
+        "kind": "video",
+        "clips": [
+          {
+            "id": "opening_title",
+            "kind": "text",
+            "startSec": 0.6,
+            "endSec": 3.8000000000000003
+          },
+          {
+            "id": "closing_tagline",
+            "kind": "text",
+            "startSec": 26.7,
+            "endSec": 29.099999999999998
+          }
+        ]
+      }
+    ],
+    "exportable": true,
+    "blockers": []
+  },
+  "ok": true
+}

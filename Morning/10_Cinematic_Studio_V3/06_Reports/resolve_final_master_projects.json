@@ -1,0 +1,124 @@
+{
+  "started": "2026-11-17T07:48:26.972770+05:30",
+  "projects": [
+    {
+      "name": "Morning_V3_Landscape_Masters_Final_20261117",
+      "fps": 24,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "timelines": [
+        {
+          "timeline": "FINAL_V3_01_Between_Clouds_Directors_Cut",
+          "expected_master": "FINAL_V3_01_Between_Clouds_Directors_Cut.mp4",
+          "video_item_count": 1,
+          "audio_item_count": 1,
+          "video_item_names": [
+            "FINAL_V3_01_Between_Clouds_Directors_Cut.mp4"
+          ],
+          "audio_item_names": [
+            "FINAL_V3_01_Between_Clouds_Directors_Cut.mp4"
+          ],
+          "readback_matches": true
+        },
+        {
+          "timeline": "FINAL_V3_02_Monsoon_Miles_Adventure_Cut",
+          "expected_master": "FINAL_V3_02_Monsoon_Miles_Adventure_Cut.mp4",
+          "video_item_count": 1,
+          "audio_item_count": 1,
+          "video_item_names": [
+            "FINAL_V3_02_Monsoon_Miles_Adventure_Cut.mp4"
+          ],
+          "audio_item_names": [
+            "FINAL_V3_02_Monsoon_Miles_Adventure_Cut.mp4"
+          ],
+          "readback_matches": true
+        }
+      ],
+      "export_result": true,
+      "drp": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\04_NLE_Interchange\\DaVinci_Resolve\\Native_Project\\Morning_V3_Landscape_Masters_Final_20261117.drp",
+      "drp_exists": true,
+      "drp_bytes": 154211,
+      "sha256": "1bb509b88ecf53a84f22a62187ff567b91078217e68804965c23a7d8cc864e01",
+      "readback_pass": true
+    },
+    {
+      "name": "Morning_V3_Shorts_Masters_Final_20261117",
+      "fps": 30,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "timelines": [
+        {
+          "timeline": "FINAL_V3_S01_Cloud_Country_Short",
+          "expected_master": "FINAL_V3_S01_Cloud_Country_Short.mp4",
+          "video_item_count": 1,
+          "audio_item_count": 1,
+          "video_item_names": [
+            "FINAL_V3_S01_Cloud_Country_Short.mp4"
+          ],
+          "audio_item_names": [
+            "FINAL_V3_S01_Cloud_Country_Short.mp4"
+          ],
+          "readback_matches": true
+        },
+        {
+          "timeline": "FINAL_V3_S02_Monsoon_In_Motion_Short",
+          "expected_master": "FINAL_V3_S02_Monsoon_In_Motion_Short.mp4",
+          "video_item_count": 1,
+          "audio_item_count": 1,
+          "video_item_names": [
+            "FINAL_V3_S02_Monsoon_In_Motion_Short.mp4"
+          ],
+          "audio_item_names": [
+            "FINAL_V3_S02_Monsoon_In_Motion_Short.mp4"
+          ],
+          "readback_matches": true
+        }
+      ],
+      "export_result": true,
+      "drp": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\04_NLE_Interchange\\DaVinci_Resolve\\Native_Project\\Morning_V3_Shorts_Masters_Final_20261117.drp",
+      "drp_exists": true,
+      "drp_bytes": 109029,
+      "sha256": "6768a01bfcbd579a6c39591ff01d3a48c7a9b3457d28d6338e296bf825f1da45",
+      "readback_pass": true
+    }
+  ],
+  "status": "PASS",
+  "finished": "2026-11-17T07:48:30.297872+05:30",
+  "package": {
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\06_Reports\\Cinematic_Studio_V3_Deliverables.zip",
+    "bytes": 902212593,
+    "entries": 107,
+    "integrity": "PASS",
+    "sha256": "3fc77cad150ca3718b411f9ea778e30a6bca308ca95a8ada664d4b2d8d6dc51a",
+    "new_entries": [
+      {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\04_NLE_Interchange\\DaVinci_Resolve\\Native_Project\\Morning_V3_Landscape_Masters_Final_20261117.drp",
+        "archive": "Cinematic_Studio_V3/Resolve_Native_Master_Projects/Morning_V3_Landscape_Masters_Final_20261117.drp",
+        "bytes": 154211,
+        "sha256": "1bb509b88ecf53a84f22a62187ff567b91078217e68804965c23a7d8cc864e01"
+      },
+      {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\04_NLE_Interchange\\DaVinci_Resolve\\Native_Project\\Morning_V3_Shorts_Masters_Final_20261117.drp",
+        "archive": "Cinematic_Studio_V3/Resolve_Native_Master_Projects/Morning_V3_Shorts_Masters_Final_20261117.drp",
+        "bytes": 109029,
+        "sha256": "6768a01bfcbd579a6c39591ff01d3a48c7a9b3457d28d6338e296bf825f1da45"
+      },
+      {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\06_Reports\\resolve_final_master_projects.json",
+        "archive": "Cinematic_Studio_V3/Resolve_Native_Master_Projects/resolve_final_master_projects.json",
+        "bytes": 3189,
+        "sha256": "d38ac36245a538c51dc14258f3119eb57adc41542ce7a9ae81eff04e71f19390"
+      },
+      {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\README_CINEMATIC_STUDIO_V3.md",
+        "archive": "Cinematic_Studio_V3/Resolve_Native_Master_Projects/README_CINEMATIC_STUDIO_V3.md",
+        "bytes": 3727,
+        "sha256": "05deb07e7239880e52e4ca798c93fc1ea8a8cee1cf2bab39388adbc5341a49d0"
+      }
+    ]
+  }
+}

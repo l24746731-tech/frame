@@ -1,0 +1,12 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\09_Exports\FFmpeg_StudioEngine\Shorts_9x16\S02_Shillong_After_Dark.mp4
+Segments: 8
+Duration: 26.333s
+Style: dark
+Music: Cyberpunk_City.mp3
+
+[in#8/mp3 @ 000001157f109ac0] Estimating duration from bitrate, this may be inaccurate
+[swscaler @ 000001152b822fc0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001152c446140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001153099f140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000011533086dc0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001153590a040] deprecated pixel format used, make sure you did set range correctly

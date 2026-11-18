@@ -1,0 +1,19 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\09_Exports\FFmpeg_StudioEngine\Longform_16x9\01_The_Way_to_the_Clouds.mp4
+Segments: 15
+Duration: 66.042s
+Style: cinematic
+Music: Vastness.mp3
+
+[hevc @ 000002daa6de2f00] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000002daa6ddf7c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000002daa6de2040] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 000002dae1848340] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002dae2510040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002dae760c600] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002daea2a4180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002daec745140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002daeedc0040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002daf13ca140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002daf2183040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002daf44ab580] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002daf806af00] deprecated pixel format used, make sure you did set range correctly

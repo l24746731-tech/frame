@@ -1,0 +1,22 @@
+{
+  "status": "failed",
+  "prompt_id": "a6355f03-dbe8-4f7b-bf9f-e8cc0c14a3e4",
+  "source": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\input\\Morning_SlowMo_Source.mp4",
+  "requested": "2x RTX frame interpolation; play interpolated frames at original 30 fps to double duration",
+  "submitted_at": "2026-11-17T00:40:50",
+  "outputs": {
+    "1": {
+      "images": [
+        {
+          "filename": "Morning_SlowMo_Source.mp4",
+          "subfolder": "",
+          "type": "input"
+        }
+      ],
+      "animated": [
+        true
+      ]
+    }
+  },
+  "messages": null
+}

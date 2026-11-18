@@ -1,0 +1,26 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\09_Exports\FFmpeg_StudioEngine\Longform_16x9\03_Monsoon_Miles.mp4
+Segments: 15
+Duration: 69.250s
+Style: adventure
+Music: Forest_Walk.mp3
+
+[hevc @ 000001837fc25900] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001837fc23f40] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001837fc246c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 00000183003e3200] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 00000183003e0980] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 00000183003e1840] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000018304f77700] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000018304f77e80] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000018305189f00] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 00000183167d2900] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000018342472bc0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000018344b4e180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000018346b9c4c0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000018349791180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001834a58a140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001834d9fe580] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000183508bf140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000018352bdff00] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000018354f56040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000018357516bc0] deprecated pixel format used, make sure you did set range correctly

@@ -1,0 +1,36 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\09_Exports\FFmpeg_StudioEngine\Longform_16x9\L06_Luxury_The_Quiet_Luxury.mp4
+Segments: 24
+Duration: 112.042s
+Style: luxury
+Music: Serene_View.mp3
+
+[hevc @ 000001688efd13c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001688efcef00] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001688efcf640] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001688f1cb280] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001688f1cf140] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001688f1cf4c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001688f60c200] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001688f60c5c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001688f60a480] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001688fb3fa80] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001688fb3fe40] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001688fb41800] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 00000168da426340] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000168eda4b100] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000168f22e9380] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000168f5fc4d80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000168f7e7e140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000168f8883280] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000168fa9bcac0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000168fe7ef580] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000168811f3140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000168835c6d40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016900ac9b40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016901919040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000169040ba180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001690778e180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000016909dcadc0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001690c1d3880] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001690e95a080] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001690f566d80] deprecated pixel format used, make sure you did set range correctly

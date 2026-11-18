@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "rev": 8,
+  "entries": [
+    {
+      "id": "op_5f7fce03",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3063.MOV"
+      },
+      "result": {
+        "mediaId": "m_524fbefe6497",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3063.MOV",
+          "durationSec": 180.97,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:48:25.145Z"
+    },
+    {
+      "id": "op_e5153b58",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3329.MOV"
+      },
+      "result": {
+        "mediaId": "m_3489be682f9f",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3329.MOV",
+          "durationSec": 194.43,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:48:42.510Z"
+    },
+    {
+      "id": "op_ccdf1918",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3330.MOV"
+      },
+      "result": {
+        "mediaId": "m_2c4370dc16c1",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3330.MOV",
+          "durationSec": 90.27,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:48:50.443Z"
+    },
+    {
+      "id": "op_1392d6ec",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3406.MOV"
+      },
+      "result": {
+        "mediaId": "m_5b776f3c9741",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3406.MOV",
+          "durationSec": 13,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:48:51.747Z"
+    },
+    {
+      "id": "op_20d47b87",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3407.MOV"
+      },
+      "result": {
+        "mediaId": "m_f722d0fe31c8",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3407.MOV",
+          "durationSec": 12.7,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:48:52.584Z"
+    },
+    {
+      "id": "op_81622042",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3315.MOV"
+      },
+      "result": {
+        "mediaId": "m_d3a0c1e1bcf5",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3315.MOV",
+          "durationSec": 16.77,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:48:54.171Z"
+    },
+    {
+      "id": "op_6ae125b5",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\photos_portrait\\IMG_2985.mp4"
+      },
+      "result": {
+        "mediaId": "m_f1f3ee7a16e2",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\photos_portrait\\IMG_2985.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:48:54.411Z"
+    },
+    {
+      "id": "op_a9f619c8",
+      "timestamp": "2026-11-15T17:48:54.635Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\photos_portrait\\IMG_3485.mp4"
+      },
+      "result": {
+        "mediaId": "m_204264969fe0",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\photos_portrait\\IMG_3485.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      }
+    }
+  ]
+}

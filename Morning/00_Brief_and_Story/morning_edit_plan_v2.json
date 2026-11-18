@@ -1,0 +1,2035 @@
+[
+  {
+    "id": "01_The_Way_to_the_Clouds",
+    "type": "long",
+    "title": "THE WAY TO THE CLOUDS",
+    "subtitle": "A JOURNEY THROUGH GUWAHATI & MEGHALAYA",
+    "tagline": "THE JOURNEY STAYS WITH YOU",
+    "style": "cinematic",
+    "music": "Vastness",
+    "music_volume": 0.66,
+    "ambient_volume": 0.18,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "crossfade": 0.22,
+    "transition": "fade",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "VID_20260824_235223085.mp4",
+        "start": 4.0,
+        "duration": 5.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "VID_20260825_170045871.mp4",
+        "start": 1.0,
+        "duration": 5.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3406.MOV",
+        "start": 0.6,
+        "duration": 5.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3407.MOV",
+        "start": 0.6,
+        "duration": 6.5,
+        "speed": 0.8
+      },
+      {
+        "kind": "video",
+        "file": "IMG_E3069.MOV",
+        "start": 52.0,
+        "duration": 6.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_2983.MOV",
+        "start": 8.0,
+        "duration": 5.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3287.MOV",
+        "start": 0.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3044.MOV",
+        "start": 0.5,
+        "duration": 5.8,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3108.HEIC",
+        "duration": 4.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3182.HEIC",
+        "duration": 4.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3207.HEIC",
+        "duration": 4.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3414.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3439.HEIC",
+        "duration": 4.3
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3445.HEIC",
+        "duration": 4.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3501.HEIC",
+        "duration": 4.3
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3517.MOV",
+        "start": 0.4,
+        "duration": 6.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3258.HEIC",
+        "duration": 3.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3565.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3580.MOV",
+        "start": 2.5,
+        "duration": 6.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3594.HEIC",
+        "duration": 4.4
+      }
+    ]
+  },
+  {
+    "id": "02_Shillong_After_Dark",
+    "type": "long",
+    "title": "SHILLONG AFTER DARK",
+    "subtitle": "CITY LIGHTS / LATE NIGHTS / NORTH EAST INDIA",
+    "tagline": "WHEN THE CITY COMES ALIVE",
+    "style": "dark",
+    "music": "Fallen__Asper_",
+    "music_volume": 0.7,
+    "ambient_volume": 0.1,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "crossfade": 0.22,
+    "transition": "fadeblack",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_2879 - Copy.MOV",
+        "start": 0.2,
+        "duration": 5.6,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_2904 - Copy.MOV",
+        "start": 0.0,
+        "duration": 4.3,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_2908 - Copy.MOV",
+        "start": 0.0,
+        "duration": 2.25,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_2913.MOV",
+        "start": 0.2,
+        "duration": 5.8,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_2914.MOV",
+        "start": 1.0,
+        "duration": 7.2,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3261.MOV",
+        "start": 0.6,
+        "duration": 3.7,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3267.MOV",
+        "start": 0.2,
+        "duration": 9.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3517.MOV",
+        "start": 0.3,
+        "duration": 7.4,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2877.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2895.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2900.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2905.HEIC",
+        "duration": 3.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2910.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2928.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3516.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3518.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3525.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3535.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3542.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3552.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3561.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3563.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3565.HEIC",
+        "duration": 3.8
+      }
+    ]
+  },
+  {
+    "id": "03_Monsoon_Miles",
+    "type": "long",
+    "title": "MONSOON MILES",
+    "subtitle": "GREEN ROADS / MOUNTAIN AIR / MEGHALAYA",
+    "tagline": "TAKE THE LONG WAY",
+    "style": "adventure",
+    "music": "Forest_Walk",
+    "music_volume": 0.67,
+    "ambient_volume": 0.2,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "crossfade": 0.22,
+    "transition": "smoothleft",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3045.MOV",
+        "start": 86.0,
+        "duration": 8.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3063.MOV",
+        "start": 48.0,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3329.MOV",
+        "start": 55.0,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3330.MOV",
+        "start": 12.0,
+        "duration": 6.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_E3069.MOV",
+        "start": 90.0,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3406.MOV",
+        "start": 0.2,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3407.MOV",
+        "start": 0.4,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3409.MOV",
+        "start": 2.0,
+        "duration": 6.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3315.MOV",
+        "start": 6.5,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2985.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2986.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2987.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3332.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3408.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3414.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3421.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3485.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3508.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3509.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3511.HEIC",
+        "duration": 4.0
+      }
+    ]
+  },
+  {
+    "id": "04_People_Places_Memories",
+    "type": "long",
+    "title": "PEOPLE, PLACES, MEMORIES",
+    "subtitle": "THE LITTLE MOMENTS MADE THE TRIP",
+    "tagline": "SOME DAYS STAY FOREVER",
+    "style": "warm",
+    "music": "Tears_of_Joy",
+    "music_volume": 0.66,
+    "ambient_volume": 0.14,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "crossfade": 0.22,
+    "transition": "fade",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3409.MOV",
+        "start": 1.0,
+        "duration": 8.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3267.MOV",
+        "start": 0.5,
+        "duration": 11.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3045.MOV",
+        "start": 10.0,
+        "duration": 6.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3517.MOV",
+        "start": 2.0,
+        "duration": 5.2,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2848 - Copy.HEIC",
+        "duration": 4.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2928.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2945.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3108.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3120.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3132.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3135.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3139.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3182.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3184.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3235.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3246.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3248.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3257.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3285.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3365.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3367.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3369.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3371.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3379.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3381.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3391.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3542.HEIC",
+        "duration": 4.0
+      }
+    ]
+  },
+  {
+    "id": "05_The_Quieter_Side",
+    "type": "long",
+    "title": "THE QUIETER SIDE",
+    "subtitle": "A SLOWER LOOK AT THE JOURNEY",
+    "tagline": "TAKE A BREATH",
+    "style": "scenic",
+    "music": "Serene_View",
+    "music_volume": 0.62,
+    "ambient_volume": 0.22,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "crossfade": 0.22,
+    "transition": "fade",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3287.MOV",
+        "start": 0.0,
+        "duration": 4.1,
+        "speed": 0.8
+      },
+      {
+        "kind": "video",
+        "file": "IMG_2983.MOV",
+        "start": 9.0,
+        "duration": 6.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_2984.MOV",
+        "start": 12.0,
+        "duration": 6.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3044.MOV",
+        "start": 0.8,
+        "duration": 6.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3063.MOV",
+        "start": 48.0,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3063.MOV",
+        "start": 95.0,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3315.MOV",
+        "start": 7.5,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3432.MOV",
+        "start": 0.6,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3207.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3414.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3421.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3433.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3434.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3439.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3445.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3446.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3455.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3461.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3481.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3485.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3501.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3508.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3509.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3511.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3518.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3552.HEIC",
+        "duration": 4.5
+      }
+    ]
+  },
+  {
+    "id": "S01_Meghalaya_in_Motion",
+    "type": "short",
+    "title": "MEGHALAYA IN MOTION",
+    "subtitle": "A LITTLE NORTH EAST MAGIC",
+    "tagline": "GO WHERE THE ROAD TAKES YOU",
+    "style": "social",
+    "music": "The_Duel",
+    "music_volume": 0.72,
+    "ambient_volume": 0.12,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crossfade": 0.14,
+    "transition": "smoothleft",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3407.MOV",
+        "start": 0.5,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3406.MOV",
+        "start": 0.2,
+        "duration": 3.6,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_E3069.MOV",
+        "start": 51.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3409.MOV",
+        "start": 2.0,
+        "duration": 3.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3044.MOV",
+        "start": 0.5,
+        "duration": 3.8,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3108.HEIC",
+        "duration": 3.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3439.HEIC",
+        "duration": 3.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3501.HEIC",
+        "duration": 3.2
+      }
+    ]
+  },
+  {
+    "id": "S02_Shillong_After_Dark",
+    "type": "short",
+    "title": "SHILLONG AFTER DARK",
+    "subtitle": "LIGHTS ON / CITY WIDE",
+    "tagline": "AFTER HOURS IN SHILLONG",
+    "style": "dark",
+    "music": "Cyberpunk_City",
+    "music_volume": 0.76,
+    "ambient_volume": 0.07,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crossfade": 0.14,
+    "transition": "fadeblack",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3517.MOV",
+        "start": 0.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3261.MOV",
+        "start": 0.8,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_2879 - Copy.MOV",
+        "start": 0.1,
+        "duration": 4.3,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2877.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2900.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3516.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3525.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3565.HEIC",
+        "duration": 3.0
+      }
+    ]
+  },
+  {
+    "id": "S03_The_Road_to_the_Hills",
+    "type": "short",
+    "title": "THE ROAD TO THE HILLS",
+    "subtitle": "RAIN / ROCK / GREEN",
+    "tagline": "TAKE THE SCENIC ROUTE",
+    "style": "adventure",
+    "music": "Epical_Drums_01",
+    "music_volume": 0.72,
+    "ambient_volume": 0.16,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crossfade": 0.14,
+    "transition": "smoothleft",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3406.MOV",
+        "start": 0.4,
+        "duration": 3.7,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3407.MOV",
+        "start": 0.4,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3063.MOV",
+        "start": 48.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3329.MOV",
+        "start": 56.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_E3069.MOV",
+        "start": 90.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3315.MOV",
+        "start": 6.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3408.HEIC",
+        "duration": 3.0
+      }
+    ]
+  },
+  {
+    "id": "S04_Golden_Hour",
+    "type": "short",
+    "title": "GOLDEN HOUR",
+    "subtitle": "SLOW DOWN BY THE WATER",
+    "tagline": "A MOMENT TO KEEP",
+    "style": "scenic",
+    "music": "Valley_Sunset",
+    "music_volume": 0.7,
+    "ambient_volume": 0.1,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crossfade": 0.14,
+    "transition": "fade",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3287.MOV",
+        "start": 0.1,
+        "duration": 3.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3432.MOV",
+        "start": 0.6,
+        "duration": 3.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3439.HEIC",
+        "duration": 3.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3445.HEIC",
+        "duration": 3.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3446.HEIC",
+        "duration": 3.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3455.HEIC",
+        "duration": 3.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3461.HEIC",
+        "duration": 3.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3481.HEIC",
+        "duration": 3.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3501.HEIC",
+        "duration": 3.5
+      }
+    ]
+  },
+  {
+    "id": "S05_Friends_on_the_Road",
+    "type": "short",
+    "title": "FRIENDS ON THE ROAD",
+    "subtitle": "THE BEST PART OF THE TRIP",
+    "tagline": "GOOD PEOPLE / GOOD PLACES",
+    "style": "warm",
+    "music": "Tears_of_Joy",
+    "music_volume": 0.72,
+    "ambient_volume": 0.1,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crossfade": 0.14,
+    "transition": "fade",
+    "segments": [
+      {
+        "kind": "photo",
+        "file": "IMG_2848 - Copy.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2928.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2945.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3108.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3120.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3132.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3182.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3409.MOV",
+        "start": 2.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3542.HEIC",
+        "duration": 3.0
+      }
+    ]
+  },
+  {
+    "id": "S06_Guwahati_City_Pulse",
+    "type": "short",
+    "title": "GUWAHATI CITY PULSE",
+    "subtitle": "STREETS / STATIONS / STORIES",
+    "tagline": "A CITY IN MOTION",
+    "style": "social",
+    "music": "C_B_P_D",
+    "music_volume": 0.72,
+    "ambient_volume": 0.14,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crossfade": 0.14,
+    "transition": "smoothleft",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "VID_20260824_235223085.mp4",
+        "start": 23.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "VID_20260825_170045871.mp4",
+        "start": 4.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3261.MOV",
+        "start": 2.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3267.MOV",
+        "start": 2.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3045.MOV",
+        "start": 90.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3517.MOV",
+        "start": 1.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2905.HEIC",
+        "duration": 2.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3257.HEIC",
+        "duration": 2.8
+      }
+    ]
+  },
+  {
+    "id": "S07_Monsoon_Mood",
+    "type": "short",
+    "title": "MONSOON MOOD",
+    "subtitle": "MEGHALAYA, AFTER THE RAIN",
+    "tagline": "LET THE CLOUDS ROLL IN",
+    "style": "dreamy",
+    "music": "Forest_Mist_Whispers",
+    "music_volume": 0.7,
+    "ambient_volume": 0.13,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crossfade": 0.14,
+    "transition": "fade",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3063.MOV",
+        "start": 52.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3329.MOV",
+        "start": 110.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3330.MOV",
+        "start": 36.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3406.MOV",
+        "start": 0.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3407.MOV",
+        "start": 4.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3315.MOV",
+        "start": 8.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2985.HEIC",
+        "duration": 3.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3485.HEIC",
+        "duration": 3.5
+      }
+    ]
+  },
+  {
+    "id": "S08_Culture_in_Colour",
+    "type": "short",
+    "title": "CULTURE IN COLOUR",
+    "subtitle": "ART / CRAFT / EVERYDAY LIFE",
+    "tagline": "LOOK CLOSER",
+    "style": "warm",
+    "music": "Discover",
+    "music_volume": 0.72,
+    "ambient_volume": 0.1,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crossfade": 0.14,
+    "transition": "fade",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3267.MOV",
+        "start": 4.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3235.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3246.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3248.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3257.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3365.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3367.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3369.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3371.HEIC",
+        "duration": 3.0
+      }
+    ]
+  },
+  {
+    "id": "S09_River_Reset",
+    "type": "short",
+    "title": "RIVER RESET",
+    "subtitle": "FIND YOUR QUIET PLACE",
+    "tagline": "BREATHE IT IN",
+    "style": "scenic",
+    "music": "Serene_View",
+    "music_volume": 0.68,
+    "ambient_volume": 0.2,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crossfade": 0.14,
+    "transition": "fade",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3287.MOV",
+        "start": 0.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_2983.MOV",
+        "start": 10.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3044.MOV",
+        "start": 1.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3207.HEIC",
+        "duration": 3.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3414.HEIC",
+        "duration": 3.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3421.HEIC",
+        "duration": 3.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3433.HEIC",
+        "duration": 3.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3501.HEIC",
+        "duration": 3.5
+      }
+    ]
+  },
+  {
+    "id": "S10_The_Journey_Home",
+    "type": "short",
+    "title": "THE JOURNEY HOME",
+    "subtitle": "ONE LAST LOOK OUT THE WINDOW",
+    "tagline": "SEE YOU ON THE NEXT ONE",
+    "style": "dreamy",
+    "music": "Feedback_Dreams",
+    "music_volume": 0.7,
+    "ambient_volume": 0.09,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crossfade": 0.14,
+    "transition": "fade",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3580.MOV",
+        "start": 1.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3581.MOV",
+        "start": 2.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3583.MOV",
+        "start": 1.0,
+        "duration": 3.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3584.MOV",
+        "start": 3.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3588.MOV",
+        "start": 0.2,
+        "duration": 3.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3593.MOV",
+        "start": 8.0,
+        "duration": 4.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3577.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3594.HEIC",
+        "duration": 3.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3595.HEIC",
+        "duration": 3.0
+      }
+    ]
+  },
+  {
+    "id": "S11_Memories_in_Monochrome",
+    "type": "short",
+    "title": "MEMORIES IN MONOCHROME",
+    "subtitle": "SOME MOMENTS NEED NO COLOUR",
+    "tagline": "THE FEELING REMAINS",
+    "style": "noir",
+    "music": "Silent_Descent",
+    "music_volume": 0.7,
+    "ambient_volume": 0.08,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crossfade": 0.14,
+    "transition": "fadeblack",
+    "segments": [
+      {
+        "kind": "photo",
+        "file": "IMG_2848 - Copy.HEIC",
+        "duration": 3.4
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2928.HEIC",
+        "duration": 3.4
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3108.HEIC",
+        "duration": 3.4
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3182.HEIC",
+        "duration": 3.4
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3207.HEIC",
+        "duration": 3.4
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3439.HEIC",
+        "duration": 3.4
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3525.HEIC",
+        "duration": 3.4
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3542.HEIC",
+        "duration": 3.4
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3565.HEIC",
+        "duration": 3.4
+      }
+    ]
+  },
+  {
+    "id": "S12_The_Trip_in_Frames",
+    "type": "short",
+    "title": "THE TRIP IN FRAMES",
+    "subtitle": "GUWAHATI TO MEGHALAYA",
+    "tagline": "A FEW FRAMES / A THOUSAND MEMORIES",
+    "style": "vintage",
+    "music": "Just_Keep_Walking",
+    "music_volume": 0.7,
+    "ambient_volume": 0.08,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "crossfade": 0.14,
+    "transition": "smoothleft",
+    "segments": [
+      {
+        "kind": "photo",
+        "file": "IMG_2847 - Copy.HEIC",
+        "duration": 2.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2877.HEIC",
+        "duration": 2.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2928.HEIC",
+        "duration": 2.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2985.HEIC",
+        "duration": 2.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3108.HEIC",
+        "duration": 2.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3182.HEIC",
+        "duration": 2.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3246.HEIC",
+        "duration": 2.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3258.HEIC",
+        "duration": 2.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3365.HEIC",
+        "duration": 2.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3439.HEIC",
+        "duration": 2.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3501.HEIC",
+        "duration": 2.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3516.HEIC",
+        "duration": 2.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3565.HEIC",
+        "duration": 2.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3594.HEIC",
+        "duration": 2.2
+      }
+    ]
+  },
+  {
+    "id": "L06_Luxury_The_Quiet_Luxury",
+    "type": "long",
+    "title": "THE QUIET LUXURY",
+    "subtitle": "SLOW ROADS / OPEN VIEWS / TIME TO BREATHE",
+    "tagline": "MAKE ROOM FOR THE MOMENT",
+    "style": "luxury",
+    "music": "Serene_View",
+    "music_volume": 0.62,
+    "ambient_volume": 0.18,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "crossfade": 0.22,
+    "transition": "fade",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3287.MOV",
+        "start": 0.0,
+        "duration": 4.1,
+        "speed": 0.8
+      },
+      {
+        "kind": "video",
+        "file": "IMG_2983.MOV",
+        "start": 9.0,
+        "duration": 6.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_2984.MOV",
+        "start": 12.0,
+        "duration": 6.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3044.MOV",
+        "start": 0.8,
+        "duration": 6.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3063.MOV",
+        "start": 48.0,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3063.MOV",
+        "start": 95.0,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3315.MOV",
+        "start": 7.5,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3432.MOV",
+        "start": 0.6,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3207.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3414.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3421.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3433.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3434.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3439.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3445.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3446.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3455.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3461.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3481.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3485.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3501.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3508.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3509.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3511.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3518.HEIC",
+        "duration": 4.5
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3552.HEIC",
+        "duration": 4.5
+      }
+    ]
+  },
+  {
+    "id": "L07_Documentary_Road_Journal",
+    "type": "long",
+    "title": "THE ROAD JOURNAL",
+    "subtitle": "A FIELD NOTE FROM GUWAHATI TO MEGHALAYA",
+    "tagline": "THE JOURNEY, AS IT HAPPENED",
+    "style": "documentary",
+    "music": "Forest_Walk",
+    "music_volume": 0.62,
+    "ambient_volume": 0.18,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "crossfade": 0.22,
+    "transition": "smoothleft",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3045.MOV",
+        "start": 86.0,
+        "duration": 8.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3063.MOV",
+        "start": 48.0,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3329.MOV",
+        "start": 55.0,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3330.MOV",
+        "start": 12.0,
+        "duration": 6.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_E3069.MOV",
+        "start": 90.0,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3406.MOV",
+        "start": 0.2,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3407.MOV",
+        "start": 0.4,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3409.MOV",
+        "start": 2.0,
+        "duration": 6.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3315.MOV",
+        "start": 6.5,
+        "duration": 7.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2985.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2986.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2987.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3332.HEIC",
+        "duration": 3.8
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3408.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3414.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3421.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3485.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3508.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3509.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3511.HEIC",
+        "duration": 4.0
+      }
+    ]
+  },
+  {
+    "id": "L08_Nostalgic_The_Days_We_Carry",
+    "type": "long",
+    "title": "THE DAYS WE CARRY",
+    "subtitle": "PEOPLE / PLACES / SMALL MOMENTS",
+    "tagline": "SOME MEMORIES STAY",
+    "style": "nostalgic",
+    "music": "Tears_of_Joy",
+    "music_volume": 0.62,
+    "ambient_volume": 0.18,
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "crossfade": 0.22,
+    "transition": "fade",
+    "segments": [
+      {
+        "kind": "video",
+        "file": "IMG_3409.MOV",
+        "start": 1.0,
+        "duration": 8.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3267.MOV",
+        "start": 0.5,
+        "duration": 11.0,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3045.MOV",
+        "start": 10.0,
+        "duration": 6.5,
+        "speed": 1.0
+      },
+      {
+        "kind": "video",
+        "file": "IMG_3517.MOV",
+        "start": 2.0,
+        "duration": 5.2,
+        "speed": 1.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2848 - Copy.HEIC",
+        "duration": 4.2
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2928.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_2945.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3108.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3120.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3132.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3135.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3139.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3182.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3184.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3235.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3246.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3248.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3257.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3285.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3365.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3367.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3369.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3371.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3379.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3381.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3391.HEIC",
+        "duration": 4.0
+      },
+      {
+        "kind": "photo",
+        "file": "IMG_3542.HEIC",
+        "duration": 4.0
+      }
+    ]
+  }
+]

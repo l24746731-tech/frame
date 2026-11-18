@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<fcpxml version="1.10">
+  <resources>
+    <format id="r1" name="FFVideoFormat1920x1080p24" frameDuration="1/24s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)" />
+    <asset id="r2" name="V3_Title_Cloud_Country.mp4" start="0s" duration="3.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/Morning/10_Cinematic_Studio_V3/02_VFX_Assets/Blender_Title_Sequences/V3_Title_Cloud_Country.mp4" />
+    </asset>
+    <asset id="r3" name="VID_20260824_235223085.mp4" start="0s" duration="100.848133s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/VID_20260824_235223085.mp4" />
+    </asset>
+    <asset id="r4" name="VID_20260825_170045871.mp4" start="0s" duration="27.206544s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/VID_20260825_170045871.mp4" />
+    </asset>
+    <asset id="r5" name="IMG_3406.MOV" start="0s" duration="12.998333s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3406.MOV" />
+    </asset>
+    <asset id="r6" name="IMG_3407.MOV" start="0s" duration="12.700000s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3407.MOV" />
+    </asset>
+    <asset id="r7" name="IMG_E3069.MOV" start="0s" duration="183.433333s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_E3069.MOV" />
+    </asset>
+    <asset id="r8" name="IMG_2983.MOV" start="0s" duration="36.500000s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_2983.MOV" />
+    </asset>
+    <asset id="r9" name="IMG_3287.MOV" start="0s" duration="4.233333s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3287.MOV" />
+    </asset>
+    <asset id="r10" name="IMG_3044.MOV" start="0s" duration="42.266667s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3044.MOV" />
+    </asset>
+    <asset id="r11" name="IMG_3108.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3108.jpg" />
+    </asset>
+    <asset id="r12" name="IMG_3182.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3182.jpg" />
+    </asset>
+    <asset id="r13" name="IMG_3207.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3207.jpg" />
+    </asset>
+    <asset id="r14" name="IMG_3414.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3414.jpg" />
+    </asset>
+    <asset id="r15" name="IMG_3439.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3439.jpg" />
+    </asset>
+    <asset id="r16" name="IMG_3445.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3445.jpg" />
+    </asset>
+    <asset id="r17" name="IMG_3501.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3501.jpg" />
+    </asset>
+    <asset id="r18" name="IMG_3517.MOV" start="0s" duration="12.565000s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3517.MOV" />
+    </asset>
+    <asset id="r19" name="IMG_3258.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3258.jpg" />
+    </asset>
+    <asset id="r20" name="IMG_3565.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3565.jpg" />
+    </asset>
+    <asset id="r21" name="IMG_3580.MOV" start="0s" duration="20.931700s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3580.MOV" />
+    </asset>
+    <asset id="r22" name="IMG_3594.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3594.jpg" />
+    </asset>
+  </resources>
+  <library>
+    <event name="FINAL_V3_01_Between_Clouds_Directors_Cut">
+      <project name="BETWEEN CLOUD &amp; STONE">
+        <sequence format="r1" duration="91.100000s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <asset-clip name="V3_Title_Cloud_Country.mp4" ref="r2" offset="0.000000s" start="0.000000s" duration="3.000000s" />
+            <asset-clip name="VID_20260824_235223085.mp4" ref="r3" offset="3.000000s" start="4.000000s" duration="5.000000s" />
+            <asset-clip name="VID_20260825_170045871.mp4" ref="r4" offset="8.000000s" start="1.000000s" duration="4.700000s" />
+            <asset-clip name="IMG_3406.MOV" ref="r5" offset="12.700000s" start="0.600000s" duration="5.300000s" />
+            <asset-clip name="IMG_3407.MOV" ref="r6" offset="18.000000s" start="0.600000s" duration="6.000000s" />
+            <asset-clip name="IMG_E3069.MOV" ref="r7" offset="24.000000s" start="52.000000s" duration="6.500000s" />
+            <asset-clip name="IMG_2983.MOV" ref="r8" offset="30.500000s" start="8.000000s" duration="5.200000s" />
+            <asset-clip name="IMG_3287.MOV" ref="r9" offset="35.700000s" start="0.000000s" duration="4.200000s" />
+            <asset-clip name="IMG_3044.MOV" ref="r10" offset="39.900000s" start="0.500000s" duration="5.400000s" />
+            <asset-clip name="IMG_3108.jpg" ref="r11" offset="45.300000s" start="0.000000s" duration="3.500000s" />
+            <asset-clip name="IMG_3182.jpg" ref="r12" offset="48.800000s" start="0.000000s" duration="3.500000s" />
+            <asset-clip name="IMG_3207.jpg" ref="r13" offset="52.300000s" start="0.000000s" duration="3.500000s" />
+            <asset-clip name="IMG_3414.jpg" ref="r14" offset="55.800000s" start="0.000000s" duration="3.500000s" />
+            <asset-clip name="IMG_3439.jpg" ref="r15" offset="59.300000s" start="0.000000s" duration="3.500000s" />
+            <asset-clip name="IMG_3445.jpg" ref="r16" offset="62.800000s" start="0.000000s" duration="3.500000s" />
+            <asset-clip name="IMG_3501.jpg" ref="r17" offset="66.300000s" start="0.000000s" duration="3.500000s" />
+            <asset-clip name="IMG_3517.MOV" ref="r18" offset="69.800000s" start="0.400000s" duration="5.200000s" />
+            <asset-clip name="IMG_3258.jpg" ref="r19" offset="75.000000s" start="0.000000s" duration="3.300000s" />
+            <asset-clip name="IMG_3565.jpg" ref="r20" offset="78.300000s" start="0.000000s" duration="3.400000s" />
+            <asset-clip name="IMG_3580.MOV" ref="r21" offset="81.700000s" start="2.500000s" duration="5.400000s" />
+            <asset-clip name="IMG_3594.jpg" ref="r22" offset="87.100000s" start="0.000000s" duration="4.000000s" />
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

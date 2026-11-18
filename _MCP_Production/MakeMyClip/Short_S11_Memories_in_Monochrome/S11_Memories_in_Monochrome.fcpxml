@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+<resources>
+<format id="r1" frameDuration="1/30s" width="1080" height="1920"/>
+<format id="r2" frameDuration="1/30s" width="1080" height="1920"/>
+<asset id="r3" name="IMG_2848 - Copy" start="0s" duration="6s" hasVideo="1" format="r2" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S11_Memories_in_Monochrome/imports/photos_portrait/IMG_2848%20-%20Copy.mp4"/></asset>
+<asset id="r4" name="IMG_2928" start="0s" duration="6s" hasVideo="1" format="r2" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S11_Memories_in_Monochrome/imports/photos_portrait/IMG_2928.mp4"/></asset>
+<asset id="r5" name="IMG_3108" start="0s" duration="6s" hasVideo="1" format="r2" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S11_Memories_in_Monochrome/imports/photos_portrait/IMG_3108.mp4"/></asset>
+<asset id="r6" name="IMG_3182" start="0s" duration="6s" hasVideo="1" format="r2" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S11_Memories_in_Monochrome/imports/photos_portrait/IMG_3182.mp4"/></asset>
+<asset id="r7" name="IMG_3207" start="0s" duration="6s" hasVideo="1" format="r2" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S11_Memories_in_Monochrome/imports/photos_portrait/IMG_3207.mp4"/></asset>
+<asset id="r8" name="IMG_3439" start="0s" duration="6s" hasVideo="1" format="r2" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S11_Memories_in_Monochrome/imports/photos_portrait/IMG_3439.mp4"/></asset>
+<asset id="r9" name="IMG_3525" start="0s" duration="6s" hasVideo="1" format="r2" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S11_Memories_in_Monochrome/imports/photos_portrait/IMG_3525.mp4"/></asset>
+<asset id="r10" name="IMG_3542" start="0s" duration="6s" hasVideo="1" format="r2" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S11_Memories_in_Monochrome/imports/photos_portrait/IMG_3542.mp4"/></asset>
+<asset id="r11" name="IMG_3565" start="0s" duration="6s" hasVideo="1" format="r2" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S11_Memories_in_Monochrome/imports/photos_portrait/IMG_3565.mp4"/></asset>
+<effect id="r12" name="Basic Title" uid=".../Titles.localized/Bumper:Opener.localized/Basic Title.localized/Basic Title.moti"/>
+<effect id="r13" name="Cross Dissolve" uid="FxPlug:4731E73A-8DAC-4113-9A30-AE85B1761265"/>
+<effect id="r14" name="Audio Crossfade" uid="FFAudioTransition"/>
+</resources>
+<library><event name="MakeMyClip"><project name="S11_Memories_in_Monochrome"><sequence format="r1" duration="141/5s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k"><spine>
+<asset-clip ref="r3" offset="0s" name="IMG_2848 - Copy" start="0s" duration="49/15s" format="r2"><title ref="r12" lane="1" offset="3/5s" name="MEMORIES IN MONOCHROME" start="3600s" duration="29/10s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 893"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts1">MEMORIES IN MONOCHROME</text-style></text><text-style-def id="ts1"><text-style font="Helvetica" fontSize="54" fontColor="1 1 1 1" alignment="center"/></text-style-def></title></asset-clip>
+<transition name="Cross Dissolve" offset="31/10s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r4" offset="49/15s" name="IMG_2928" start="1/6s" duration="31/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="31/5s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r5" offset="191/30s" name="IMG_3108" start="1/6s" duration="31/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="93/10s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r6" offset="142/15s" name="IMG_3182" start="1/6s" duration="31/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="62/5s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r7" offset="377/30s" name="IMG_3207" start="1/6s" duration="31/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="31/2s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r8" offset="47/3s" name="IMG_3439" start="1/6s" duration="31/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="93/5s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r9" offset="563/30s" name="IMG_3525" start="1/6s" duration="31/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="217/10s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r10" offset="328/15s" name="IMG_3542" start="1/6s" duration="31/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="124/5s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r11" offset="749/30s" name="IMG_3565" start="1/6s" duration="97/30s" format="r2"><title ref="r12" lane="1" offset="3/5s" name="THE FEELING REMAINS" start="3600s" duration="12/5s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 -906"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts2">THE FEELING REMAINS</text-style></text><text-style-def id="ts2"><text-style font="Helvetica" fontSize="28" fontColor="1 1 1 1" alignment="center"/></text-style-def></title></asset-clip>
+</spine></sequence></project></event></library>
+</fcpxml>

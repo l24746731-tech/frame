@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "rev": 3,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "media",
+          "id": "clip_58b2b674",
+          "startSec": 0,
+          "effects": [],
+          "mediaId": "m_15091afd7bf3",
+          "sourceInSec": 0,
+          "sourceOutSec": 5.5
+        },
+        {
+          "kind": "text",
+          "id": "clip_61243aec",
+          "startSec": 0,
+          "effects": [],
+          "text": "GUWAHATI AFTER DARK",
+          "durationSec": 2,
+          "style": {
+            "fontSize": 58,
+            "color": "#ffffff",
+            "background": null,
+            "anchor": "center"
+          }
+        }
+      ],
+      "transitions": [],
+      "muted": false
+    }
+  ]
+}

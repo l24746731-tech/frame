@@ -1,0 +1,10 @@
+﻿obscura.exe : Fetching https://mixkit.co/free-stock-music/ambient/...
+At line:1 char:1
++ & 'C:\Tools\Obscura\obscura.exe' fetch 'https://mixkit.co/free-stock- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Fetching https:...sic/ambient/...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Page loaded: https://mixkit.co/free-stock-music/ambient/ - "Just a moment..."
+https://www.cloudflare.com?utm_source=challenge&utm_campaign=m	Cloudflare
+https://www.cloudflare.com/privacypolicy/	Privacy

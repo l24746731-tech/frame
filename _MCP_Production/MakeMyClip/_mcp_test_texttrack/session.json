@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "rev": 2,
+  "entries": [
+    {
+      "id": "op_850e3bf8",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\_mcp_test_texttrack\\imports\\videos\\a.mp4"
+      },
+      "result": {
+        "mediaId": "m_fb40e34c6c1d",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\_mcp_test_texttrack\\imports\\videos\\a.mp4",
+          "durationSec": 100.85,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 29.54
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:39:24.994Z"
+    },
+    {
+      "id": "op_2c328598",
+      "timestamp": "2026-11-15T17:39:32.814Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\_mcp_test_texttrack\\imports\\videos\\b.mp4"
+      },
+      "result": {
+        "mediaId": "m_2a96d6fe4d8a",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\_mcp_test_texttrack\\imports\\videos\\b.mp4",
+          "durationSec": 27.21,
+          "video": {
+            "codec": "h264",
+            "width": 3840,
+            "height": 2160,
+            "fps": 29.88
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      }
+    }
+  ]
+}

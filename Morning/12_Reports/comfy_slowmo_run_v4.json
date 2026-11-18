@@ -1,0 +1,57 @@
+{
+  "status": "failed",
+  "workflow": {
+    "1": {
+      "class_type": "VHS_LoadVideoFFmpeg",
+      "inputs": {
+        "video": "Morning_SlowMo_Source.mp4",
+        "force_rate": 30.0,
+        "custom_width": 1280,
+        "custom_height": 720,
+        "frame_load_cap": 120,
+        "start_time": 0.0,
+        "format": "None"
+      }
+    },
+    "2": {
+      "class_type": "RTXVideoFrameGeneration",
+      "inputs": {
+        "images": [
+          "1",
+          0
+        ],
+        "generation_type": {
+          "generation_type": "frame rate multiplier",
+          "multiplier": 2
+        },
+        "mode": "MEDIUM",
+        "automatic_shot_change_detection": true,
+        "shot_change": false,
+        "image_encoding": "8-bit RGB"
+      }
+    },
+    "3": {
+      "class_type": "VHS_VideoCombine",
+      "inputs": {
+        "images": [
+          "2",
+          0
+        ],
+        "frame_rate": 30.0,
+        "loop_count": 0,
+        "filename_prefix": "Morning/VFX_SlowMotion_2x",
+        "format": "video/nvenc_h264-mp4",
+        "pix_fmt": "yuv420p",
+        "bitrate": 12,
+        "megabit": true,
+        "save_metadata": true,
+        "pingpong": false,
+        "save_output": true
+      }
+    }
+  },
+  "prompt_id": "0aed9da7-82a1-4992-b865-a0195ee51195",
+  "submitted_at": "2026-11-17T00:53:14",
+  "messages": null,
+  "outputs": {}
+}

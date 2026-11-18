@@ -1,0 +1,904 @@
+[
+  {
+    "file": "01_The_Way_to_the_Clouds.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\01_The_Way_to_the_Clouds.mp4",
+    "bytes": 65118645,
+    "folder": "Longform_16x9",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "66.041667"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "18648/793",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 66.041667,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\01_The_Way_to_the_Clouds_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\01_The_Way_to_the_Clouds_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\01_The_Way_to_the_Clouds_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\01_The_Way_to_the_Clouds_f4.jpg"
+    ]
+  },
+  {
+    "file": "02_Shillong_After_Dark.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\02_Shillong_After_Dark.mp4",
+    "bytes": 83067992,
+    "folder": "Longform_16x9",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "90.083333"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "24/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 90.083333,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\02_Shillong_After_Dark_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\02_Shillong_After_Dark_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\02_Shillong_After_Dark_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\02_Shillong_After_Dark_f4.jpg"
+    ]
+  },
+  {
+    "file": "03_Monsoon_Miles.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\03_Monsoon_Miles.mp4",
+    "bytes": 83803257,
+    "folder": "Longform_16x9",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "69.250000"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "24/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 69.25,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\03_Monsoon_Miles_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\03_Monsoon_Miles_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\03_Monsoon_Miles_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\03_Monsoon_Miles_f4.jpg"
+    ]
+  },
+  {
+    "file": "04_People_Places_Memories.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\04_People_Places_Memories.mp4",
+    "bytes": 98565372,
+    "folder": "Longform_16x9",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "117.208333"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "24/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 117.208333,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\04_People_Places_Memories_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\04_People_Places_Memories_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\04_People_Places_Memories_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\04_People_Places_Memories_f4.jpg"
+    ]
+  },
+  {
+    "file": "05_The_Quieter_Side.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\05_The_Quieter_Side.mp4",
+    "bytes": 99339030,
+    "folder": "Longform_16x9",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "112.041667"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "32028/1345",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 112.041667,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\05_The_Quieter_Side_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\05_The_Quieter_Side_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\05_The_Quieter_Side_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\05_The_Quieter_Side_f4.jpg"
+    ]
+  },
+  {
+    "file": "L06_Luxury_The_Quiet_Luxury.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\L06_Luxury_The_Quiet_Luxury.mp4",
+    "bytes": 98133339,
+    "folder": "Longform_16x9",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "112.041667"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "32028/1345",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 112.041667,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\L06_Luxury_The_Quiet_Luxury_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\L06_Luxury_The_Quiet_Luxury_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\L06_Luxury_The_Quiet_Luxury_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\L06_Luxury_The_Quiet_Luxury_f4.jpg"
+    ]
+  },
+  {
+    "file": "L07_Documentary_Road_Journal.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\L07_Documentary_Road_Journal.mp4",
+    "bytes": 83216001,
+    "folder": "Longform_16x9",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "69.250000"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "24/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 69.25,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\L07_Documentary_Road_Journal_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\L07_Documentary_Road_Journal_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\L07_Documentary_Road_Journal_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\L07_Documentary_Road_Journal_f4.jpg"
+    ]
+  },
+  {
+    "file": "L08_Nostalgic_The_Days_We_Carry.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\L08_Nostalgic_The_Days_We_Carry.mp4",
+    "bytes": 105601415,
+    "folder": "Longform_16x9",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "117.208333"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "24/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 117.208333,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\L08_Nostalgic_The_Days_We_Carry_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\L08_Nostalgic_The_Days_We_Carry_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\L08_Nostalgic_The_Days_We_Carry_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\L08_Nostalgic_The_Days_We_Carry_f4.jpg"
+    ]
+  },
+  {
+    "file": "S01_Meghalaya_in_Motion.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S01_Meghalaya_in_Motion.mp4",
+    "bytes": 39987966,
+    "folder": "Shorts_9x16",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "27.533333"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "30/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 27.533333,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S01_Meghalaya_in_Motion_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S01_Meghalaya_in_Motion_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S01_Meghalaya_in_Motion_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S01_Meghalaya_in_Motion_f4.jpg"
+    ]
+  },
+  {
+    "file": "S02_Shillong_After_Dark.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S02_Shillong_After_Dark.mp4",
+    "bytes": 28746001,
+    "folder": "Shorts_9x16",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "26.333333"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "30/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 26.333333,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S02_Shillong_After_Dark_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S02_Shillong_After_Dark_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S02_Shillong_After_Dark_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S02_Shillong_After_Dark_f4.jpg"
+    ]
+  },
+  {
+    "file": "S03_The_Road_to_the_Hills.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S03_The_Road_to_the_Hills.mp4",
+    "bytes": 49864800,
+    "folder": "Shorts_9x16",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "25.866667"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "30/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 25.866667,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S03_The_Road_to_the_Hills_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S03_The_Road_to_the_Hills_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S03_The_Road_to_the_Hills_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S03_The_Road_to_the_Hills_f4.jpg"
+    ]
+  },
+  {
+    "file": "S04_Golden_Hour.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S04_Golden_Hour.mp4",
+    "bytes": 22780411,
+    "folder": "Shorts_9x16",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "30.400000"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "30/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 30.4,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S04_Golden_Hour_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S04_Golden_Hour_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S04_Golden_Hour_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S04_Golden_Hour_f4.jpg"
+    ]
+  },
+  {
+    "file": "S05_Friends_on_the_Road.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S05_Friends_on_the_Road.mp4",
+    "bytes": 19287500,
+    "folder": "Shorts_9x16",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "26.900000"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "avg_frame_rate": "30/1"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 26.9,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S05_Friends_on_the_Road_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S05_Friends_on_the_Road_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S05_Friends_on_the_Road_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S05_Friends_on_the_Road_f4.jpg"
+    ]
+  },
+  {
+    "file": "S06_Guwahati_City_Pulse.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S06_Guwahati_City_Pulse.mp4",
+    "bytes": 50130458,
+    "folder": "Shorts_9x16",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "28.633333"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt470bg",
+      "avg_frame_rate": "30/1"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 28.633333,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S06_Guwahati_City_Pulse_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S06_Guwahati_City_Pulse_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S06_Guwahati_City_Pulse_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S06_Guwahati_City_Pulse_f4.jpg"
+    ]
+  },
+  {
+    "file": "S07_Monsoon_Mood.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S07_Monsoon_Mood.mp4",
+    "bytes": 51645010,
+    "folder": "Shorts_9x16",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "30.033333"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "30/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 30.033333,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S07_Monsoon_Mood_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S07_Monsoon_Mood_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S07_Monsoon_Mood_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S07_Monsoon_Mood_f4.jpg"
+    ]
+  },
+  {
+    "file": "S08_Culture_in_Colour.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S08_Culture_in_Colour.mp4",
+    "bytes": 21964629,
+    "folder": "Shorts_9x16",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "26.900000"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "30/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 26.9,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S08_Culture_in_Colour_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S08_Culture_in_Colour_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S08_Culture_in_Colour_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S08_Culture_in_Colour_f4.jpg"
+    ]
+  },
+  {
+    "file": "S09_River_Reset.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S09_River_Reset.mp4",
+    "bytes": 33487593,
+    "folder": "Shorts_9x16",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "28.533333"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "30/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 28.533333,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S09_River_Reset_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S09_River_Reset_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S09_River_Reset_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S09_River_Reset_f4.jpg"
+    ]
+  },
+  {
+    "file": "S10_The_Journey_Home.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S10_The_Journey_Home.mp4",
+    "bytes": 45130540,
+    "folder": "Shorts_9x16",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "30.900000"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "avg_frame_rate": "30/1",
+      "side_data_list": [
+        {}
+      ]
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 30.9,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S10_The_Journey_Home_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S10_The_Journey_Home_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S10_The_Journey_Home_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S10_The_Journey_Home_f4.jpg"
+    ]
+  },
+  {
+    "file": "S11_Memories_in_Monochrome.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S11_Memories_in_Monochrome.mp4",
+    "bytes": 10724162,
+    "folder": "Shorts_9x16",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "29.500000"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuvj420p",
+      "color_space": "bt709",
+      "avg_frame_rate": "30/1"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 29.5,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S11_Memories_in_Monochrome_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S11_Memories_in_Monochrome_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S11_Memories_in_Monochrome_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S11_Memories_in_Monochrome_f4.jpg"
+    ]
+  },
+  {
+    "file": "S12_The_Trip_in_Frames.mp4",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S12_The_Trip_in_Frames.mp4",
+    "bytes": 16686113,
+    "folder": "Shorts_9x16",
+    "format": {
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "29.000000"
+    },
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuvj420p",
+      "color_space": "bt709",
+      "avg_frame_rate": "30/1"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "avg_frame_rate": "0/0"
+    },
+    "duration_s": 29.0,
+    "has_audio": true,
+    "decode_ok": true,
+    "decode_error": null,
+    "black_intervals": [],
+    "silence_intervals": [],
+    "analysis_exit_code": 0,
+    "flags": [],
+    "review_frames": [
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S12_The_Trip_in_Frames_f1.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S12_The_Trip_in_Frames_f2.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S12_The_Trip_in_Frames_f3.jpg",
+      "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\S12_The_Trip_in_Frames_f4.jpg"
+    ]
+  }
+]

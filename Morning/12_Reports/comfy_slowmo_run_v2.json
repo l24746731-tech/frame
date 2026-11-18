@@ -1,0 +1,101 @@
+{
+  "status": "failed",
+  "source": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\03_Monsoon_Miles.mp4",
+  "input": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\input\\Morning_SlowMo_Source.mp4",
+  "input_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "30/1",
+        "side_data_list": [
+          {}
+        ]
+      }
+    ],
+    "format": {
+      "duration": "4.000000"
+    }
+  },
+  "graph": {
+    "1": {
+      "class_type": "LoadVideo",
+      "inputs": {
+        "file": "Morning_SlowMo_Source.mp4"
+      }
+    },
+    "2": {
+      "class_type": "GetVideoComponents",
+      "inputs": {
+        "video": [
+          "1",
+          0
+        ]
+      }
+    },
+    "3": {
+      "class_type": "RTXVideoFrameGeneration",
+      "inputs": {
+        "images": [
+          "2",
+          0
+        ],
+        "generation_type": {
+          "type": "frame rate multiplier",
+          "multiplier": 2
+        },
+        "mode": "MEDIUM",
+        "automatic_shot_change_detection": true,
+        "shot_change": false,
+        "image_encoding": "8-bit RGB"
+      }
+    },
+    "4": {
+      "class_type": "VHS_VideoCombine",
+      "inputs": {
+        "images": [
+          "3",
+          0
+        ],
+        "frame_rate": 30.0,
+        "loop_count": 0,
+        "filename_prefix": "Morning/VFX_SlowMotion_2x",
+        "format": "video/nvenc_h264-mp4",
+        "pix_fmt": "yuv420p",
+        "bitrate": 12,
+        "megabit": true,
+        "save_metadata": true,
+        "pingpong": false,
+        "save_output": true
+      }
+    }
+  },
+  "submitted_at": "2026-11-17T00:51:02",
+  "prompt_id": "e1e120c8-7c84-44af-8f8b-bacce03648dc",
+  "messages": null,
+  "outputs": {
+    "1": {
+      "images": [
+        {
+          "filename": "Morning_SlowMo_Source.mp4",
+          "subfolder": "",
+          "type": "input",
+          "metadata": {
+            "kind": "video",
+            "width": 1280,
+            "height": 720,
+            "duration": 4.0,
+            "fps": 30.0,
+            "frame_count": 120
+          }
+        }
+      ],
+      "animated": [
+        true
+      ]
+    }
+  }
+}

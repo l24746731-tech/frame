@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "rev": 1,
+  "entries": [
+    {
+      "id": "op_8e409db4",
+      "timestamp": "2026-11-15T16:22:39.250Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\02_Audio\\Vastness.mp3"
+      },
+      "result": {
+        "mediaId": "m_4140dffb16b1",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\02_Audio\\Vastness.mp3",
+          "durationSec": 229.85,
+          "video": null,
+          "audio": {
+            "codec": "mp3",
+            "sampleRate": 44100,
+            "channels": "stereo"
+          }
+        }
+      }
+    }
+  ]
+}

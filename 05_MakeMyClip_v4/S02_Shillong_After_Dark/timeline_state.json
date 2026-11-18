@@ -1,0 +1,147 @@
+{
+  "rev": 40,
+  "durationSec": 32.2,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_4c0827b5",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "SHILLONG AFTER DARK"
+        },
+        {
+          "id": "clip_86363c85",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 6.5,
+          "durationSec": 4,
+          "label": "m_370cacf51a99"
+        },
+        {
+          "id": "clip_701983a4",
+          "kind": "media",
+          "startSec": 6.5,
+          "endSec": 10.5,
+          "durationSec": 4,
+          "label": "m_2784b7f24704"
+        },
+        {
+          "id": "clip_b3fc371b",
+          "kind": "media",
+          "startSec": 10.5,
+          "endSec": 14.8,
+          "durationSec": 4.300000000000001,
+          "label": "m_15091afd7bf3"
+        },
+        {
+          "id": "clip_a5be4ae9",
+          "kind": "media",
+          "startSec": 14.8,
+          "endSec": 17.8,
+          "durationSec": 3,
+          "label": "m_85038019abc7"
+        },
+        {
+          "id": "clip_8ad759ba",
+          "kind": "media",
+          "startSec": 17.8,
+          "endSec": 20.8,
+          "durationSec": 3,
+          "label": "m_feebc635cb0c"
+        },
+        {
+          "id": "clip_d831d787",
+          "kind": "media",
+          "startSec": 20.8,
+          "endSec": 23.8,
+          "durationSec": 3,
+          "label": "m_6bb97060e906"
+        },
+        {
+          "id": "clip_834a5ad9",
+          "kind": "media",
+          "startSec": 23.8,
+          "endSec": 26.8,
+          "durationSec": 3,
+          "label": "m_a9717ef43432"
+        },
+        {
+          "id": "clip_476a5a4f",
+          "kind": "media",
+          "startSec": 26.8,
+          "endSec": 29.8,
+          "durationSec": 3,
+          "label": "m_0a159eab41c0"
+        },
+        {
+          "id": "clip_ec5fb7c4",
+          "kind": "text",
+          "startSec": 29.8,
+          "endSec": 32.2,
+          "durationSec": 2.4,
+          "label": "AFTER HOURS IN SHILLONG"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_476a5a4f",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4c0827b5",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_701983a4",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_834a5ad9",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_86363c85",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_8ad759ba",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_a5be4ae9",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_b3fc371b",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_d831d787",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}

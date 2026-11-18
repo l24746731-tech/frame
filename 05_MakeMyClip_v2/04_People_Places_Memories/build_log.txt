@@ -1,0 +1,239 @@
+## new rc=0
+{
+  "created": true,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24
+}
+
+
+## title rc=0
+{
+  "added": "text",
+  "clipId": "clip_ad71e3d5",
+  "trackId": "v0",
+  "startSec": 0
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_fca9983b",
+  "mediaId": "m_19bc934276db",
+  "trackId": "v0",
+  "startSec": 2.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_ad71e3d5",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_ff352504",
+  "mediaId": "m_d76faf2f4356",
+  "trackId": "v0",
+  "startSec": 10.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_fca9983b",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_22a54814",
+  "mediaId": "m_082ee791ac99",
+  "trackId": "v0",
+  "startSec": 21.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_ff352504",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_419ae083",
+  "mediaId": "m_370cacf51a99",
+  "trackId": "v0",
+  "startSec": 28
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_22a54814",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## end rc=0
+{
+  "added": "text",
+  "clipId": "clip_599f33e7",
+  "trackId": "v0",
+  "startSec": 33.2
+}
+
+
+## end_transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_419ae083",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## show rc=0
+{
+  "rev": 12,
+  "durationSec": 35.6,
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_ad71e3d5",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "PEOPLE, PLACES, MEMORIES"
+        },
+        {
+          "id": "clip_fca9983b",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 10.5,
+          "durationSec": 8,
+          "label": "m_19bc934276db"
+        },
+        {
+          "id": "clip_ff352504",
+          "kind": "media",
+          "startSec": 10.5,
+          "endSec": 21.5,
+          "durationSec": 11,
+          "label": "m_d76faf2f4356"
+        },
+        {
+          "id": "clip_22a54814",
+          "kind": "media",
+          "startSec": 21.5,
+          "endSec": 28,
+          "durationSec": 6.5,
+          "label": "m_082ee791ac99"
+        },
+        {
+          "id": "clip_419ae083",
+          "kind": "media",
+          "startSec": 28,
+          "endSec": 33.2,
+          "durationSec": 5.2,
+          "label": "m_370cacf51a99"
+        },
+        {
+          "id": "clip_599f33e7",
+          "kind": "text",
+          "startSec": 33.2,
+          "endSec": 35.6,
+          "durationSec": 2.4,
+          "label": "SOME DAYS STAY FOREVER"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_22a54814",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_419ae083",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_ad71e3d5",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_fca9983b",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_ff352504",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}
+
+
+## fcpxml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\04_People_Places_Memories\\04_People_Places_Memories.fcpxml",
+  "format": "fcpxml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\04_People_Places_Memories\\04_People_Places_Memories.fcpxml"
+  ],
+  "durationSec": 34.125,
+  "notes": [
+    "Text background boxes aren't carried: Basic Title has no box, so captions and titles show without theirs. Add one in the editor."
+  ]
+}
+
+
+## xmeml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\04_People_Places_Memories\\04_People_Places_Memories.xml",
+  "format": "xmeml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\04_People_Places_Memories\\04_People_Places_Memories.xml",
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\04_People_Places_Memories\\04_People_Places_Memories.srt"
+  ],
+  "durationSec": 34.125,
+  "notes": [
+    "Text clips on the picture track become a background-color matte; their words are in the SRT captions.",
+    "A transition between a clip with sound and one without isn't carried on that track.",
+    "Text is written as SRT captions next to the XML (words and timing only — not color, size, position or background). Import the .srt into the editor and put it on a caption or subtitle track."
+  ]
+}

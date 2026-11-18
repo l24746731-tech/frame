@@ -1,0 +1,108 @@
+# AI model endpoints. Reference configuration: single RTX 5060 Ti 16GB
+# with phase execution (AGENT.md §38/§39). Models are replaceable parts —
+# change them here, never in code.
+
+models:
+
+  vision:
+    provider: transformers               # or: openai-compatible + base_url
+    model: Qwen/Qwen3-VL-4B-Instruct
+    device: auto
+
+  # Three ways to run the Director LLM:
+  #
+  # (a) transformers (default) — loads in-process like the other local
+  #     models: auto-download to the HF cache, no extra software. 4-bit
+  #     NF4 keeps an 8B model well inside 16 GB. Slower generation than
+  #     llama.cpp on the same GPU.
+  #
+  # (b) llama-server — faster. AI Director starts/stops a llama.cpp server
+  #     itself around the director phase; requires llama.cpp installed
+  #     (winget install ggml.llamacpp). Reuses an already-running server
+  #     on the port:
+  #       director:
+  #         provider: llama-server
+  #         model: Qwen/Qwen3-8B-GGUF:Q4_K_M    # -hf ref, or a local .gguf path
+  #         context_length: 16384
+  #         extra: { binary: llama-server, port: 8102, startup_timeout: 900 }
+  #
+  # (c) openai-compatible — you run any OpenAI-compatible server yourself:
+  #       director:
+  #         provider: openai-compatible
+  #         base_url: http://127.0.0.1:8102/v1
+  #         model: qwen3-8b-q4
+  #         context_length: 16384
+  #
+  # Bigger models via config/local.yaml (gitignored, merged over this
+  # file). Two proven recipes for a 16GB GPU:
+  #
+  # (1) MoE director (needs ~24GB free RAM): experts in system RAM,
+  #     attention/KV on the GPU:
+  #       models:
+  #         director:
+  #           provider: llama-server
+  #           model: unsloth/Qwen3.6-35B-A3B-GGUF:Q4_K_M   # ~20GB download
+  #           context_length: 16384
+  #           extra: { binary: llama-server, port: 8102,
+  #                    startup_timeout: 1800,
+  #                    extra_args: ["--n-cpu-moe", "99"] }
+  #
+  # (2) One multimodal model for BOTH vision and director (same port —
+  #     whichever phase runs starts the server; it is stopped between
+  #     phases so other models get the GPU). Fresh footage analysis is
+  #     slower than with the 4B VLM:
+  #       models:
+  #         vision: &big_vlm
+  #           provider: llama-server
+  #           model: unsloth/Qwen3.8-27B-GGUF:UD-IQ3_XXS   # ~12GB, fits 16GB
+  #           context_length: 12288
+  #           extra: { binary: llama-server, port: 8102,
+  #                    startup_timeout: 1800,
+  #                    extra_args: ["--mmproj", "/path/to/mmproj-Qwen3.8-27B-Q8_0.gguf"] }
+  #         director: *big_vlm
+  director:
+    provider: transformers
+    model: Qwen/Qwen3-8B
+    context_length: 16384
+    extra: { quantization: 4bit }
+
+  # vLLM (or SGLang, TGI, …): every HTTP workload speaks the OpenAI
+  # dialect, so point provider: openai-compatible + base_url at a vLLM
+  # server for director/vision (chat completions, incl. image_url) and
+  # embedding (/v1/embeddings). Note vLLM holds its VRAM permanently —
+  # on a single 16GB GPU that fights the phase execution of in-process
+  # models, so prefer it when vLLM runs on a second GPU or another host.
+
+  speech:
+    provider: faster-whisper
+    model: large-v3-turbo
+    device: auto
+    compute_type: float16
+
+  # Any sentence-transformers model works; asymmetric retrieval models
+  # (e.g. nvidia/Nemotron-3-Embed-1B-BF16) get their query:/passage:
+  # prompts applied automatically. Switching models re-embeds cached
+  # segments on the next analyze.
+  embedding:
+    provider: sentence-transformers      # official path for Qwen3-VL-Embedding
+    model: Qwen/Qwen3-VL-Embedding-2B
+    device: auto
+
+  # --- Music-library analysis (BGM feature, optional) ---------------------
+  # CLAP: audio-text embeddings for zero-shot mood/genre tags (~600MB).
+  music_embedding:
+    provider: transformers
+    model: laion/clap-htsat-unfused
+    device: auto
+
+  # Audio LLM writing a free-text description per track. Text output only
+  # (the Talker is never loaded). NOTE: first run downloads the full BF16
+  # repository (~22GB) even for the 4-bit load.
+  #   - low VRAM alternative:  model: Qwen/Qwen2.5-Omni-3B
+  #   - future models: swap `model` and extra.model_class
+  #   - disable descriptions:  provider: none
+  music_understanding:
+    provider: transformers
+    model: Qwen/Qwen2.5-Omni-7B
+    device: auto
+    extra: { quantization: 4bit, max_audio_seconds: 30 }

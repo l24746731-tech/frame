@@ -1,0 +1,192 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_call:
+
+jobs:
+  go-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go-orchestrator/go.mod
+          cache-dependency-path: |
+            go-orchestrator/go.sum
+            gen/go/go.sum
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: bufbuild/buf-action@v1
+        with:
+          version: '1.72.0'
+          setup_only: true
+      - name: Generate protobuf clients
+        run: bash scripts/generate-proto.sh
+      - name: Build Go orchestrator
+        run: |
+          cd go-orchestrator
+          go build ./...
+          mkdir -p bin
+          go build -o bin/premierpro-mcp ./cmd/server
+      - name: Test Go code
+        run: cd go-orchestrator && go test ./...
+      - name: Vet Go code
+        run: cd go-orchestrator && go vet ./...
+      - name: Smoke MCP profiles over stdio
+        run: |
+          MCP_SERVER_BIN="$PWD/go-orchestrator/bin/premierpro-mcp" MCP_TOOL_PROFILE=standard node scripts/smoke-mcp.js
+          MCP_SERVER_BIN="$PWD/go-orchestrator/bin/premierpro-mcp" MCP_TOOL_PROFILE=all,unsafe node scripts/smoke-mcp.js
+
+  rust-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Test the declared MSRV; the Docker build uses the current stable line.
+      - uses: dtolnay/rust-toolchain@1.85.0
+        with:
+          components: clippy
+      - name: Build Rust engine
+        run: cd rust-engine && cargo build --locked --all-targets
+      - name: Lint Rust engine
+        run: cd rust-engine && cargo clippy --locked --all-targets -- -D warnings
+      - name: Run Rust tests
+        run: cd rust-engine && cargo test --locked --all-targets
+
+  python-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            python-intelligence/pyproject.toml
+            python-intelligence/constraints.txt
+      - uses: bufbuild/buf-action@v1
+        with:
+          version: '1.72.0'
+          setup_only: true
+      - name: Generate protobuf clients
+        run: bash scripts/generate-proto.sh
+      - name: Install Python service and test dependencies
+        run: python -m pip install --constraint python-intelligence/constraints.txt -e "./python-intelligence[dev]"
+      - name: Lint Python service
+        run: cd python-intelligence && python -m ruff check src/
+      - name: Type-check Python service
+        run: cd python-intelligence && python -m mypy src/
+      - name: Run Python tests
+        run: cd python-intelligence && PYTHONPATH=../gen/python:. python -m pytest tests/ -v
+
+  typescript-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: |
+            ts-bridge/package-lock.json
+            cli/package-lock.json
+            cep-panel/package-lock.json
+      - name: Install and build ts-bridge
+        run: cd ts-bridge && npm ci && npm run build && npm test
+      - name: Install and build CLI
+        run: cd cli && npm ci && npm run typecheck && npm test
+      - name: Validate and build CEP panel
+        run: cd cep-panel && npm ci && npm run check:commands && npm run build
+
+  issue-tooling-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            python-intelligence/pyproject.toml
+            python-intelligence/constraints.txt
+      - name: Install real script-parser dependencies
+        run: python -m pip install --constraint python-intelligence/constraints.txt -e "./python-intelligence[dev]"
+      - name: Install real-media fixture tools
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Test npm distribution offline
+        run: npm test --prefix npm-package
+      - name: Test live-runner safeguards and generated media
+        env:
+          E2E_PYTHON: python
+          E2E_REQUIRE_PARSER_TEST: '1'
+        run: node --test scripts/e2e-premiere.test.mjs
+      - name: Test UXP inspection reporting
+        run: node scripts/run-node-tests.mjs uxp-panel/test
+
+  proto-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: bufbuild/buf-action@v1
+        with:
+          version: '1.72.0'
+          setup_only: true
+      - name: Lint protos
+        run: buf lint
+
+  windows-build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go-orchestrator/go.mod
+          cache-dependency-path: |
+            go-orchestrator/go.sum
+            gen/go/go.sum
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: |
+            ts-bridge/package-lock.json
+            cli/package-lock.json
+      - uses: bufbuild/buf-action@v1
+        with:
+          version: '1.72.0'
+          setup_only: true
+      - name: Generate protobuf clients
+        run: buf generate
+      - name: Build Windows Go server
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force go-orchestrator/bin | Out-Null
+          Push-Location go-orchestrator
+          go build -o bin/premierpro-mcp.exe ./cmd/server
+          Pop-Location
+      - name: Test native Windows bridge process ownership
+        shell: pwsh
+        run: |
+          Push-Location go-orchestrator
+          go test -v -timeout 90s ./internal/embeddedbridge
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Pop-Location
+      - name: Build and test TypeScript bridge
+        run: cd ts-bridge && npm ci && npm test
+      - name: Build and test CLI
+        run: cd cli && npm ci && npm test
+
+  docker-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Rust analysis image
+        run: docker build --target rust-runtime -t premierpro-rust:test .
+      - name: Build Python analysis image
+        run: docker build --target python-runtime -t premierpro-python:test .

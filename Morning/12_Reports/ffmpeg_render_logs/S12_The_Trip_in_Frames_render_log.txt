@@ -1,0 +1,20 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\09_Exports\FFmpeg_StudioEngine\Shorts_9x16\S12_The_Trip_in_Frames.mp4
+Segments: 14
+Duration: 29.000s
+Style: vintage
+Music: Just_Keep_Walking.mp3
+
+[swscaler @ 000002748aa96940] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002748b6d6540] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000027496602180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002749a288040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002749cc21040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002749f65c140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000274a1e00e00] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000274a423ed80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000274a6e57140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000274a7b11140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000274ab4a9040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000274adbaf040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000274ae3ad180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000274b2e86140] deprecated pixel format used, make sure you did set range correctly

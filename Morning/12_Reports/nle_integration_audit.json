@@ -1,0 +1,60 @@
+﻿{
+    "missingProjectFiles":  [
+
+                            ],
+    "comfyNodeClassesLoaded":  {
+                                   "VHS_SplitLatents":  true,
+                                   "VHS_LoadVideo":  true,
+                                   "VHS_VideoInfoSource":  true,
+                                   "VHS_Unbatch":  true,
+                                   "VHS_SplitImages":  true,
+                                   "VHS_VideoCombine":  true,
+                                   "VHS_SplitMasks":  true,
+                                   "VHS_SelectLatest":  true,
+                                   "VHS_SelectEveryNthMask":  true,
+                                   "VHS_SelectEveryNthLatent":  true,
+                                   "VHS_SelectFilename":  true,
+                                   "VHS_BatchManager":  true,
+                                   "VHS_LoadImagePath":  true,
+                                   "VHS_VideoInfoLoaded":  true,
+                                   "VHS_AudioToVHSAudio":  true,
+                                   "VHS_LoadAudio":  true,
+                                   "VHS_GetMaskCount":  true,
+                                   "VHS_DuplicateMasks":  true,
+                                   "VHS_SelectImages":  true,
+                                   "VHS_MergeLatents":  true,
+                                   "VHS_DuplicateImages":  true,
+                                   "VHS_SelectEveryNthImage":  true,
+                                   "VHS_LoadImages":  true,
+                                   "VHS_SelectLatents":  true,
+                                   "VHS_VAEEncodeBatched":  true,
+                                   "VHS_VHSAudioToAudio":  true,
+                                   "VHS_MergeMasks":  true,
+                                   "VHS_VAEDecodeBatched":  true,
+                                   "VHS_LoadVideoFFmpegPath":  true,
+                                   "VHS_GetImageCount":  true,
+                                   "VHS_GetLatentCount":  true,
+                                   "VHS_VideoInfo":  true,
+                                   "VHS_LoadImagesPath":  true,
+                                   "VHS_LoadVideoFFmpeg":  true,
+                                   "VHS_MergeImages":  true,
+                                   "VHS_DuplicateLatents":  true,
+                                   "VHS_LoadVideoPath":  true,
+                                   "VHS_PruneOutputs":  true,
+                                   "VHS_SelectMasks":  true,
+                                   "VHS_LoadAudioUpload":  true
+                               },
+    "legacyPremiereXmlCount":  17,
+    "copiedProjectFiles":  [
+                               "C:\\davinci ai\\_VideoProductionStudio\\Morning\\02_Resolve_Project\\Native_DRP\\_mcp_gm_longs_20261115_Production_Final.drp",
+                               "C:\\davinci ai\\_VideoProductionStudio\\Morning\\02_Resolve_Project\\Native_DRP\\_mcp_gm_shorts_20261115_Production_Final.drp",
+                               "C:\\davinci ai\\_VideoProductionStudio\\Morning\\03_Premiere_Project\\Native_PRPROJ\\Guwahati_Meghalaya_Travel_Collection_MCP_Working_20261116.prproj",
+                               "C:\\davinci ai\\_VideoProductionStudio\\Morning\\03_Premiere_Project\\Native_PRPROJ\\Guwahati_Meghalaya_Travel_Collection_MCP_Pre_Relink_20261116.prproj"
+                           ],
+    "legacyFcpxmlCount":  18,
+    "notes":  [
+                  "Native Resolve DRP and Premiere PRPROJ files are copies of previous baseline projects.",
+                  "Legacy FCPXML/XMEML are import packages from earlier edits; they are not the new Morning V2 EDL.",
+                  "Morning V2 renders are generated separately by local FFmpeg pipeline, not claimed as Resolve/Premiere exports."
+              ]
+}

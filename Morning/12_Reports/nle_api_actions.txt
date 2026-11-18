@@ -1,0 +1,503 @@
+
+
+### SERVER resolve-live count=37
+
+## resolve_control
+App-level DaVinci Resolve operations.
+
+    Actions:
+      is_studio() -> {is_studio} — documented on Resolve 21.1+.
+      get_keyboard_presets() -> {presets} — documented on Resolve 21.1+.
+      get_current_keyboard_preset() -> {name} — documented on Resolve 21.1+.
+      launch(headless?) -> {success, message, running, headless, guidance}
+        —
+
+## project_manager
+Manage DaVinci Resolve projects.
+
+    Actions:
+      list() -> {projects}
+      list_attributes() -> {projects: {name: {lastModifiedDate, creationDate, notes, liveCollaborationMode}}}
+        — Resolve 21.0.4+. Per-project attributes for the current folder without
+          loading any project.
+      get_current() -> {name, id}
+      snapshot(inclu
+
+## project_settings
+Project metadata, settings, and color groups.
+
+    Actions:
+      get_project_settings_presets() -> {presets} — documented on Resolve 21.1+.
+      get_name() -> {name}
+      set_name(name) -> {success}
+      get_setting(name?) -> {settings}  — omit name for all settings
+      set_setting(name, value) -> {success, known_limitation?}
+        A refusa
+
+## render
+Render pipeline: jobs, presets, formats, codecs, and rendering.
+
+    Actions:
+      get_audio_formats() -> {formats} — documented on Resolve 21.1+.
+      get_audio_codecs(format) -> {codecs} — documented on Resolve 21.1+. Audio file extension, e.g. wav.
+      add_job() -> {job_id}
+      delete_job(job_id) -> {success}
+      delete_all_jobs() -> {su
+
+## media_pool
+Manage the Media Pool: folders, clips, timelines, import/export.
+
+    PREFER safe_* / probe_* / *_capabilities / *_boundary_report / *_checked variants where they
+    exist. Raw mutators below do not validate paths, support dry_run, or normalize errors.
+
+    Actions:
+      create_multicam_clip(clip_ids, options?) -> {success, clips} — native 21.1 m
+
+## timeline_versioning
+Timeline version-on-mutate, archive, rollback, and brain-edit history (C6).
+
+    Every destructive timeline op auto-archives the working timeline to the Archive
+    bin under an analysis_run_id; these actions let you inspect and control that.
+
+    Actions:
+      begin_run(label?, initiator?, analysis_run_id?) -> {success, analysis_run_id, label, in
+
+## timeline
+Timeline operations: tracks, clips, import/export, generators, titles.
+
+    PREFER probe_* / *_capabilities / *_boundary_report / *_checked / dry_run variants
+    where they exist. Raw mutators are kept for advanced callers but bypass guardrails.
+    DESTRUCTIVE actions auto-archive the current timeline (C6); pass strict=true for
+    refuse-on-arch
+
+## timeline_item
+Properties, transforms, speed, keyframes, and metadata for a timeline item.
+    Identify by track_type, track_index, item_index (item_index is 0-BASED: 0 = first clip; track_index is 1-based).
+
+    Actions:
+      flatten_multicam(grade_option?, ...) -> {success} — native 21.1, replaces multicam with its current angle.
+      set_output_blanking(opti
+
+## timeline_item_color
+Color grading, versions, LUTs, cache, and AI tools on timeline items. Identify by track_type, track_index, item_index (item_index is 0-BASED: 0 = first clip; track_index is 1-based).
+
+    <when_to_use>
+    - For ANY grade recommendation, lead with action="grade_evidence_base" — composes
+      version_snapshot + node_graph + color_group + coverage_r
+
+
+### SERVER resolve-advanced count=18
+
+
+### SERVER premiere count=445
+
+## get_project_info
+Get information about the currently open Premiere Pro project
+
+## list_project_items
+List all items in the project panel (clips, bins, sequences)
+
+## list_sequences
+List all sequences in the project
+
+## get_active_sequence
+Get bounded, paged information about the currently active sequence (50 clips by default). Audio and video clips include source In/Out seconds. Follow pagination.nextOffset for more. Bounded source-alignment diagnostics include separate picture/sound offsets and media-pair group inconsistencies, with limited group context outside this page; they do 
+
+## list_sequence_tracks
+List all tracks (video and audio) in a sequence
+
+## find_project_item_by_name
+Find a project item by name (searches recursively through bins)
+
+## get_sequence_settings
+Get the settings (resolution, frame rate, etc.) of a sequence
+
+## save_project
+Save the current Premiere Pro project to its existing path. Fails when the project has never been saved (use save_project_as) or when Premiere writes no non-empty file. Fresh disk metadata verifies a save; unchanged or unreadable metadata reports committed_unverified.
+
+## save_project_as
+Save the current project to a new .prproj path. Existing outputs require overwrite true. Premiere then has the NEW copy open and closes the original, so later edits go to the copy; the result reports both paths. Fails when Premiere writes no file or leaves a pre-existing path unchanged. Use open_project to return to the original.
+
+## open_project
+Open a Premiere Pro project file and make it the active project, verifying it is open. Other open projects stay open.
+
+## set_active_sequence
+Set the active sequence by name or ID
+
+## create_project
+Create a new Premiere Pro project at the specified path
+
+## close_project
+Close an open Premiere Pro project: the active one, or the open project at project_path. Captures the close reply without reading torn-down project objects, then verifies closure and the active project in a separate read-only call. An unreadable verification remains committed_unverified; a native close that never returns remains unknown.
+
+## find_items_by_media_path
+Find project items whose media path contains the given search string
+
+## import_sequences
+Import sequences from another Premiere Pro project file
+
+## set_transcode_on_ingest
+Request enabling or disabling project transcoding on ingest. Premiere exposes no getter for independent verification, so dispatch is reported as requested_unverified.
+
+## get_project_panel_metadata
+Get the current Project-panel column layout as XML. This is schema/layout configuration, not per-item Scene/Shot/Take values; use inspect_project_panel_metadata_uxp item_columns or get_metadata for those. Output is capped by max_chars (default 20000); when truncated is true the XML is incomplete and must not be passed to set_project_panel_metadata.
+
+## set_project_panel_metadata
+Set the project panel metadata/column configuration from XML and verify that Premiere reads back the exact XML
+
+## import_media
+Import media files into the project and confirm a new project item for each file
+
+## relink_media
+Legacy CEP relink can block Premiere indefinitely, even for an existing file on Premiere 26.5.2. Prefer relink_offline_media_uxp, which checks capability and reads the result back. This CEP route refuses by default; allow_unsafe_cep_relink must be explicitly true to attempt it, and its result is never reported as verified.
+
+## refresh_media
+Refresh a project item to pick up changes to the source file. The interpreted frame rate is read before and after; if the refresh leaves an implausible rate (seen on stills, e.g. 29.97 becoming 2.75e-8), the previous rate is restored and read back. Reports frameRateBefore, frameRateAfter and repaired.
+
+## check_offline_media
+Check for offline (missing) media in the project
+
+## create_sequence
+Create a new sequence in the project
+
+## duplicate_sequence
+Duplicate an existing sequence and report the new copy's sequence ID (id) and, when Premiere exposes it, its project item node ID (projectItemNodeId). Project-item tools accept either. Readback verifies identity only; audio track-to-master routing is not verified. When sound is expected, check an export with export_sequence audio_check=expect_signa
+
+## delete_sequence
+Delete a sequence from the project and read back that it is gone. A sequence nested on another timeline is refused unless confirm_remove_from_sequences is true, matching delete_project_item; deleting it would remove or orphan those nested clips.
+
+## set_sequence_settings
+Modify and read back sequence frame-size settings.
+
+## create_subsequence
+Create a separate subsequence from selected clips or a time range. This Premiere API does not replace the original timeline clips with a nested-sequence reference.
+
+## auto_reframe_sequence
+Auto-reframe a sequence into a new sequence of target_width x target_height. Premiere derives the new sequence from the source height (a 1080p source at 9:16 comes out 607x1080), so the tool then sets the requested frame size and verifies it; the Auto Reframe effect refits to the new size.
+
+## unnest_sequence
+Unnest a nested sequence clip, replacing it with the nested sequence's clips at their exact source in/out and timeline positions. Refuses without changing anything when the nest is trimmed, retimed, linked to a partner clip, contains items that also carry the other media type (Premiere's Track.overwriteClip would place that media on the matching tr
+
+## create_sequence_from_preset
+EXPERIMENTAL (undocumented QE DOM): create a new sequence from a specific preset file (.sqpreset) using qe.project.newSequence. Reports success only after a new sequence ID appears in the project collection; a same-name sequence that was already active is not treated as created.
+
+## get_export_file_extension
+Get the export file extension from Premiere. If Premiere returns none, infer it only for an existing .epr whose real filesystem parent is a recognized Adobe Media Encoder format folder; report that resolved preset path. This fallback is unconfirmed and should be checked before delivery.
+
+## add_to_timeline
+Insert a project item at a timeline position. Experimental: if a target clip spans that point, QE razors it before insertion to attempt to preserve its tail; both target and sync-locked track changes are read back. A host may still displace a tail, in which case the edit is reported as committed_unverified. Pass scope 'target_tracks' to ripple only
+
+## remove_from_timeline
+Remove a clip from the timeline. By default its linked audio/video partners go with it, as with Premiere's Clear on a linked clip. With ripple: true the gap is closed through the same explicit, verified ripple delete as ripple_delete (Premiere's own ripple flag does nothing on current builds), shifting sync-locked tracks so audio stays in sync.
+
+## ripple_remove_timeline_ranges
+Refuses attached transitions or unreadable transition collections before structural edits; inspect transitionsAffected and use remove_transition first. Preview or apply a single-pass ripple removal for up to 50 sorted, non-overlapping timeline ranges on all unlocked, sync-locked tracks. Requires a preview confirmation token to apply. Integer frame 
+
+## map_source_ranges_to_timeline
+Read-only mapping from source-media time ranges to placements on one sequence track. Reads the selected track once, maps only normal-speed forward clips, reports source portions not present on the track as unplaced, and returns bounded pages. This inspects timeline placement; it does not prove rendered or audible content.
+
+## inspect_after_effects_render_templates
+Read available render and output-module template names from the first existing After Effects render-queue item. After Effects only exposes templates through a queue item, so on an empty queue pass allow_temporary_queue_item: true to add one composition to the queue, read the names and remove it again (requires edit; the queue length is read back un
+
+## preview_after_effects_render
+Preview a bounded queue-only After Effects render request for one named composition and existing workspace output directory. It does not contact Adobe, enqueue, or render.
+
+## enqueue_after_effects_render
+Queue exactly one previewed After Effects render with named host templates. Requires explicit confirmation; it saves the open project but never starts rendering or overwrites output.
+
+## preview_after_effects_render_handoff
+Preview import of one completed After Effects single-file render into an existing Premiere bin. Reads both connected hosts and binds approval to file metadata and project/bin identity. Does not render, import, or edit a timeline.
+
+## apply_after_effects_render_handoff
+Import exactly one previewed completed AE render into its approved Premiere bin after rechecking both hosts and file metadata. Requires confirmation and consumes the token before dispatch. Does not save, render, or change a timeline; the receipt returns the new projectItemId, and replace_clip swaps it in for an existing timeline clip at the same sp
+
+## set_sequence_in_out_points
+Set the sequence in and out points (for an export range, etc.) and read them back. out_seconds must be after in_seconds and not past the sequence end.
+
+## get_sequence_in_out_points
+Get the current sequence in and out points
+
+## validate_export_preset
+Validate that an Adobe Media Encoder .epr preset exists and ask the active Premiere sequence which output extension it produces
+
+## export_sequence
+Export the active sequence directly (Premiere renders it; blocks until done) with an Adobe Media Encoder preset. The output extension must match what the preset writes (an H.264 preset in AME's QuickTime folder writes .mov); a missing extension is added. Refuses an output_path that already exists unless overwrite is true. Fails if Premiere rejects 
+
+## export_frame
+Export a file-verified still image. PNG stills keep the sequence's transparency (straight alpha, reported as hasAlpha); composite them over black before measuring brightness or comparing with a video render. A single still does not verify motion over time, playback or audio. After a linked After Effects composition changes, Premiere can return its 
+
+## export_sequence_review_frames
+Export 2-24 evenly spaced, file-verified frames from an active-sequence range in one bridge round trip for visual review. If Media Encoder still capture cannot restore sequence In/Out, remaining frames are not attempted and the call fails. Still capture does not verify temporal animation, playback, audio, or editorial quality; PNG frames keep the s
+
+## export_sequence_marker_review_frames
+Export up to 24 file-verified still frames at active-sequence marker positions in one bridge request for marker-driven review. If Media Encoder still capture cannot restore sequence In/Out, remaining frames are not attempted and the call fails. It reads markers and writes image files only; it does not add, update, or remove Premiere markers.
+
+## export_sequence_clip_review_frames
+Export one file-verified still frame at the midpoint of each clip on a chosen video track in one bridge request. If Media Encoder still capture cannot restore sequence In/Out, remaining frames are not attempted and the call fails. Read-only in Premiere; it does not mute tracks or claim visual quality.
+
+## export_as_fcp_xml
+Export the active sequence as a Final Cut Pro XML file. Sequences with effects FCP XML cannot represent can make Premiere show a Translation Report modal after writing the XML; dismiss it in Premiere before any queued command can run. Detects the written XML and fresh report if the modal blocks the host. Default wait is 60 minutes for long sequence
+
+## export_aaf
+Unavailable on the CEP backend. Use export_aaf_uxp with an authenticated Premiere 26.3+ UXP bridge.
+
+## add_to_render_queue
+Request an Adobe Media Encoder render-queue handoff for the active sequence. Requires a saved project and an .epr preset_path. Same as Project presets are refused before Premiere is contacted because AME encodes from a scratch project copy. Optional start_batch requests processing of every ready AME queue job, including unrelated jobs.
+
+## export_sequence_job_start
+Start an asynchronous Adobe Media Encoder export of the active sequence and return a job id at once, so long renders (such as full episodes) do not hold the MCP call open. Poll get_export_job_status until it reports completed or failed. Requires a saved project, an .epr preset_path (Same as Project presets are refused), an existing output folder, a
+
+## get_export_job_status
+Read the status of an export job started by export_sequence_job_start: queued, encoding (with AME-reported progress when events arrive), finalizing, completed, failed, cancelled, or unknown. Evidence is reported separately: Adobe Media Encoder job events recorded inside Premiere's ExtendScript engine, and Node-side observation of the output file (e
+
+## get_render_queue_status
+Report the Adobe Media Encoder queue running state, or fail closed with a named capability error when this Premiere build exposes no queue-status method on app.encoder.
+
+## export_omf
+Export the active sequence as an OMF file (Open Media Framework, for audio post-production). Long sequences can use a longer wait (default 60 minutes); if Premiere writes the file but times out, the receipt includes its size as committed_unverified.
+
+## encode_project_item
+Request an Adobe Media Encoder encode for a project item. Requires a saved project. The returned job ID is an unverified handoff; verify queue presence or the output file independently. Optional start_batch requests processing of every ready AME queue job, including unrelated jobs.
+
+## inspect_media_streams
+Inspect a local media file with ffprobe and return container, stream, codec, time-base, channel, and chapter metadata. Read-only and independent of Premiere.
+
+## generate_media_contact_sheet
+Generate a new, disk-verified PNG contact sheet from evenly sampled source frames. Refuses to overwrite an existing output and does not modify Premiere or the source.
+
+## verify_fcpxml_media_references
+Verify the file:// media references of an FCPXML or FCP7 XML (xmeml) document, only inside caller-approved existing roots. References outside those roots are never statted or exposed as local paths.
+
+## create_sequence_from_clips
+Create a new sequence from project items, then verify its registered identity, name and source-item placements. clipCount reports observed track items; requestedClipCount reports requested source items.
+
+## close_sequence
+Request closing a sequence timeline tab. Premiere exposes no open-tab enumeration, so dispatch is requested_unverified; the sequence stays in the project.
+
+## export_as_project
+Export a sequence as a standalone Premiere Pro project file. Fails when Premiere writes no file or leaves a pre-existing output unchanged.
+
+## get_sequence_structure
+Get a bounded structural page of the active sequence (50 clips by default; follow pagination.nextOffset): all track counts, paged clips with positions, gaps, and clip metadata. Essential for understanding timeline state before making edits. Bounded source-alignment diagnostics include separate picture/sound offsets and media-pair group inconsistenc
+
+## get_full_project_overview
+Get a comprehensive overview of the project. Use include_bin_tree false or sequence_offset/sequence_limit for a bounded response on large projects.
+
+## get_full_sequence_info
+Get bounded information about a sequence (50 clips by default; follow pagination.nextOffset; markers and transitions capped at 50 per collection): settings, all tracks with lock/mute/target state, paged clips with positions/effects/speed/enabled state, bounded markers, transitions, in/out points, and work area. Bounded source-alignment diagnostics 
+
+## get_project_item_info
+Get detailed information about a project item (media file in the project panel): media path, resolution, duration, frame rate, codec info, metadata, color label, offline status, in/out points, and proxy status.
+
+## search_project_items
+Search for project items by name, media file extension, offline status, or color label. Returns matching items with full details.
+
+## get_timeline_gaps
+Find a bounded page of gaps (50 by default; follow pagination.nextOffset) on the timeline between clips. Useful for identifying where content is missing or where clips can be tightened.
+
+## get_timeline_summary
+Get a human-readable summary of the timeline: total duration, clip count per track, total gaps, coverage percentage, used media files, effect usage, and marker overview. Great for a quick understanding of sequence state.
+
+## get_offline_media
+Find all offline/missing media in the project with their expected file paths. Essential for diagnosing broken links.
+
+## get_used_media_report
+Get a report of all media files used in a sequence: which source files are used, how many times each appears, on which tracks, and whether any sources are offline.
+
+## inspect_sequence_review_report
+Build one read-only sequence handoff report with timeline structure, primary-track gaps, disabled clips, muted tracks, marker timing, and offline-source evidence. Media paths are never returned; marker comments require an explicit opt-in. It does not prove rendered pixels, audio quality, caption correctness, rights, or editorial approval.
+
+## replace_clip_media
+Unavailable by design: the legacy ExtendScript overwrite route cannot prove that replacing media preserves the original clip's trim, position, linked audio, or adjacent clips, so this tool performs no mutation.
+
+## import_image_sequence
+Import a numbered image sequence as a single video clip.
+
+## clear_sequence_in_out
+Clear the in and/or out points on the active sequence so they read back as unset, and leave the other point unchanged.
+
+## delete_project_item
+Delete a project item (bin, sequence, clip or file) from the project panel and read back that it is gone. organize_project_items_uxp with action 'remove' (authenticated UXP bridge) is the preferred, documented route. This CEP fallback deletes a clip or file by moving it into a temporary bin and deleting that bin, which cannot be undone here. Deleti
+
+## delete_multiple_project_items
+Delete several project items (bins, sequences, clips or files) and read back that each is gone. Every item is checked before any is deleted, against one timeline-usage index built in a single pass over every sequence (the same scan get_unused_media uses), so 100 items cost one scan instead of 100. Deletions then run in chunks of 25 items per host c
+
+## rename_project_item
+Rename a project item in the project panel.
+
+## set_sequence_frame_rate
+Change the frame rate of the active sequence and verify it. Premiere re-snaps every clip to the new frame grid, so clips off that grid move by up to a frame; the result lists them (clipsMoved, movedClips) and changing back does not restore them.
+
+## set_sequence_resolution
+Change the resolution (frame size) of the active sequence.
+
+## set_sequence_audio_settings
+Change audio settings of the active sequence (sample rate, channel type).
+
+## set_sequence_pixel_aspect_ratio
+Change the pixel aspect ratio of the active sequence, or return a capability error when the legacy host does not expose a writable setting.
+
+## set_sequence_field_type
+Set the field order of the active sequence.
+
+## get_all_project_paths
+Get all unique media file paths used in the project. Useful for asset management and archiving.
+
+## get_unused_media
+Find project items that are NOT used in any sequence. Useful for cleaning up projects. Results are paged (default 100 items) and can be filtered by a case-insensitive name substring; follow nextOffset while truncated is true.
+
+## get_duplicate_media
+Find project items that reference the same source media file. Useful for consolidation. After Effects compositions imported from the same .aep/.aepx are only grouped when their comp names also match. Groups are paged (default 100) and can be filtered by a case-insensitive item-name substring; follow nextOffset while truncated is true.
+
+## get_sequence_markers_by_type
+Get all markers of a specific type (comment, chapter, web link, etc.) from a sequence.
+
+## add_marker_to_project_item
+Add a marker to a project item (source clip marker). EXPERIMENTAL QE: records an observed marker boundary for guarded Undo/Redo; crossing it is refused by default, and unreadable history records unknown protection. This boundary does not verify native marker reversal. Marker start and end storage are compared at exact integer ticks; unsupported tim
+
+## set_sequence_display_format
+Set the timecode display format for the active sequence and read it back. Uses Premiere's display codes (video 100-113, audio 200-201); the older 0-11 and 0-1 values are mapped onto them.
+
+## set_project_scratch_disk
+Set the project's scratch disks for captured video, captured audio, video previews and audio previews in one call. Each path must be an existing folder or "SameAsProject"; any rejected path fails the call.
+
+## get_project_scratch_disks
+Get the project's scratch disk locations (captured media, previews, auto-save, Motion Graphics template media, and more). Premiere's scripting API has no scratch-disk getter, so the settings are read from the saved .prproj file; unsaved changes are not reflected. 'SameAsProject' resolves to the project's folder.
+
+## get_sequence_count
+Get the total number of sequences in the project.
+
+## play_timeline
+Request playback of the active sequence timeline through QE. The legacy API does not provide a same-call playhead readback, so movement is not reported as verified.
+
+## inspect_sequence_av_settings
+Inspect documented audio, tone-mapping, linear-compositing, bit-depth, render-quality, and display settings for the active sequence.
+
+## inspect_project_item_av_metadata
+Inspect a project item's documented effective/original color space, LUT IDs, available color-space overrides, and audio channel shape.
+
+## set_project_item_audio_channel_mapping
+Request one output-to-source audio channel mapping using the documented API. Per-channel mapping has no documented getter, so accepted writes remain committed_unverified.
+
+## create_project_backup
+Create a collision-safe, byte-verified backup beside an existing .prproj file without opening or modifying the source project.
+
+## inspect_project_recovery
+Read-only recovery inspection: diagnose the active project path and list adjacent Premiere Auto-Save project candidates without opening, copying, or restoring anything.
+
+## audit_project_structure
+Audit the Project panel against explicit layout rules (allowed root names, extension-to-bin placement, a sequences bin, maximum bin depth, empty bins, an explicit target_tree of bins with item node IDs, renames, remove_empty) and report violations by node ID. Read-only by default (inspect authority): walks up to 5000 items, reports truncation, and 
+
+## preview_project_intake
+Inspect a bounded Premiere project against an explicit facility intake template and return a path-redacted report plus a non-mutating organization proposal. It never changes Premiere or persists the template.
+
+## diff_sequence_snapshots
+Diff two sequence snapshots (from get_sequence_structure or inspect_sequence_structure_uxp) into added, removed, moved, trimmed, retimed, enabled, and renamed clip changes with frame deltas, per-track counts, and EDL-like timecode lines. Local-only; never reads or changes Premiere.
+
+## audit_timeline_health
+Audit one sequence snapshot for flash frames, gaps, overlaps, disabled clips, repeated shots, video without audio, extreme speed, invalid times, empty tracks, leading black, and trailing gaps; returns a 0..100 score, findings with timecodes, and fix routes. Local-only; never changes Premiere.
+
+## plan_short_export_folder
+Plan a series-named export folder inside an approved Shorts root and remind the caller to create it when missing. Local-only; never writes files or changes Premiere.
+
+## create_sequence_checkpoint
+Clone a sequence into a named '[checkpoint]' copy before a risky edit and return a diff_sequence_snapshots-compatible snapshot of the original. Verifies the clone exists with matching track and clip counts, re-activates the original, and never deletes or overwrites anything.
+
+## list_sequence_checkpoints
+List '[checkpoint]' sequences created by create_sequence_checkpoint, optionally only those cloned from one sequence, with their labels, timestamps, track and clip counts. Read-only.
+
+## export_sequence_edl
+Generate a CMX 3600 EDL for one video or audio track of a sequence from Premiere timeline readback (cuts, reels, source/record timecode, M2 lines for retimed clips), self-validate it, and return it inline or write it inside an approved workspace. Premiere is only read; this is not a Premiere-native export. Long sequences can use a longer timeout (d
+
+## preview_otio_snapshot_export
+Serialize the declared bounded linear offline snapshot subset to OTIO, then parse it back and compare exact supported structure. Refuses unsupported nests/effect parameters/non-frame timing. Returns text for review; does not write files or establish Premiere/destination compatibility.
+
+## export_review_markers
+Create a new bounded review-marker CSV or JSON from caller-reviewed marker readback. Includes exact ticks, rational rate, source/sequence identity and display timecodes with explicit start offset/drop-frame policy. CSV text escapes spreadsheet formula prefixes, quotes and newlines. Existing files are never overwritten.
+
+## export_facility_metadata_table
+Create a new bounded ALE facility metadata table from reviewed named field rows. Rejects duplicate columns, unknown row fields and tabs/newlines that ALE cannot safely represent. No project metadata is read or changed; verify downstream facility import separately.
+
+## verify_temporal_render_artifact
+Validate actual short exported video at 2–32 times with decoded RGB tolerances and optional decoded-audio RMS windows. Rejects stills and mismatched samples; records fixture/artifact hashes and explicit declared host provenance. This sampled harness does not prove all frames, Undo/reopen, playback, glyphs or destination compatibility.
+
+## manage_project_context
+Capture, enrich, import revision-bound editorial evidence, inspect, or clear a durable local Premiere project-context index. Capture stores bounded active-sequence/source metadata; local enrichment and evidence import add caller-approved transcripts, speaker labels, shots, audio observations, notes, or opaque frame references without re-analyzing m
+
+## search_project_context
+Search a durable Premiere project-context index for relevant sources, timeline placements, transcript passages, shots, audio observations, and notes. Returns bounded evidence with stable IDs and revisions; it never changes Premiere.
+
+## add_to_timeline_batch
+Insert up to 32 project items with insert-edit semantics in one validated CEP request. Experimental QE sync-lock handling may ripple or split earlier placements. The tool preflights items and tracks, then verifies every placement again in the final sequence; changed placements return committed_unverified with their observed final positions.
+
+## validate_project_for_export
+Run a non-mutating export preflight for an active or named sequence. It reports blocking offline media, empty timelines, inaccessible preset/output paths, duration, and optional timeline gaps without queuing an export. readyForExport means these preflight checks passed; it does not test exporter initialization, encoder availability, or whether the 
+
+## read_sequence_captions
+Diagnose whether the active Premiere scripting host can enumerate caption tracks. It never treats an empty result as proof that the sequence has no captions, because most CEP builds expose caption creation but not caption reads.
+
+## manage_media_watch
+Start, inspect, rescan, or stop one session-scoped local media-folder monitor. It records bounded file-change signals and never imports media automatically.
+
+## preview_watched_media_import
+Compare the active watch baseline with a fresh contained scan and return a path-redacted import proposal. It never imports or changes Premiere.
+
+## convert_timeline_time
+Convert exact Premiere tick strings, rational frames, samples, decimal seconds and signed/drop-frame timecode locally. Nearest ties round away from zero; intervals use inclusive start and exclusive end. No floating-point tick parsing or host dispatch.
+
+## inspect_timeline_snapshot
+Inspect one exact CEP sequence into version1 canonical snapshot preserving raw tick strings, source/link identities, bounded clips and explicit unknown fields. Track targeted/muted come from the documented track DOM; sync_locked comes from the experimental QE DOM only when this is the active sequence and stays null otherwise. Host missing lock/effe
+
+## predict_timeline_edit
+Predict exact affected clips for a conservative supported insert/overwrite/trim/split/move/remove/ripple/enable subset using complete canonical state. Refuses unknown locks, links, source handles and retiming. Local prediction does not execute Premiere or promise native edit semantics.
+
+## verify_timeline_postconditions
+Compare exact canonical snapshots for source continuity, linked identities, preserved neighbors and unexpected pieces. Reports bounded structural discrepancies. Does not certify audible A/V synchronization or rendering.
+
+## plan_media_synchronization
+Plan synchronization locally from bounded normalized mono PCM correlation or caller-matched marker/timecode tick anchors. Returns confidence, ambiguous alternatives or silent/noise refusal. Placement offset application is separately reviewed.
+
+## map_word_timeline_occurrences
+Map revision-bound transcript words to every forward1x source placement, with occurrence IDs and exact snapshot placement ticks. Refuses missing pages, nonlinear retiming, reverse and ambiguous nests.
+
+## verify_caption_render_evidence
+Check caller-measured caption/title bounds, missing glyphs, line-break and bidirectional-text review against a rendered-artifact SHA256 and target safe zone. Pixel measurement and manual review remain explicit; this tool does not perform OCR or certify unsampled frames.
+
+## bind_media_provenance
+Bind approved source/proxy content hashes and original availability to an analysis provider and timeline revision. Proxy flags do not prove delivery provider; caller-evidenced full-resolution export remains distinct from artifact validation.
+
+## build_project_handoff_manifest
+Inspect explicitly listed dependencies inside an approved consolidated workspace. Reports observed bytes, missing files, expected source identity and unresolved nests/image sequences/AE/template dependencies. A copied project alone cannot pass completeness.
+
+## export_and_verify
+Preflight and directly render a guarded CEP sequence, then independently hash and probe the exact output against a delivery contract and optional decoded QC. Refuses existing destinations; never treats queue acceptance as completion.
+
+## inspect_rendered_video_scopes
+Sample a caller-owned exported video using existing decoded RGB scopes and declare range/transfer/primaries evidence. Refuses HDR legal-range claims from an 8-bit RGB proxy; does not prove Premiere render lineage.
+
+
+### SERVER makemyclip count=8
+
+## timeline_show
+Read the current timeline document — tracks, clips, timings, and whether it can render (exportable + any blockers). Pass atSec to also get the rendered frame at that time as an image. Call this to ground yourself BEFORE editing and to VERIFY a change AFTER.
+
+## timeline_check
+Review every hard cut (abutting clips with no transition). Reports cuts whose audio is loud right at the edge, which usually means a clipped word or a click, and returns a contact sheet image: one row per cut, the outgoing clip's last frame then the incoming clip's first. Run it after cutting (e.g. remove_silence) and before exporting.
+
+## timeline_edit
+Apply one or more editing verbs to the document as ONE undoable change. Verbs: add_media, add_text, add_color, trim, move, split, remove, remove_silence, cut_words, remove_retakes, caption_speech, transition. remove_silence cuts the pauses out of a media clip (sensitivity 0–1, default 0.5) and moves later clips on its track up; it applies nothing w
+
+## timeline_transcript
+Transcribe a media clip's speech with the local whisper.cpp and return its words with timeline times. Optional feature: if whisper.cpp or a model isn't set up, the error says how. The first call per source file takes a while; later calls reuse the stored transcript. A word's `index` is stable for its source file.
+
+## timeline_undo
+Undo the most recent timeline edit.
+
+## timeline_redo
+Redo the most recently undone timeline edit.
+
+## timeline_export
+Export the current timeline document to a file in the workspace and return its path. format mp4 (default) renders the video. fcpxml writes an FCPXML project for Final Cut Pro and DaVinci Resolve; xmeml writes Final Cut Pro 7 XML for Premiere Pro (Resolve reads it too), with text as .srt caption files beside it. Both reference the source media by ab
+
+## doctor
+Check that this computer has what the editor needs: Node, FFmpeg and its text and stabilization filters, a writable workspace and a caption font, plus the optional local whisper.cpp and model for transcription. Each problem comes with its fix, and howToSet says where the MAKEMYCLIP_* settings it names are changed. Run it when the user asks whether 

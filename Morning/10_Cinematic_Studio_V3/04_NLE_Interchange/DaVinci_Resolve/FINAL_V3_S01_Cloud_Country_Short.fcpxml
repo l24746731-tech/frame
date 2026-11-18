@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<fcpxml version="1.10">
+  <resources>
+    <format id="r1" name="FFVideoFormat1080x1920p30" frameDuration="1/30s" width="1080" height="1920" colorSpace="1-1-1 (Rec. 709)" />
+    <asset id="r2" name="V3_Title_Cloud_Country.mp4" start="0s" duration="3.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/Morning/10_Cinematic_Studio_V3/02_VFX_Assets/Blender_Title_Sequences/V3_Title_Cloud_Country.mp4" />
+    </asset>
+    <asset id="r3" name="IMG_3406.MOV" start="0s" duration="12.998333s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3406.MOV" />
+    </asset>
+    <asset id="r4" name="IMG_3407.MOV" start="0s" duration="12.700000s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3407.MOV" />
+    </asset>
+    <asset id="r5" name="IMG_E3069.MOV" start="0s" duration="183.433333s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_E3069.MOV" />
+    </asset>
+    <asset id="r6" name="IMG_3287.MOV" start="0s" duration="4.233333s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3287.MOV" />
+    </asset>
+    <asset id="r7" name="IMG_3108.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3108.jpg" />
+    </asset>
+    <asset id="r8" name="IMG_3439.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3439.jpg" />
+    </asset>
+    <asset id="r9" name="IMG_3501.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3501.jpg" />
+    </asset>
+    <asset id="r10" name="IMG_3580.MOV" start="0s" duration="20.931700s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3580.MOV" />
+    </asset>
+  </resources>
+  <library>
+    <event name="FINAL_V3_S01_Cloud_Country_Short">
+      <project name="CLOUD COUNTRY">
+        <sequence format="r1" duration="27.400000s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <asset-clip name="V3_Title_Cloud_Country.mp4" ref="r2" offset="0.000000s" start="0.000000s" duration="3.000000s" />
+            <asset-clip name="IMG_3406.MOV" ref="r3" offset="3.000000s" start="0.600000s" duration="3.200000s" />
+            <asset-clip name="IMG_3407.MOV" ref="r4" offset="6.200000s" start="0.600000s" duration="3.300000s" />
+            <asset-clip name="IMG_E3069.MOV" ref="r5" offset="9.500000s" start="52.000000s" duration="3.500000s" />
+            <asset-clip name="IMG_3287.MOV" ref="r6" offset="13.000000s" start="0.000000s" duration="3.000000s" />
+            <asset-clip name="IMG_3108.jpg" ref="r7" offset="16.000000s" start="0.000000s" duration="2.700000s" />
+            <asset-clip name="IMG_3439.jpg" ref="r8" offset="18.700000s" start="0.000000s" duration="2.700000s" />
+            <asset-clip name="IMG_3501.jpg" ref="r9" offset="21.400000s" start="0.000000s" duration="2.700000s" />
+            <asset-clip name="IMG_3580.MOV" ref="r10" offset="24.100000s" start="2.500000s" duration="3.300000s" />
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

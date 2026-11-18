@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "rev": 1,
+  "entries": [
+    {
+      "id": "op_5c794fe5",
+      "timestamp": "2026-11-15T15:54:02.209Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\IMG_2879 - Copy.MOV"
+      },
+      "result": {
+        "mediaId": "m_15091afd7bf3",
+        "ref": {
+          "path": "C:\\davinci ai\\IMG_2879 - Copy.MOV",
+          "durationSec": 6.1,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      }
+    }
+  ]
+}

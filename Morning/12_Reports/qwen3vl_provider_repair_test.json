@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-11-17T05:44:07.364565+05:30",
+  "backup": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\_backups\\qwen_json_mode_workaround_20261117_054407",
+  "db_columns": {
+    "frames": [
+      "id",
+      "segment_id",
+      "timestamp",
+      "path"
+    ],
+    "segments": [
+      "id",
+      "asset_id",
+      "idx",
+      "start",
+      "end",
+      "boundary_reasons_json",
+      "created_at"
+    ],
+    "assets": [
+      "id",
+      "project_id",
+      "path",
+      "file_name",
+      "kind",
+      "size",
+      "mtime",
+      "partial_hash",
+      "full_hash",
+      "duration",
+      "metadata_json",
+      "sidecar_paths_json",
+      "status",
+      "error",
+      "created_at"
+    ]
+  },
+  "selected_sample": {
+    "frame_id": 1,
+    "segment_id": "seg_0a6d7aab8d12",
+    "asset_id": "ast_448d056a0a309e32",
+    "frame_path": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\workspace\\AI_Director\\cache\\frames\\ast_448d056a0a309e32\\seg_0a6d7aab8d12_0.jpg",
+    "segment": {
+      "id": "seg_0a6d7aab8d12",
+      "asset_id": "ast_448d056a0a309e32",
+      "idx": 0,
+      "start": 0.0,
+      "end": 4.8,
+      "boundary_reasons_json": "[\"recording_boundary\"]",
+      "created_at": "2026-11-16 12:45:06"
+    },
+    "asset": {
+      "id": "ast_448d056a0a309e32",
+      "project_id": "prj_56bf3c6afed9",
+      "path": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\workspace\\AI_Director\\source_media\\0003_IMG_2828 - Copy.MOV",
+      "file_name": "0003_IMG_2828 - Copy.MOV",
+      "kind": "video",
+      "size": 5575545,
+      "mtime": 1786990889.0,
+      "partial_hash": "2898ed85697eec2482be3b8f4fec2718b401ebeb762a29d0e73e3efcd55e76ac",
+      "full_hash": null,
+      "duration": 4.8,
+      "metadata_json": "{\"duration\":4.8,\"container\":\"mov,mp4,m4a,3gp,3g2,mj2\",\"video_codec\":\"hevc\",\"width\":1920,\"height\":1080,\"fps\":30.0,\"bit_depth\":10,\"pix_fmt\":\"yuv420p10le\",\"time_base\":\"1/600\",\"color_primaries\":\"bt2020\",\"color_transfer\":\"arib-std-b67\",\"color_space\":\"bt2020nc\",\"color_range\":\"tv\",\"sample_aspect_ratio\":null,\"display_aspect_ratio\":null,\"rotation\":0,\"audio_codec\":\"aac\",\"audio_channels\":2,\"audio_sample_rate\":48000,\"audio_stream_count\":1,\"creation_time\":\"2026-08-17T18:21:29.000000Z\",\"timecode\":null,\"camera_make\":\"Apple\",\"camera_model\":\"iPhone 13 mini\",\"gps\":\"+28.6104+077.2293+180.508/\",\"raw_tags\":{\"major_brand\":\"qt  \",\"minor_version\":\"0\",\"compatible_brands\":\"qt  \",\"creation_time\":\"2026-08-17T18:21:29.000000Z\",\"com.apple.quicktime.location.accuracy.horizontal\":\"26.720753\",\"com.apple.quicktime.full-frame-rate-playback-intent\":\"0\",\"com.apple.quicktime.location.ISO6709\":\"+28.6104+077.2293+180.508/\",\"com.apple.quicktime.make\":\"Apple\",\"com.apple.quicktime.model\":\"iPhone 13 mini\",\"com.apple.quicktime.software\":\"26.5\",\"com.apple.quicktime.creationdate\":\"2026-08-17T23:51:29+0530\",\"stream0.creation_time\":\"2026-08-17T18:21:29.000000Z\",\"stream0.language\":\"und\",\"stream0.handler_name\":\"Core Media Video\",\"stream0.vendor_id\":\"[0][0][0][0]\",\"stream0.encoder\":\"HEVC\",\"stream1.creation_time\":\"2026-08-17T18:21:29.000000Z\",\"stream1.language\":\"und\",\"stream1.handler_name\":\"Core Media Audio\",\"stream1.vendor_id\":\"[0][0][0][0]\",\"stream2.creation_time\":\"2026-08-17T18:21:29.000000Z\",\"stream2.language\":\"und\",\"stream2.handler_name\":\"Core Media Metadata\",\"stream3.creation_time\":\"2026-08-17T18:21:29.000000Z\",\"stream3.language\":\"und\",\"stream3.handler_name\":\"Core Media Metadata\",\"stream4.creation_time\":\"2026-08-17T18:21:29.000000Z\",\"stream4.language\":\"und\",\"stream4.handler_name\":\"Core Media Metadata\",\"stream5.creation_time\":\"2026-08-17T18:21:29.000000Z\",\"stream5.language\":\"und\",\"stream5.handler_name\":\"Core Media Metadata\",\"stream6.creation_time\":\"2026-08-17T18:21:29.000000Z\",\"stream6.language\":\"und\",\"stream6.handler_name\":\"Core Media Metadata\"}}",
+      "sidecar_paths_json": "[]",
+      "status": "analyzed",
+      "error": null,
+      "created_at": "2026-11-16 11:56:52"
+    }
+  },
+  "semantic_annotations_before": 0,
+  "patch": {
+    "json_mode": false,
+    "think": false,
+    "request_format": null,
+    "response_source": "message.content only"
+  },
+  "compile": {
+    "exit": 0,
+    "stderr": ""
+  },
+  "provider_test": {
+    "exit": 0,
+    "seconds": 162.4,
+    "stdout": "VISION_RESULT_JSON={\"description\":\"A city street scene with motorcyclists riding on a multi-lane road, a parked white car, and dense green trees under an overcast sky.\",\"subjects\":[\"motorcyclists\",\"parked white car\",\"person\",\"trees\",\"road\",\"traffic light\"],\"actions\":[\"motorcyclists riding on the road\",\"person standing near parked car\"],\"mood\":[\"overcast\",\"calm\"],\"camera_motion\":\"static\",\"notable_events\":[\"motorcyclists traveling\",\"car parked\"],\"story_roles\":[\"establishing\"],\"narrative_values\":[\"shows urban environment with traffic flow and greenery, establishing the city setting for a travel vlog\"]}\n",
+    "stderr": ""
+  },
+  "annotation_persisted_error": "OperationalError('table semantic_annotations has no column named description')",
+  "semantic_annotations_after": 0,
+  "completed_at": "2026-11-17T05:46:50.131947+05:30"
+}

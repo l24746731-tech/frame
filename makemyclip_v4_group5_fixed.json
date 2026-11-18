@@ -1,0 +1,56 @@
+[
+  {
+    "id": "S06_Guwahati_City_Pulse",
+    "ok": true,
+    "segments_added": 8,
+    "segments_dropped": [],
+    "durationSec": 34.5,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S06_Guwahati_City_Pulse\\S06_Guwahati_City_Pulse.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S06_Guwahati_City_Pulse\\S06_Guwahati_City_Pulse.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S06_Guwahati_City_Pulse"
+  },
+  {
+    "id": "S07_Monsoon_Mood",
+    "ok": true,
+    "segments_added": 8,
+    "segments_dropped": [],
+    "durationSec": 35.9,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S07_Monsoon_Mood\\S07_Monsoon_Mood.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S07_Monsoon_Mood\\S07_Monsoon_Mood.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S07_Monsoon_Mood"
+  },
+  {
+    "id": "S08_Culture_in_Colour",
+    "ok": true,
+    "segments_added": 9,
+    "segments_dropped": [],
+    "durationSec": 32.9,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S08_Culture_in_Colour\\S08_Culture_in_Colour.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S08_Culture_in_Colour\\S08_Culture_in_Colour.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S08_Culture_in_Colour"
+  }
+]

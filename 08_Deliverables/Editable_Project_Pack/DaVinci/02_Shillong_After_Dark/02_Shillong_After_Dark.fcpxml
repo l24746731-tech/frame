@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+<resources>
+<format id="r1" frameDuration="1/24s" width="1920" height="1080"/>
+<format id="r2" frameDuration="1/30s" width="1920" height="1080"/>
+<asset id="r3" name="IMG_2879 - Copy" start="0s" duration="61/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_2879%20-%20Copy.MOV"/></asset>
+<asset id="r4" name="IMG_2904 - Copy" start="0s" duration="23/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_2904%20-%20Copy.MOV"/></asset>
+<asset id="r5" name="IMG_2908 - Copy" start="0s" duration="12/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_2908%20-%20Copy.MOV"/></asset>
+<format id="r6" frameDuration="1/28s" width="1920" height="1080"/>
+<asset id="r7" name="IMG_2913" start="0s" duration="813/28s" hasVideo="1" format="r6" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_2913.MOV"/></asset>
+<format id="r8" frameDuration="1/25s" width="1920" height="1080"/>
+<asset id="r9" name="IMG_2914" start="0s" duration="36s" hasVideo="1" format="r8" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_2914.MOV"/></asset>
+<asset id="r10" name="IMG_3261" start="0s" duration="411/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3261.MOV"/></asset>
+<asset id="r11" name="IMG_3267" start="0s" duration="60s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3267.MOV"/></asset>
+<asset id="r12" name="IMG_3517" start="0s" duration="63/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3517.MOV"/></asset>
+<format id="r13" frameDuration="1/25s" width="4032" height="3024"/>
+<asset id="r14" name="IMG_2877 - Copy" start="0s" duration="6s" hasVideo="1" format="r13" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_2877%20-%20Copy.jpg"/></asset>
+<format id="r15" frameDuration="1/25s" width="3024" height="4032"/>
+<asset id="r16" name="IMG_2895 - Copy" start="0s" duration="6s" hasVideo="1" format="r15" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_2895%20-%20Copy.jpg"/></asset>
+<asset id="r17" name="IMG_2900 - Copy" start="0s" duration="6s" hasVideo="1" format="r15" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_2900%20-%20Copy.jpg"/></asset>
+<asset id="r18" name="IMG_2905 - Copy" start="0s" duration="6s" hasVideo="1" format="r15" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_2905%20-%20Copy.jpg"/></asset>
+<asset id="r19" name="IMG_2910 - Copy" start="0s" duration="6s" hasVideo="1" format="r13" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_2910%20-%20Copy.jpg"/></asset>
+<asset id="r20" name="IMG_2928" start="0s" duration="6s" hasVideo="1" format="r15" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_2928.jpg"/></asset>
+<asset id="r21" name="IMG_3516" start="0s" duration="6s" hasVideo="1" format="r13" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3516.jpg"/></asset>
+<asset id="r22" name="IMG_3518" start="0s" duration="6s" hasVideo="1" format="r15" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3518.jpg"/></asset>
+<asset id="r23" name="IMG_3525" start="0s" duration="6s" hasVideo="1" format="r13" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3525.jpg"/></asset>
+<asset id="r24" name="IMG_3535" start="0s" duration="6s" hasVideo="1" format="r15" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3535.jpg"/></asset>
+<asset id="r25" name="IMG_3542" start="0s" duration="6s" hasVideo="1" format="r13" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3542.jpg"/></asset>
+<asset id="r26" name="IMG_3552" start="0s" duration="6s" hasVideo="1" format="r13" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3552.jpg"/></asset>
+<asset id="r27" name="IMG_3561" start="0s" duration="6s" hasVideo="1" format="r13" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3561.jpg"/></asset>
+<asset id="r28" name="IMG_3563" start="0s" duration="6s" hasVideo="1" format="r13" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3563.jpg"/></asset>
+<asset id="r29" name="IMG_3565" start="0s" duration="6s" hasVideo="1" format="r13" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3565.jpg"/></asset>
+<effect id="r30" name="Basic Title" uid=".../Titles.localized/Bumper:Opener.localized/Basic Title.localized/Basic Title.moti"/>
+<effect id="r31" name="Cross Dissolve" uid="FxPlug:4731E73A-8DAC-4113-9A30-AE85B1761265"/>
+<effect id="r32" name="Audio Crossfade" uid="FFAudioTransition"/>
+</resources>
+<library><event name="MakeMyClip"><project name="02_Shillong_After_Dark"><sequence format="r1" duration="301/3s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k"><spine>
+<title ref="r30" offset="0s" duration="19/8s" name="SHILLONG AFTER DARK" start="3600s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 0"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts1">SHILLONG AFTER DARK</text-style></text><text-style-def id="ts1"><text-style font="Helvetica" fontSize="58" fontColor="1 1 1 1" alignment="center"/></text-style-def></title>
+<transition name="Cross Dissolve" offset="53/24s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r3" offset="19/8s" name="IMG_2879 - Copy" start="11/30s" duration="127/24s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="15/2s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r4" offset="23/3s" name="IMG_2904 - Copy" start="1/6s" duration="97/24s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="277/24s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r5" offset="281/24s" name="IMG_2908 - Copy" start="1/6s" duration="47/24s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="27/2s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r7" offset="41/3s" name="IMG_2913" start="8/21s" duration="11/2s" format="r6"></asset-clip>
+<transition name="Cross Dissolve" offset="19s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r9" offset="115/6s" name="IMG_2914" start="7/6s" duration="83/12s" format="r8"></asset-clip>
+<transition name="Cross Dissolve" offset="311/12s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r10" offset="313/12s" name="IMG_3261" start="23/30s" duration="27/8s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="703/24s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r11" offset="707/24s" name="IMG_3267" start="11/30s" duration="221/24s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="77/2s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r12" offset="116/3s" name="IMG_3517" start="7/15s" duration="57/8s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="365/8s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r14" offset="1099/24s" name="IMG_2877 - Copy" start="1/6s" duration="7/2s" format="r13"></asset-clip>
+<transition name="Cross Dissolve" offset="393/8s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r16" offset="1183/24s" name="IMG_2895 - Copy" start="1/6s" duration="7/2s" format="r15"></asset-clip>
+<transition name="Cross Dissolve" offset="421/8s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r17" offset="1267/24s" name="IMG_2900 - Copy" start="1/6s" duration="85/24s" format="r15"></asset-clip>
+<transition name="Cross Dissolve" offset="337/6s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r18" offset="169/3s" name="IMG_2905 - Copy" start="1/6s" duration="77/24s" format="r15"></asset-clip>
+<transition name="Cross Dissolve" offset="475/8s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r19" offset="1429/24s" name="IMG_2910 - Copy" start="1/6s" duration="7/2s" format="r13"></asset-clip>
+<transition name="Cross Dissolve" offset="503/8s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r20" offset="1513/24s" name="IMG_2928" start="1/6s" duration="7/2s" format="r15"></asset-clip>
+<transition name="Cross Dissolve" offset="531/8s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r21" offset="1597/24s" name="IMG_3516" start="1/6s" duration="7/2s" format="r13"></asset-clip>
+<transition name="Cross Dissolve" offset="559/8s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r22" offset="1681/24s" name="IMG_3518" start="1/6s" duration="7/2s" format="r15"></asset-clip>
+<transition name="Cross Dissolve" offset="587/8s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r23" offset="1765/24s" name="IMG_3525" start="1/6s" duration="85/24s" format="r13"></asset-clip>
+<transition name="Cross Dissolve" offset="923/12s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r24" offset="925/12s" name="IMG_3535" start="1/6s" duration="7/2s" format="r15"></asset-clip>
+<transition name="Cross Dissolve" offset="965/12s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r25" offset="967/12s" name="IMG_3542" start="1/6s" duration="7/2s" format="r13"></asset-clip>
+<transition name="Cross Dissolve" offset="1007/12s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r26" offset="1009/12s" name="IMG_3552" start="1/6s" duration="7/2s" format="r13"></asset-clip>
+<transition name="Cross Dissolve" offset="1049/12s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r27" offset="1051/12s" name="IMG_3561" start="1/6s" duration="7/2s" format="r13"></asset-clip>
+<transition name="Cross Dissolve" offset="1091/12s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r28" offset="1093/12s" name="IMG_3563" start="1/6s" duration="85/24s" format="r13"></asset-clip>
+<transition name="Cross Dissolve" offset="2267/24s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<asset-clip ref="r29" offset="757/8s" name="IMG_3565" start="1/6s" duration="7/2s" format="r13"></asset-clip>
+<transition name="Cross Dissolve" offset="2351/24s" duration="7/24s"><filter-video ref="r31" name="Cross Dissolve"/><filter-audio ref="r32" name="Audio Crossfade"/></transition>
+<title ref="r30" offset="785/8s" duration="53/24s" name="WHEN THE CITY COMES ALIVE" start="3600s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 0"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts2">WHEN THE CITY COMES ALIVE</text-style></text><text-style-def id="ts2"><text-style font="Helvetica" fontSize="30" fontColor="1 1 1 1" alignment="center"/></text-style-def></title>
+</spine></sequence></project></event></library>
+</fcpxml>

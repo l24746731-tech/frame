@@ -1,0 +1,3798 @@
+{
+  "get_project_info": {
+    "description": "Get information about the currently open Premiere Pro project",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "list_sequences": {
+    "description": "List all sequences in the project",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "get_active_sequence": {
+    "description": "Get bounded, paged information about the currently active sequence (50 clips by default). Audio and video clips include source In/Out seconds. Follow pagination.nextOffset for more. Bounded source-alignment diagnostics include separate picture/sound offsets and media-pair group inconsistencies, with limited group context outside this page; they do ",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "track_type": {
+          "type": "string",
+          "enum": [
+            "video",
+            "audio",
+            "both"
+          ],
+          "description": "Track type to page (default: both). Track counts remain available."
+        },
+        "track_index": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Optional zero-based track index within each selected type."
+        },
+        "start_seconds": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Optional inclusive window start; returns overlapping items."
+        },
+        "end_seconds": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Optional exclusive window end; must exceed start_seconds."
+        },
+        "clip_offset": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Offset into matching clips (matching gaps for get_timeline_gaps), video before audio (default: 0)."
+        },
+        "clip_limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200,
+          "description": "Page size (default: 50, maximum: 200). Payload budget may shorten a page. Inspect nextOffset."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "get_sequence_settings": {
+    "description": "Get the settings (resolution, frame rate, etc.) of a sequence",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "sequence_id": {
+          "type": "string",
+          "description": "Sequence ID or name. Uses active sequence if omitted."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "save_project_as": {
+    "description": "Save the current project to a new .prproj path. Existing outputs require overwrite true. Premiere then has the NEW copy open and closes the original, so later edits go to the copy; the result reports both paths. Fails when Premiere writes no file or leaves a pre-existing path unchanged. Use open_project to return to the original.",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "overwrite": {
+          "type": "boolean",
+          "description": "Explicitly allow replacing an existing output file (default: false)."
+        },
+        "path": {
+          "type": "string",
+          "description": "Full file path to save the project to (e.g., '/Users/me/projects/MyProject.prproj')"
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "open_project": {
+    "description": "Open a Premiere Pro project file and make it the active project, verifying it is open. Other open projects stay open.",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "path": {
+          "type": "string",
+          "description": "Full file path to the .prproj file"
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "create_project": {
+    "description": "Create a new Premiere Pro project at the specified path",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "path": {
+          "type": "string",
+          "description": "Full file path for the new .prproj file"
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "import_media": {
+    "description": "Import media files into the project and confirm a new project item for each file",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "file_paths": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Array of file paths to import"
+        },
+        "target_bin": {
+          "type": "string",
+          "description": "Optional bin name or node ID to import into. Imports to root if omitted."
+        },
+        "suppress_ui": {
+          "type": "boolean",
+          "description": "Suppress import dialogs (default: true)"
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "file_paths"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "create_sequence": {
+    "description": "Create a new sequence in the project",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name for the new sequence"
+        },
+        "preset_path": {
+          "type": "string",
+          "description": "Optional path to a sequence preset file (.sqpreset). If omitted, a default preset is discovered from the Premiere installation (override with PREMIERE_DEFAULT_SEQUENCE_PRESET)."
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "set_sequence_settings": {
+    "description": "Modify and read back sequence frame-size settings.",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "sequence_id": {
+          "type": "string",
+          "description": "Sequence name or ID. Uses active sequence if omitted."
+        },
+        "width": {
+          "type": "number",
+          "description": "Frame width in pixels"
+        },
+        "height": {
+          "type": "number",
+          "description": "Frame height in pixels"
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "set_sequence_in_out_points": {
+    "description": "Set the sequence in and out points (for an export range, etc.) and read them back. out_seconds must be after in_seconds and not past the sequence end.",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "in_seconds": {
+          "type": "number",
+          "description": "In-point in seconds (0 or later)"
+        },
+        "out_seconds": {
+          "type": "number",
+          "description": "Out-point in seconds; after in_seconds and not past the sequence end"
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "in_seconds",
+        "out_seconds"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "validate_export_preset": {
+    "description": "Validate that an Adobe Media Encoder .epr preset exists and ask the active Premiere sequence which output extension it produces",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "preset_path": {
+          "type": "string",
+          "description": "Full path to an Adobe Media Encoder export preset (.epr)"
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "preset_path"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "export_sequence": {
+    "description": "Export the active sequence directly (Premiere renders it; blocks until done) with an Adobe Media Encoder preset. The output extension must match what the preset writes (an H.264 preset in AME's QuickTime folder writes .mov); a missing extension is added. Refuses an output_path that already exists unless overwrite is true. Fails if Premiere rejects ",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "output_path": {
+          "type": "string",
+          "description": "Full output file path (e.g., '/Users/me/exports/video.mp4')"
+        },
+        "preset_path": {
+          "type": "string",
+          "description": "Path to an AME preset file (.epr). Uses the default H.264 (MP4) Match Source preset if omitted."
+        },
+        "range": {
+          "type": "string",
+          "enum": [
+            "entire",
+            "in_to_out",
+            "work_area"
+          ],
+          "description": "What to render: the entire sequence (default), the sequence in/out range (set_sequence_in_out_points), or the work area. work_area requires an enabled work area around part of the sequence; unset or full-sequence work areas are refused instead of encoding everything. Set and read back a valid work area where the host supports it, or use in_to_out for a ranged export."
+        },
+        "work_area_only": {
+          "type": "boolean",
+          "description": "Deprecated alias for range: 'work_area'"
+        },
+        "overwrite": {
+          "type": "boolean",
+          "description": "Replace a file that already exists at output_path (default: false, which refuses the export). The replacement is only reported as written when the file's size or modification time changes."
+        },
+        "timeout_minutes": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 240,
+          "description": "How long to wait for the render (default: 15; long sequences such as full podcast episodes may need more)"
+        },
+        "audio_check": {
+          "type": "string",
+          "enum": [
+            "report",
+            "expect_signal"
+          ],
+          "description": "Optional full-file first-audio-stream decode via ffprobe/FFmpeg, with a separate 5-minute decode timeout. report only classifies signal/silence/absence; expect_signal marks a silent or absent stream as a failed check, or unavailable evidence as unverified. Omit for the existing duration-only behavior. Even noise or inaudibly quiet samples count as signal; does not check speech, synchronization or audible quality."
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "output_path"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "export_sequence_job_start": {
+    "description": "Start an asynchronous Adobe Media Encoder export of the active sequence and return a job id at once, so long renders (such as full episodes) do not hold the MCP call open. Poll get_export_job_status until it reports completed or failed. Requires a saved project, an .epr preset_path (Same as Project presets are refused), an existing output folder, a",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "output_path": {
+          "type": "string",
+          "description": "Full output file path that does not exist yet, in an existing folder (e.g., '/Users/me/exports/episode-12.mp4')"
+        },
+        "preset_path": {
+          "type": "string",
+          "description": "Required path to an Adobe Media Encoder preset file (.epr) with an explicit output location (not Same as Project)"
+        },
+        "range": {
+          "type": "string",
+          "enum": [
+            "entire",
+            "in_to_out",
+            "work_area"
+          ],
+          "description": "What to render: the entire sequence (default), the sequence in/out range, or an enabled work area around part of the sequence. Ranged modes are refused when they would encode the whole timeline."
+        },
+        "start_batch": {
+          "type": "boolean",
+          "description": "Ask Adobe Media Encoder to start its queue after queuing this job (default true). This starts every ready AME job, including unrelated ones. Pass false to only queue it; the job then stays queued until the AME queue is started (start_batch_encode)."
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "output_path",
+        "preset_path"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "get_export_job_status": {
+    "description": "Read the status of an export job started by export_sequence_job_start: queued, encoding (with AME-reported progress when events arrive), finalizing, completed, failed, cancelled, or unknown. Evidence is reported separately: Adobe Media Encoder job events recorded inside Premiere's ExtendScript engine, and Node-side observation of the output file (e",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "job_id": {
+          "type": "string",
+          "description": "jobId returned by export_sequence_job_start"
+        },
+        "stability_window_ms": {
+          "type": "number",
+          "minimum": 250,
+          "maximum": 10000,
+          "description": "How long to wait between the two output-file size checks in this call (default 2000 ms)"
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "job_id"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "create_sequence_from_clips": {
+    "description": "Create a new sequence from project items, then verify its registered identity, name and source-item placements. clipCount reports observed track items; requestedClipCount reports requested source items.",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Name for the new sequence"
+        },
+        "item_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Array of project item names or node IDs to include in order"
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "name",
+        "item_ids"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "get_timeline_summary": {
+    "description": "Get a human-readable summary of the timeline: total duration, clip count per track, total gaps, coverage percentage, used media files, effect usage, and marker overview. Great for a quick understanding of sequence state.",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "sequence_id": {
+          "type": "string",
+          "description": "Sequence name or ID. Uses active sequence if omitted."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "get_used_media_report": {
+    "description": "Get a report of all media files used in a sequence: which source files are used, how many times each appears, on which tracks, and whether any sources are offline.",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "sequence_id": {
+          "type": "string",
+          "description": "Sequence name or ID. Uses active sequence if omitted."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "clear_sequence_in_out": {
+    "description": "Clear the in and/or out points on the active sequence so they read back as unset, and leave the other point unchanged.",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "properties": {
+        "clear_in": {
+          "type": "boolean",
+          "description": "Clear in point (default: true)"
+        },
+        "clear_out": {
+          "type": "boolean",
+          "description": "Clear out point (default: true)"
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "export_and_verify": {
+    "description": "Preflight and directly render a guarded CEP sequence, then independently hash and probe the exact output against a delivery contract and optional decoded QC. Refuses existing destinations; never treats queue acceptance as completion.",
+    "inputSchema": {
+      "type": "object",
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "additionalProperties": false,
+      "properties": {
+        "output_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "New absolute delivery destination, with extension matching the preset."
+        },
+        "preset_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Explicit validated AME .epr preset."
+        },
+        "range": {
+          "type": "string",
+          "enum": [
+            "entire",
+            "in_to_out",
+            "work_area"
+          ],
+          "description": "Reviewed existing sequence range; this workflow never changes marks."
+        },
+        "timeout_minutes": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 240,
+          "description": "Native direct-export timeout, default 15 minutes."
+        },
+        "contract": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "verify_delivery_conformance arguments except output_path; checked before export."
+        },
+        "decoded_qc": {
+          "type": "boolean",
+          "description": "Run existing decoded black/freeze/silence QC after conformance (default false)."
+        },
+        "idempotency_key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[A-Za-z0-9._:-]+$",
+          "description": "Optional client-chosen key (1-128 chars of A-Z a-z 0-9 . _ : -) for this intended edit. Pass a fresh key per edit and reuse it only when retrying that same edit, for example after a client-side timeout. A repeat with the same tool, key and arguments is not run again: while the first call is running it fails with IDEMPOTENCY_IN_PROGRESS (poll get_last_operations); after it finished it returns the original outcome marked replayed. A definite failure with nothing applied (receipt outcome not_applied) may be retried with the same key. Reusing a key with different arguments fails with IDEMPOTENCY_KEY_REUSED. Scoped to this MCP session (the stdio server process, or the HTTP server process when Streamable HTTP is stateless per request) and held in memory only (200 keys, 1 hour); it does not survive a restart or reconnect. Read-only invocations are never deduplicated."
+        },
+        "expected_project_path": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "description": "Optional absolute saved-project path. Every generated CEP command refuses before its body when the active project differs or is unsaved. UXP commands refuse this CEP-only guard; local-only tools do not inspect Premiere. Omit to keep existing behavior."
+        },
+        "expected_cep_target": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Optional reviewed CEP sequence/clip identity and exact tick ranges. Checked before every generated command; UXP refuses this CEP-only guard.",
+          "properties": {
+            "backend": {
+              "type": "string",
+              "const": "cep",
+              "description": "Backend namespace for these IDs."
+            },
+            "sequence_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Stable expected active sequence ID."
+            },
+            "project_document_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 512,
+              "description": "Exact Premiere project document ID observed during review."
+            },
+            "source_item": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Reviewed source identity for a source-only operation.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Exact project-item node ID."
+                },
+                "media_path": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096,
+                  "description": "Optional exact source-media path."
+                }
+              },
+              "required": [
+                "node_id"
+              ]
+            },
+            "clip": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Optional exact reviewed timeline clip.",
+              "properties": {
+                "node_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Stable CEP node ID."
+                },
+                "track_type": {
+                  "type": "string",
+                  "enum": [
+                    "video",
+                    "audio"
+                  ],
+                  "description": "Expected media track group."
+                },
+                "track_index": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 255,
+                  "description": "Expected zero-based track index; identity still checked."
+                },
+                "project_item_id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 512,
+                  "description": "Expected source project-item node ID."
+                },
+                "start_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected timeline start ticks."
+                },
+                "end_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive timeline end ticks."
+                },
+                "in_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected source In ticks."
+                },
+                "out_ticks": {
+                  "type": "string",
+                  "pattern": "^-?\\d{1,30}$",
+                  "description": "Exact expected exclusive source Out ticks."
+                },
+                "effect": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "Reviewed effect and parameter identity checked before mutation.",
+                  "properties": {
+                    "match_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Effect match name from host inspection."
+                    },
+                    "display_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Optional exact host display name."
+                    },
+                    "parameter_index": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 255,
+                      "description": "Inspected zero-based parameter index."
+                    },
+                    "parameter_name": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 512,
+                      "description": "Exact inspected parameter name."
+                    }
+                  },
+                  "required": [
+                    "match_name",
+                    "parameter_index",
+                    "parameter_name"
+                  ]
+                }
+              },
+              "required": [
+                "node_id",
+                "track_type",
+                "track_index"
+              ]
+            }
+          },
+          "required": [
+            "backend"
+          ],
+          "anyOf": [
+            {
+              "required": [
+                "sequence_id"
+              ]
+            },
+            {
+              "required": [
+                "source_item"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "output_path",
+        "preset_path",
+        "contract"
+      ]
+    }
+  }
+}

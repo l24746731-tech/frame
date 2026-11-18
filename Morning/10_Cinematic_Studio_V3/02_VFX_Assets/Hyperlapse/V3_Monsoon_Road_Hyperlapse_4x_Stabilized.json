@@ -1,0 +1,39 @@
+{
+  "source": "C:\\davinci ai\\IMG_3045.MOV",
+  "source_range": {
+    "start_seconds": 86.0,
+    "duration_seconds": 24.0
+  },
+  "method": "FFmpeg deshake + 4x speedup + Rec.709 HLG tone-map",
+  "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\02_VFX_Assets\\Hyperlapse\\V3_Monsoon_Road_Hyperlapse_4x_Stabilized.mp4",
+  "render_exit": 0,
+  "stderr": "[hevc @ 000002b96cead640] Multiple Dolby Vision RPUs found in one AU. Skipping previous.\n[hevc @ 000002b96ceacec0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.\n[hevc @ 000002b96ceae140] Multiple Dolby Vision RPUs found in one AU. Skipping previous.\n",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "avg_frame_rate": "24/1",
+        "side_data_list": [
+          {}
+        ]
+      }
+    ],
+    "format": {
+      "duration": "24.000000",
+      "size": "138878120"
+    }
+  },
+  "full_decode_pass": true,
+  "decode_error": "",
+  "bytes": 138878120,
+  "sha256": "1fc6baeff2bb63db76e3b168053c2d5b8cfa378244c1fa7af2143de79a896bd5",
+  "completed_at": "2026-11-17T07:52:59"
+}

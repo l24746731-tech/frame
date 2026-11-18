@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "rev": 1,
+  "entries": [
+    {
+      "id": "op_4619937c",
+      "timestamp": "2026-11-15T17:14:12.131Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2945.jpg"
+      },
+      "result": {
+        "mediaId": "m_4f3e79af468e",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_2945.jpg",
+          "durationSec": 0.04,
+          "video": {
+            "codec": "mjpeg",
+            "width": 4032,
+            "height": 3024,
+            "fps": 25
+          },
+          "audio": null
+        }
+      }
+    }
+  ]
+}

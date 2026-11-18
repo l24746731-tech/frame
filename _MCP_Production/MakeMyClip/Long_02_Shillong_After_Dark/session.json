@@ -1,0 +1,1620 @@
+{
+  "version": 1,
+  "rev": 69,
+  "entries": [
+    {
+      "id": "op_10e0bf9e",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2879 - Copy.MOV"
+      },
+      "result": {
+        "mediaId": "m_bd3d052c1c8c",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2879 - Copy.MOV",
+          "durationSec": 6.1,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:37:58.337Z"
+    },
+    {
+      "id": "op_a53cae97",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2904 - Copy.MOV"
+      },
+      "result": {
+        "mediaId": "m_599515954a95",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2904 - Copy.MOV",
+          "durationSec": 4.6,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:37:58.902Z"
+    },
+    {
+      "id": "op_de76832b",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2908 - Copy.MOV"
+      },
+      "result": {
+        "mediaId": "m_67b024fe7b61",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2908 - Copy.MOV",
+          "durationSec": 2.37,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:37:59.152Z"
+    },
+    {
+      "id": "op_e679067e",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2913.MOV"
+      },
+      "result": {
+        "mediaId": "m_68f3138eb1b3",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2913.MOV",
+          "durationSec": 29.03,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 28.07
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:38:00.918Z"
+    },
+    {
+      "id": "op_90b2941d",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2914.MOV"
+      },
+      "result": {
+        "mediaId": "m_200cff112676",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2914.MOV",
+          "durationSec": 35.98,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24.88
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:38:02.885Z"
+    },
+    {
+      "id": "op_c33f9e67",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3261.MOV"
+      },
+      "result": {
+        "mediaId": "m_ef772b3f6daf",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3261.MOV",
+          "durationSec": 41.07,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:38:07.081Z"
+    },
+    {
+      "id": "op_598d4100",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3267.MOV"
+      },
+      "result": {
+        "mediaId": "m_9d0b808a3940",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3267.MOV",
+          "durationSec": 59.97,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:38:10.649Z"
+    },
+    {
+      "id": "op_fb140dfd",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3517.MOV"
+      },
+      "result": {
+        "mediaId": "m_bcabb165a62d",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3517.MOV",
+          "durationSec": 12.57,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:38:11.506Z"
+    },
+    {
+      "id": "op_1c26821c",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2877.mp4"
+      },
+      "result": {
+        "mediaId": "m_2fcd54ee59c9",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2877.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:11.704Z"
+    },
+    {
+      "id": "op_99d0eca6",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2895.mp4"
+      },
+      "result": {
+        "mediaId": "m_54b2868e2616",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2895.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:11.882Z"
+    },
+    {
+      "id": "op_21230c8b",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2900.mp4"
+      },
+      "result": {
+        "mediaId": "m_8d94961894df",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2900.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:12.049Z"
+    },
+    {
+      "id": "op_1db03f48",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2905.mp4"
+      },
+      "result": {
+        "mediaId": "m_26a59b342d05",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2905.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:12.220Z"
+    },
+    {
+      "id": "op_213f5fd7",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2910.mp4"
+      },
+      "result": {
+        "mediaId": "m_eeb3320e840b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2910.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:12.392Z"
+    },
+    {
+      "id": "op_127ef5aa",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2928.mp4"
+      },
+      "result": {
+        "mediaId": "m_e0d85ed9405e",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2928.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:12.559Z"
+    },
+    {
+      "id": "op_98b7dc7a",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3516.mp4"
+      },
+      "result": {
+        "mediaId": "m_cec3af13046b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3516.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:12.755Z"
+    },
+    {
+      "id": "op_633335ce",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3518.mp4"
+      },
+      "result": {
+        "mediaId": "m_16915c8618b9",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3518.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:12.952Z"
+    },
+    {
+      "id": "op_58c3fee7",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3525.mp4"
+      },
+      "result": {
+        "mediaId": "m_4003e490a9db",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3525.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:13.125Z"
+    },
+    {
+      "id": "op_c3436b12",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3535.mp4"
+      },
+      "result": {
+        "mediaId": "m_06b2818d2df8",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3535.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:13.292Z"
+    },
+    {
+      "id": "op_c67b39d9",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3542.mp4"
+      },
+      "result": {
+        "mediaId": "m_9c14dd5952f6",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3542.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:13.481Z"
+    },
+    {
+      "id": "op_5a12b794",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3552.mp4"
+      },
+      "result": {
+        "mediaId": "m_4893c92f273b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3552.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:13.662Z"
+    },
+    {
+      "id": "op_66671a06",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3561.mp4"
+      },
+      "result": {
+        "mediaId": "m_0d1deeac1c3e",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3561.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:13.844Z"
+    },
+    {
+      "id": "op_b4cad9c5",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3563.mp4"
+      },
+      "result": {
+        "mediaId": "m_fb7c9ed461dd",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3563.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:14.028Z"
+    },
+    {
+      "id": "op_7ec5179c",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3565.mp4"
+      },
+      "result": {
+        "mediaId": "m_50de49b65ab0",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3565.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:38:14.208Z"
+    },
+    {
+      "id": "op_9c901db3",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2879 - Copy.MOV"
+      },
+      "result": {
+        "mediaId": "m_bd3d052c1c8c",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2879 - Copy.MOV",
+          "durationSec": 6.1,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:39.594Z"
+    },
+    {
+      "id": "op_314f35dc",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2904 - Copy.MOV"
+      },
+      "result": {
+        "mediaId": "m_599515954a95",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2904 - Copy.MOV",
+          "durationSec": 4.6,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:40.145Z"
+    },
+    {
+      "id": "op_95214c4f",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2908 - Copy.MOV"
+      },
+      "result": {
+        "mediaId": "m_67b024fe7b61",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2908 - Copy.MOV",
+          "durationSec": 2.37,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:40.434Z"
+    },
+    {
+      "id": "op_fae2fa33",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2913.MOV"
+      },
+      "result": {
+        "mediaId": "m_68f3138eb1b3",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2913.MOV",
+          "durationSec": 29.03,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 28.07
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:42.204Z"
+    },
+    {
+      "id": "op_719095d5",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2914.MOV"
+      },
+      "result": {
+        "mediaId": "m_200cff112676",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2914.MOV",
+          "durationSec": 35.98,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24.88
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:44.006Z"
+    },
+    {
+      "id": "op_0f88bb5d",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3261.MOV"
+      },
+      "result": {
+        "mediaId": "m_ef772b3f6daf",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3261.MOV",
+          "durationSec": 41.07,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:47.928Z"
+    },
+    {
+      "id": "op_36e0b851",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3267.MOV"
+      },
+      "result": {
+        "mediaId": "m_9d0b808a3940",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3267.MOV",
+          "durationSec": 59.97,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:51.587Z"
+    },
+    {
+      "id": "op_1d86c8db",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3517.MOV"
+      },
+      "result": {
+        "mediaId": "m_bcabb165a62d",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3517.MOV",
+          "durationSec": 12.57,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:52.426Z"
+    },
+    {
+      "id": "op_5eec2991",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2877.mp4"
+      },
+      "result": {
+        "mediaId": "m_2fcd54ee59c9",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2877.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:52.611Z"
+    },
+    {
+      "id": "op_397f0a30",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2895.mp4"
+      },
+      "result": {
+        "mediaId": "m_54b2868e2616",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2895.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:52.786Z"
+    },
+    {
+      "id": "op_40de34bc",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2900.mp4"
+      },
+      "result": {
+        "mediaId": "m_8d94961894df",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2900.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:52.973Z"
+    },
+    {
+      "id": "op_4b71f279",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2905.mp4"
+      },
+      "result": {
+        "mediaId": "m_26a59b342d05",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2905.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:53.169Z"
+    },
+    {
+      "id": "op_03b61e93",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2910.mp4"
+      },
+      "result": {
+        "mediaId": "m_eeb3320e840b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2910.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:53.376Z"
+    },
+    {
+      "id": "op_da404674",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2928.mp4"
+      },
+      "result": {
+        "mediaId": "m_e0d85ed9405e",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2928.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:53.581Z"
+    },
+    {
+      "id": "op_5ca3439f",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3516.mp4"
+      },
+      "result": {
+        "mediaId": "m_cec3af13046b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3516.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:53.765Z"
+    },
+    {
+      "id": "op_de9930eb",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3518.mp4"
+      },
+      "result": {
+        "mediaId": "m_16915c8618b9",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3518.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:53.936Z"
+    },
+    {
+      "id": "op_6740ea26",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3525.mp4"
+      },
+      "result": {
+        "mediaId": "m_4003e490a9db",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3525.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:54.119Z"
+    },
+    {
+      "id": "op_086aee43",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3535.mp4"
+      },
+      "result": {
+        "mediaId": "m_06b2818d2df8",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3535.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:54.305Z"
+    },
+    {
+      "id": "op_0fa01999",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3542.mp4"
+      },
+      "result": {
+        "mediaId": "m_9c14dd5952f6",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3542.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:54.490Z"
+    },
+    {
+      "id": "op_46b10ab7",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3552.mp4"
+      },
+      "result": {
+        "mediaId": "m_4893c92f273b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3552.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:54.666Z"
+    },
+    {
+      "id": "op_7ddc8209",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3561.mp4"
+      },
+      "result": {
+        "mediaId": "m_0d1deeac1c3e",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3561.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:54.837Z"
+    },
+    {
+      "id": "op_7999cb24",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3563.mp4"
+      },
+      "result": {
+        "mediaId": "m_fb7c9ed461dd",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3563.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:55.006Z"
+    },
+    {
+      "id": "op_f0271962",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3565.mp4"
+      },
+      "result": {
+        "mediaId": "m_50de49b65ab0",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3565.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:55.212Z"
+    },
+    {
+      "id": "op_11750235",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2879 - Copy.MOV"
+      },
+      "result": {
+        "mediaId": "m_bd3d052c1c8c",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2879 - Copy.MOV",
+          "durationSec": 6.1,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:27.597Z"
+    },
+    {
+      "id": "op_9313e519",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2904 - Copy.MOV"
+      },
+      "result": {
+        "mediaId": "m_599515954a95",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2904 - Copy.MOV",
+          "durationSec": 4.6,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:28.087Z"
+    },
+    {
+      "id": "op_b46fff80",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2908 - Copy.MOV"
+      },
+      "result": {
+        "mediaId": "m_67b024fe7b61",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2908 - Copy.MOV",
+          "durationSec": 2.37,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:28.311Z"
+    },
+    {
+      "id": "op_6ce2e48f",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2913.MOV"
+      },
+      "result": {
+        "mediaId": "m_68f3138eb1b3",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2913.MOV",
+          "durationSec": 29.03,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 28.07
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:30.019Z"
+    },
+    {
+      "id": "op_4530e25b",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2914.MOV"
+      },
+      "result": {
+        "mediaId": "m_200cff112676",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_2914.MOV",
+          "durationSec": 35.98,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24.88
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:31.846Z"
+    },
+    {
+      "id": "op_23308e35",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3261.MOV"
+      },
+      "result": {
+        "mediaId": "m_ef772b3f6daf",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3261.MOV",
+          "durationSec": 41.07,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:35.913Z"
+    },
+    {
+      "id": "op_0983e391",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3267.MOV"
+      },
+      "result": {
+        "mediaId": "m_9d0b808a3940",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3267.MOV",
+          "durationSec": 59.97,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:39.941Z"
+    },
+    {
+      "id": "op_4d45ce82",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3517.MOV"
+      },
+      "result": {
+        "mediaId": "m_bcabb165a62d",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\videos\\IMG_3517.MOV",
+          "durationSec": 12.57,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:40.815Z"
+    },
+    {
+      "id": "op_c6ac73f0",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2877.mp4"
+      },
+      "result": {
+        "mediaId": "m_2fcd54ee59c9",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2877.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:41.002Z"
+    },
+    {
+      "id": "op_9e8d39b7",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2895.mp4"
+      },
+      "result": {
+        "mediaId": "m_54b2868e2616",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2895.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:41.188Z"
+    },
+    {
+      "id": "op_5cbeb1a3",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2900.mp4"
+      },
+      "result": {
+        "mediaId": "m_8d94961894df",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2900.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:41.372Z"
+    },
+    {
+      "id": "op_8041ae0a",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2905.mp4"
+      },
+      "result": {
+        "mediaId": "m_26a59b342d05",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2905.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:41.553Z"
+    },
+    {
+      "id": "op_5b227c91",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2910.mp4"
+      },
+      "result": {
+        "mediaId": "m_eeb3320e840b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2910.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:41.752Z"
+    },
+    {
+      "id": "op_9b324d01",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2928.mp4"
+      },
+      "result": {
+        "mediaId": "m_e0d85ed9405e",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_2928.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:41.948Z"
+    },
+    {
+      "id": "op_89814a12",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3516.mp4"
+      },
+      "result": {
+        "mediaId": "m_cec3af13046b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3516.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:42.137Z"
+    },
+    {
+      "id": "op_3a401e3d",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3518.mp4"
+      },
+      "result": {
+        "mediaId": "m_16915c8618b9",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3518.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:42.321Z"
+    },
+    {
+      "id": "op_00f1e33e",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3525.mp4"
+      },
+      "result": {
+        "mediaId": "m_4003e490a9db",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3525.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:42.498Z"
+    },
+    {
+      "id": "op_6c53cf68",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3535.mp4"
+      },
+      "result": {
+        "mediaId": "m_06b2818d2df8",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3535.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:42.677Z"
+    },
+    {
+      "id": "op_81037a0e",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3542.mp4"
+      },
+      "result": {
+        "mediaId": "m_9c14dd5952f6",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3542.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:42.857Z"
+    },
+    {
+      "id": "op_119b2e09",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3552.mp4"
+      },
+      "result": {
+        "mediaId": "m_4893c92f273b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3552.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:43.037Z"
+    },
+    {
+      "id": "op_31c8919c",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3561.mp4"
+      },
+      "result": {
+        "mediaId": "m_0d1deeac1c3e",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3561.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:43.212Z"
+    },
+    {
+      "id": "op_476b9a5f",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3563.mp4"
+      },
+      "result": {
+        "mediaId": "m_fb7c9ed461dd",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3563.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:43.383Z"
+    },
+    {
+      "id": "op_c9fdd7de",
+      "timestamp": "2026-11-15T17:43:43.557Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3565.mp4"
+      },
+      "result": {
+        "mediaId": "m_50de49b65ab0",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\imports\\photos_landscape\\IMG_3565.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      }
+    }
+  ]
+}

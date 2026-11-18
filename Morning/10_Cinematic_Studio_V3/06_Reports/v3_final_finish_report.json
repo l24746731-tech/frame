@@ -1,0 +1,415 @@
+{
+  "status": "PASS",
+  "workspace": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3",
+  "completed_at": "2026-11-17T07:42:14.707761+05:30",
+  "blender_titles": [
+    "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\02_VFX_Assets\\Blender_Title_Sequences\\V3_Title_Cloud_Country.mp4",
+    "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\02_VFX_Assets\\Blender_Title_Sequences\\V3_Title_Monsoon_Miles.mp4"
+  ],
+  "renders": [
+    {
+      "id": "FINAL_V3_01_Between_Clouds_Directors_Cut",
+      "ok": true,
+      "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\03_Master_Exports\\Longform_16x9_Final\\FINAL_V3_01_Between_Clouds_Directors_Cut.mp4",
+      "duration_s": 58.5,
+      "width": 1920,
+      "height": 1080,
+      "bytes": 73622970,
+      "segments": 16,
+      "style": "cinematic",
+      "music": "Vastness",
+      "dropped": [
+        {
+          "segment": {
+            "kind": "video",
+            "file": "VID_20260824_235223085.mp4",
+            "start": 4.0,
+            "duration": 5.0,
+            "speed": 1.0,
+            "meta": {
+              "width": 1080,
+              "height": 1920,
+              "rotation": -90,
+              "duration": 100.848133,
+              "transfer": "bt709",
+              "primaries": "bt470bg",
+              "matrix": "smpte170m",
+              "audio": true,
+              "fps": "22342500/756361",
+              "codec": "h264"
+            }
+          },
+          "reason": "portrait video reserved for vertical/social edits"
+        },
+        {
+          "segment": {
+            "kind": "video",
+            "file": "VID_20260825_170045871.mp4",
+            "start": 1.0,
+            "duration": 4.7,
+            "speed": 1.0,
+            "meta": {
+              "width": 2160,
+              "height": 3840,
+              "rotation": -90,
+              "duration": 27.206544,
+              "transfer": "bt709",
+              "primaries": "bt470bg",
+              "matrix": "smpte170m",
+              "audio": true,
+              "fps": "73170000/2448589",
+              "codec": "h264"
+            }
+          },
+          "reason": "portrait video reserved for vertical/social edits"
+        },
+        {
+          "segment": {
+            "kind": "video",
+            "file": "IMG_3406.MOV",
+            "start": 0.6,
+            "duration": 5.3,
+            "speed": 1.0,
+            "meta": {
+              "width": 1080,
+              "height": 1920,
+              "rotation": -90,
+              "duration": 12.998333,
+              "transfer": "arib-std-b67",
+              "primaries": "bt2020",
+              "matrix": "bt2020nc",
+              "audio": true,
+              "fps": "30/1",
+              "codec": "hevc"
+            }
+          },
+          "reason": "portrait video reserved for vertical/social edits"
+        },
+        {
+          "segment": {
+            "kind": "video",
+            "file": "IMG_E3069.MOV",
+            "start": 52.0,
+            "duration": 6.5,
+            "speed": 1.0,
+            "meta": {
+              "width": 1080,
+              "height": 1920,
+              "rotation": -90,
+              "duration": 183.433333,
+              "transfer": "bt709",
+              "primaries": "bt709",
+              "matrix": "bt709",
+              "audio": true,
+              "fps": "30/1",
+              "codec": "hevc"
+            }
+          },
+          "reason": "portrait video reserved for vertical/social edits"
+        },
+        {
+          "segment": {
+            "kind": "video",
+            "file": "IMG_3580.MOV",
+            "start": 2.5,
+            "duration": 5.4,
+            "speed": 1.0,
+            "meta": {
+              "width": 1080,
+              "height": 1920,
+              "rotation": -90,
+              "duration": 20.9317,
+              "transfer": "arib-std-b67",
+              "primaries": "bt2020",
+              "matrix": "bt2020nc",
+              "audio": true,
+              "fps": "30/1",
+              "codec": "hevc"
+            }
+          },
+          "reason": "portrait video reserved for vertical/social edits"
+        }
+      ],
+      "runtime_s": 67.7
+    },
+    {
+      "id": "FINAL_V3_02_Monsoon_Miles_Adventure_Cut",
+      "ok": true,
+      "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\03_Master_Exports\\Longform_16x9_Final\\FINAL_V3_02_Monsoon_Miles_Adventure_Cut.mp4",
+      "duration_s": 57.71,
+      "width": 1920,
+      "height": 1080,
+      "bytes": 86996231,
+      "segments": 16,
+      "style": "adventure",
+      "music": "Forest_Walk",
+      "dropped": [
+        {
+          "segment": {
+            "kind": "video",
+            "file": "IMG_3329.MOV",
+            "start": 55.0,
+            "duration": 6.0,
+            "speed": 1.0,
+            "meta": {
+              "width": 1080,
+              "height": 1920,
+              "rotation": -90,
+              "duration": 194.428333,
+              "transfer": "arib-std-b67",
+              "primaries": "bt2020",
+              "matrix": "bt2020nc",
+              "audio": true,
+              "fps": "194400/6481",
+              "codec": "hevc"
+            }
+          },
+          "reason": "portrait video reserved for vertical/social edits"
+        },
+        {
+          "segment": {
+            "kind": "video",
+            "file": "IMG_3330.MOV",
+            "start": 12.0,
+            "duration": 5.2,
+            "speed": 1.0,
+            "meta": {
+              "width": 1080,
+              "height": 1920,
+              "rotation": -90,
+              "duration": 90.2667,
+              "transfer": "arib-std-b67",
+              "primaries": "bt2020",
+              "matrix": "bt2020nc",
+              "audio": true,
+              "fps": "1624800/54161",
+              "codec": "hevc"
+            }
+          },
+          "reason": "portrait video reserved for vertical/social edits"
+        },
+        {
+          "segment": {
+            "kind": "video",
+            "file": "IMG_E3069.MOV",
+            "start": 90.0,
+            "duration": 6.0,
+            "speed": 1.0,
+            "meta": {
+              "width": 1080,
+              "height": 1920,
+              "rotation": -90,
+              "duration": 183.433333,
+              "transfer": "bt709",
+              "primaries": "bt709",
+              "matrix": "bt709",
+              "audio": true,
+              "fps": "30/1",
+              "codec": "hevc"
+            }
+          },
+          "reason": "portrait video reserved for vertical/social edits"
+        },
+        {
+          "segment": {
+            "kind": "video",
+            "file": "IMG_3406.MOV",
+            "start": 0.2,
+            "duration": 6.0,
+            "speed": 1.0,
+            "meta": {
+              "width": 1080,
+              "height": 1920,
+              "rotation": -90,
+              "duration": 12.998333,
+              "transfer": "arib-std-b67",
+              "primaries": "bt2020",
+              "matrix": "bt2020nc",
+              "audio": true,
+              "fps": "30/1",
+              "codec": "hevc"
+            }
+          },
+          "reason": "portrait video reserved for vertical/social edits"
+        },
+        {
+          "segment": {
+            "kind": "video",
+            "file": "IMG_3315.MOV",
+            "start": 6.5,
+            "duration": 5.6,
+            "speed": 1.0,
+            "meta": {
+              "width": 1080,
+              "height": 1920,
+              "rotation": -90,
+              "duration": 16.7667,
+              "transfer": "arib-std-b67",
+              "primaries": "bt2020",
+              "matrix": "bt2020nc",
+              "audio": true,
+              "fps": "301800/10061",
+              "codec": "hevc"
+            }
+          },
+          "reason": "portrait video reserved for vertical/social edits"
+        }
+      ],
+      "runtime_s": 74.5
+    },
+    {
+      "id": "FINAL_V3_S01_Cloud_Country_Short",
+      "ok": true,
+      "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\03_Master_Exports\\Shorts_9x16_Final\\FINAL_V3_S01_Cloud_Country_Short.mp4",
+      "duration_s": 26.13,
+      "width": 1080,
+      "height": 1920,
+      "bytes": 41966428,
+      "segments": 9,
+      "style": "cinematic",
+      "music": "Vastness",
+      "dropped": [],
+      "runtime_s": 67.3
+    },
+    {
+      "id": "FINAL_V3_S02_Monsoon_In_Motion_Short",
+      "ok": true,
+      "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\03_Master_Exports\\Shorts_9x16_Final\\FINAL_V3_S02_Monsoon_In_Motion_Short.mp4",
+      "duration_s": 24.0,
+      "width": 1080,
+      "height": 1920,
+      "bytes": 40863723,
+      "segments": 8,
+      "style": "adventure",
+      "music": "Epical_Drums_01",
+      "dropped": [],
+      "runtime_s": 62.1
+    }
+  ],
+  "qc": [
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\03_Master_Exports\\Longform_16x9_Final\\FINAL_V3_01_Between_Clouds_Directors_Cut.mp4",
+      "bytes": 73622970,
+      "duration_s": 58.5,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": "2762/117",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_present": true,
+      "full_decode_pass": true,
+      "color_tags": {
+        "primaries": "bt709",
+        "transfer": "iec61966-2-1",
+        "matrix": "bt709"
+      },
+      "review_frames": [
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_01_Between_Clouds_Directors_Cut_f1.jpg",
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_01_Between_Clouds_Directors_Cut_f2.jpg",
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_01_Between_Clouds_Directors_Cut_f3.jpg",
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_01_Between_Clouds_Directors_Cut_f4.jpg"
+      ]
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\03_Master_Exports\\Longform_16x9_Final\\FINAL_V3_02_Monsoon_Miles_Adventure_Cut.mp4",
+      "bytes": 86996231,
+      "duration_s": 57.708333,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": "24/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_present": true,
+      "full_decode_pass": true,
+      "color_tags": {
+        "primaries": "bt709",
+        "transfer": "iec61966-2-1",
+        "matrix": "bt709"
+      },
+      "review_frames": [
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_02_Monsoon_Miles_Adventure_Cut_f1.jpg",
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_02_Monsoon_Miles_Adventure_Cut_f2.jpg",
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_02_Monsoon_Miles_Adventure_Cut_f3.jpg",
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_02_Monsoon_Miles_Adventure_Cut_f4.jpg"
+      ]
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\03_Master_Exports\\Shorts_9x16_Final\\FINAL_V3_S01_Cloud_Country_Short.mp4",
+      "bytes": 41966428,
+      "duration_s": 26.133333,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_present": true,
+      "full_decode_pass": true,
+      "color_tags": {
+        "primaries": "bt709",
+        "transfer": "iec61966-2-1",
+        "matrix": "bt709"
+      },
+      "review_frames": [
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_S01_Cloud_Country_Short_f1.jpg",
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_S01_Cloud_Country_Short_f2.jpg",
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_S01_Cloud_Country_Short_f3.jpg",
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_S01_Cloud_Country_Short_f4.jpg"
+      ]
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\03_Master_Exports\\Shorts_9x16_Final\\FINAL_V3_S02_Monsoon_In_Motion_Short.mp4",
+      "bytes": 40863723,
+      "duration_s": 24.0,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_present": true,
+      "full_decode_pass": true,
+      "color_tags": {
+        "primaries": "bt709",
+        "transfer": "iec61966-2-1",
+        "matrix": "bt709"
+      },
+      "review_frames": [
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_S02_Monsoon_In_Motion_Short_f1.jpg",
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_S02_Monsoon_In_Motion_Short_f2.jpg",
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_S02_Monsoon_In_Motion_Short_f3.jpg",
+        "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\05_QC\\Review_Frames\\FINAL_V3_S02_Monsoon_In_Motion_Short_f4.jpg"
+      ]
+    }
+  ],
+  "all_decode_and_audio_pass": true,
+  "resolve_fcpxml": [
+    "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\04_NLE_Interchange\\DaVinci_Resolve\\FINAL_V3_01_Between_Clouds_Directors_Cut.fcpxml",
+    "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\04_NLE_Interchange\\DaVinci_Resolve\\FINAL_V3_02_Monsoon_Miles_Adventure_Cut.fcpxml",
+    "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\04_NLE_Interchange\\DaVinci_Resolve\\FINAL_V3_S01_Cloud_Country_Short.fcpxml",
+    "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\04_NLE_Interchange\\DaVinci_Resolve\\FINAL_V3_S02_Monsoon_In_Motion_Short.fcpxml"
+  ],
+  "premiere_xmeml": [
+    "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\04_NLE_Interchange\\Adobe_Premiere_Pro_2020\\FINAL_V3_01_Between_Clouds_Directors_Cut.xml",
+    "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\04_NLE_Interchange\\Adobe_Premiere_Pro_2020\\FINAL_V3_02_Monsoon_Miles_Adventure_Cut.xml",
+    "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\04_NLE_Interchange\\Adobe_Premiere_Pro_2020\\FINAL_V3_S01_Cloud_Country_Short.xml",
+    "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\04_NLE_Interchange\\Adobe_Premiere_Pro_2020\\FINAL_V3_S02_Monsoon_In_Motion_Short.xml"
+  ],
+  "rife_insert": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\05_VFX_and_Generative\\Frame_Generated\\V3_Road_Reveal_RIFE_2xSlowMotion.mp4",
+  "post_render_corrections": {
+    "cfr24_master": "FINAL_V3_01_Between_Clouds_Directors_Cut.mp4",
+    "original_avg_frame_rate": "2762/117",
+    "corrected_avg_frame_rate": "24/1",
+    "corrected_frames": 1404,
+    "duration_s": 58.5,
+    "full_decode": "PASS",
+    "original_backup": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\06_Reports\\CFR24_Original_Backup\\FINAL_V3_01_Between_Clouds_Directors_Cut_PreCFR24.mp4",
+    "updated_at": "2026-11-17T08:28:59+05:30"
+  }
+}

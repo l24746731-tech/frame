@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "rev": 2,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "media",
+          "id": "clip_001",
+          "startSec": 0,
+          "effects": [],
+          "mediaId": "m_6fc53a32aa83",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.4
+        },
+        {
+          "kind": "media",
+          "id": "clip_002",
+          "startSec": 3.4,
+          "effects": [],
+          "mediaId": "m_0bd9befea6c8",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.4
+        },
+        {
+          "kind": "media",
+          "id": "clip_003",
+          "startSec": 6.8,
+          "effects": [],
+          "mediaId": "m_2e7add87ef9b",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.4
+        },
+        {
+          "kind": "media",
+          "id": "clip_004",
+          "startSec": 10.2,
+          "effects": [],
+          "mediaId": "m_2a8552fd04ed",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.4
+        },
+        {
+          "kind": "media",
+          "id": "clip_005",
+          "startSec": 13.6,
+          "effects": [],
+          "mediaId": "m_f199169a1eef",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.4
+        },
+        {
+          "kind": "media",
+          "id": "clip_006",
+          "startSec": 17,
+          "effects": [],
+          "mediaId": "m_de3636895584",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.4
+        },
+        {
+          "kind": "media",
+          "id": "clip_007",
+          "startSec": 20.4,
+          "effects": [],
+          "mediaId": "m_dbcfa738e5c0",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.4
+        },
+        {
+          "kind": "media",
+          "id": "clip_008",
+          "startSec": 23.8,
+          "effects": [],
+          "mediaId": "m_7dfaa10e09e6",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.4
+        },
+        {
+          "kind": "media",
+          "id": "clip_009",
+          "startSec": 27.2,
+          "effects": [],
+          "mediaId": "m_a7b95c3bf3e3",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.4
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_001",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_002",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_003",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_004",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_005",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_006",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_007",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_008",
+          "kind": "fade",
+          "durationSec": 0.3
+        }
+      ],
+      "muted": false
+    },
+    {
+      "id": "t1",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "text",
+          "id": "opening_title",
+          "startSec": 0.6,
+          "effects": [],
+          "text": "MEMORIES IN MONOCHROME",
+          "durationSec": 3.2,
+          "style": {
+            "fontSize": 54,
+            "color": "#ffffff",
+            "background": "#000000@0.28",
+            "anchor": "top-center"
+          }
+        },
+        {
+          "kind": "text",
+          "id": "closing_tagline",
+          "startSec": 27.799999999999994,
+          "effects": [],
+          "text": "THE FEELING REMAINS",
+          "durationSec": 2.4,
+          "style": {
+            "fontSize": 28,
+            "color": "#ffffff",
+            "background": "#000000@0.25",
+            "anchor": "bottom-center"
+          }
+        }
+      ],
+      "transitions": [],
+      "muted": false
+    }
+  ]
+}

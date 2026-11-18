@@ -1,0 +1,137 @@
+{
+  "status": "submit_failed",
+  "nodes": {
+    "VHS_LoadVideoFFmpeg": {
+      "output": [
+        "IMAGE",
+        "MASK",
+        "AUDIO",
+        "VHS_VIDEOINFO"
+      ],
+      "output_name": [
+        "IMAGE",
+        "mask",
+        "audio",
+        "video_info"
+      ],
+      "input_order": {
+        "required": [
+          "video",
+          "force_rate",
+          "custom_width",
+          "custom_height",
+          "frame_load_cap",
+          "start_time"
+        ],
+        "optional": [
+          "meta_batch",
+          "vae",
+          "format"
+        ],
+        "hidden": [
+          "force_size",
+          "unique_id"
+        ]
+      }
+    },
+    "RTXVideoFrameGeneration": {
+      "output": [
+        "IMAGE"
+      ],
+      "output_name": [
+        "interpolated_images"
+      ],
+      "input_order": {
+        "required": [
+          "images",
+          "generation_type",
+          "mode",
+          "automatic_shot_change_detection",
+          "shot_change",
+          "image_encoding"
+        ]
+      }
+    },
+    "VHS_VideoCombine": {
+      "output": [
+        "VHS_FILENAMES"
+      ],
+      "output_name": [
+        "Filenames"
+      ],
+      "input_order": {
+        "required": [
+          "images",
+          "frame_rate",
+          "loop_count",
+          "filename_prefix",
+          "format",
+          "pingpong",
+          "save_output"
+        ],
+        "optional": [
+          "audio",
+          "meta_batch",
+          "vae"
+        ],
+        "hidden": [
+          "prompt",
+          "extra_pnginfo",
+          "unique_id"
+        ]
+      }
+    }
+  },
+  "workflow": {
+    "1": {
+      "class_type": "VHS_LoadVideoFFmpeg",
+      "inputs": {
+        "video": "Morning_SlowMo_Source.mp4",
+        "force_rate": 30.0,
+        "custom_width": 1280,
+        "custom_height": 720,
+        "frame_load_cap": 120,
+        "start_time": 0.0,
+        "format": "None"
+      }
+    },
+    "2": {
+      "class_type": "RTXVideoFrameGeneration",
+      "inputs": {
+        "images": [
+          "1",
+          0
+        ],
+        "generation_type.multiplier": 2,
+        "mode": "MEDIUM",
+        "automatic_shot_change_detection": true,
+        "shot_change": false,
+        "image_encoding": "8-bit RGB"
+      }
+    },
+    "3": {
+      "class_type": "VHS_VideoCombine",
+      "inputs": {
+        "images": [
+          "2",
+          0
+        ],
+        "audio": [
+          "1",
+          1
+        ],
+        "frame_rate": 30.0,
+        "loop_count": 0,
+        "filename_prefix": "Morning/VFX_SlowMotion_2x",
+        "format": "video/nvenc_h264-mp4",
+        "pix_fmt": "yuv420p",
+        "bitrate": 12,
+        "megabit": true,
+        "save_metadata": true,
+        "pingpong": false,
+        "save_output": true
+      }
+    }
+  },
+  "error": "<HTTPError 400: 'Bad Request'>"
+}

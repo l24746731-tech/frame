@@ -1,0 +1,56 @@
+[
+  {
+    "id": "S03_The_Road_to_the_Hills",
+    "ok": true,
+    "segments_added": 7,
+    "segments_dropped": [],
+    "durationSec": 31.599999999999998,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S03_The_Road_to_the_Hills\\S03_The_Road_to_the_Hills.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S03_The_Road_to_the_Hills\\S03_The_Road_to_the_Hills.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S03_The_Road_to_the_Hills"
+  },
+  {
+    "id": "S04_Golden_Hour",
+    "ok": true,
+    "segments_added": 9,
+    "segments_dropped": [],
+    "durationSec": 36.4,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S04_Golden_Hour\\S04_Golden_Hour.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S04_Golden_Hour\\S04_Golden_Hour.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S04_Golden_Hour"
+  },
+  {
+    "id": "S05_Friends_on_the_Road",
+    "ok": true,
+    "segments_added": 9,
+    "segments_dropped": [],
+    "durationSec": 32.9,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S05_Friends_on_the_Road\\S05_Friends_on_the_Road.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S05_Friends_on_the_Road\\S05_Friends_on_the_Road.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S05_Friends_on_the_Road"
+  }
+]

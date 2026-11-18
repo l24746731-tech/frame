@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "rev": 2,
+  "cursor": 1,
+  "entries": [
+    {
+      "id": "dop_a65674b1",
+      "label": "addTrack+addClip+addClip+addClip+addClip+addClip+addClip+addClip+addClip+addTrack+addClip+addClip+addTransition+addTransition+addTransition+addTransition+addTransition+addTransition+addTransition",
+      "forward": [
+        {
+          "op": "addTrack",
+          "track": {
+            "id": "v0",
+            "kind": "video",
+            "clips": [],
+            "transitions": [],
+            "muted": false
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_001",
+            "startSec": 0,
+            "effects": [],
+            "mediaId": "m_cbf0b8421881",
+            "sourceInSec": 0.5,
+            "sourceOutSec": 4.5
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_002",
+            "startSec": 4,
+            "effects": [],
+            "mediaId": "m_483913cd25f5",
+            "sourceInSec": 0.2,
+            "sourceOutSec": 3.8
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_003",
+            "startSec": 7.6,
+            "effects": [],
+            "mediaId": "m_0edb3b5a076c",
+            "sourceInSec": 51,
+            "sourceOutSec": 55
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_004",
+            "startSec": 11.6,
+            "effects": [],
+            "mediaId": "m_881479ea735f",
+            "sourceInSec": 2,
+            "sourceOutSec": 5.5
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_005",
+            "startSec": 15.1,
+            "effects": [],
+            "mediaId": "m_cd2a01dddb09",
+            "sourceInSec": 0.5,
+            "sourceOutSec": 4.3
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_006",
+            "startSec": 18.9,
+            "effects": [],
+            "mediaId": "m_0edbd6fa2893",
+            "sourceInSec": 0,
+            "sourceOutSec": 3.2
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_007",
+            "startSec": 22.1,
+            "effects": [],
+            "mediaId": "m_ea5c03e75999",
+            "sourceInSec": 0,
+            "sourceOutSec": 3.2
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_008",
+            "startSec": 25.3,
+            "effects": [],
+            "mediaId": "m_737f84c0e779",
+            "sourceInSec": 0,
+            "sourceOutSec": 3.2
+          }
+        },
+        {
+          "op": "addTrack",
+          "track": {
+            "id": "t1",
+            "kind": "video",
+            "clips": [],
+            "transitions": [],
+            "muted": false
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "t1",
+          "clip": {
+            "kind": "text",
+            "id": "opening_title",
+            "startSec": 0.6,
+            "effects": [],
+            "text": "MEGHALAYA IN MOTION",
+            "durationSec": 3.2,
+            "style": {
+              "fontSize": 64,
+              "color": "#ffffff",
+              "background": "#000000@0.28",
+              "anchor": "top-center"
+            }
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "t1",
+          "clip": {
+            "kind": "text",
+            "id": "closing_tagline",
+            "startSec": 25.699999999999996,
+            "effects": [],
+            "text": "GO WHERE THE ROAD TAKES YOU",
+            "durationSec": 2.4,
+            "style": {
+              "fontSize": 28,
+              "color": "#ffffff",
+              "background": "#000000@0.25",
+              "anchor": "bottom-center"
+            }
+          }
+        },
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_001",
+            "kind": "dissolve",
+            "durationSec": 0.2
+          }
+        },
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_002",
+            "kind": "dissolve",
+            "durationSec": 0.2
+          }
+        },
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_003",
+            "kind": "dissolve",
+            "durationSec": 0.2
+          }
+        },
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_004",
+            "kind": "dissolve",
+            "durationSec": 0.2
+          }
+        },
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_005",
+            "kind": "dissolve",
+            "durationSec": 0.2
+          }
+        },
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_006",
+            "kind": "dissolve",
+            "durationSec": 0.2
+          }
+        },
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_007",
+            "kind": "dissolve",
+            "durationSec": 0.2
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_007"
+        },
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_006"
+        },
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_005"
+        },
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_004"
+        },
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_003"
+        },
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_002"
+        },
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_001"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "closing_tagline"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "opening_title"
+        },
+        {
+          "op": "removeTrack",
+          "trackId": "t1"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "clip_008"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "clip_007"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "clip_006"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "clip_005"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "clip_004"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "clip_003"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "clip_002"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "clip_001"
+        },
+        {
+          "op": "removeTrack",
+          "trackId": "v0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "created_at": "2026-11-17T09:20:06+05:30",
+  "workspace": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase",
+  "source_originals_policy": "Original footage/photos are read-only; new outputs are saved in a separate showcase folder.",
+  "videos": [
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Videos\\01_CINEMATIC_TRAVEL_16x9.mp4",
+      "bytes": 95556512,
+      "sha256": "ac70165e32236b8cee09ba43f07337a218c8b41edeffbc53a35926c8cee9e069",
+      "metadata": {
+        "duration_s": 45.125,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "color_primaries": null,
+        "color_transfer": null,
+        "color_space": "bt709"
+      },
+      "full_decode_pass": true,
+      "style": "cinematic",
+      "music": "C:\\davinci ai\\_VideoProductionStudio\\02_Audio\\Vastness.mp3",
+      "sources": [
+        {
+          "file": "C:\\davinci ai\\VID_20260824_235223085.mp4",
+          "duration_s": 4.8,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\VID_20260825_170045871.mp4",
+          "duration_s": 4.7,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3406.MOV",
+          "duration_s": 4.8,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3407.MOV",
+          "duration_s": 4.8,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_E3069.MOV",
+          "duration_s": 4.8,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_2983.MOV",
+          "duration_s": 4.8,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3287.MOV",
+          "duration_s": 4.183333,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3044.MOV",
+          "duration_s": 4.8,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3108.HEIC",
+          "duration_s": 3.5,
+          "kind": "photo"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3182.HEIC",
+          "duration_s": 3.5,
+          "kind": "photo"
+        }
+      ]
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Videos\\02_ADVENTURE_FILM_16x9.mp4",
+      "bytes": 98444596,
+      "sha256": "488acdca2ae9b105718f93853038ba7779aea61b053fe9cda441f9f58625d2bf",
+      "metadata": {
+        "duration_s": 39.583333,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "color_primaries": null,
+        "color_transfer": null,
+        "color_space": "bt709"
+      },
+      "full_decode_pass": true,
+      "style": "adventure",
+      "music": "C:\\davinci ai\\_VideoProductionStudio\\02_Audio\\Epical_Drums_01.mp3",
+      "sources": [
+        {
+          "file": "C:\\davinci ai\\IMG_3045.MOV",
+          "duration_s": 4.8,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3063.MOV",
+          "duration_s": 4.8,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3329.MOV",
+          "duration_s": 4.8,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3330.MOV",
+          "duration_s": 4.8,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_E3069.MOV",
+          "duration_s": 4.8,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3406.MOV",
+          "duration_s": 4.8,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3409.MOV",
+          "duration_s": 4.8,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3315.MOV",
+          "duration_s": 4.8,
+          "kind": "video"
+        }
+      ]
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Videos\\03_QUIET_LUXURY_16x9.mp4",
+      "bytes": 10911685,
+      "sha256": "1b295eded9fb3463ab99a708ccdaa7d6e200156a2474b24423752d5cb8069777",
+      "metadata": {
+        "duration_s": 29.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "color_primaries": null,
+        "color_transfer": null,
+        "color_space": "bt709"
+      },
+      "full_decode_pass": true,
+      "style": "luxury",
+      "music": "C:\\davinci ai\\_VideoProductionStudio\\02_Audio\\Serene_View.mp3",
+      "sources": [
+        {
+          "file": "C:\\davinci ai\\IMG_3108.HEIC",
+          "duration_s": 3.5,
+          "kind": "photo"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3182.HEIC",
+          "duration_s": 3.5,
+          "kind": "photo"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3207.HEIC",
+          "duration_s": 3.5,
+          "kind": "photo"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3414.HEIC",
+          "duration_s": 3.5,
+          "kind": "photo"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3439.HEIC",
+          "duration_s": 3.5,
+          "kind": "photo"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3445.HEIC",
+          "duration_s": 3.5,
+          "kind": "photo"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3501.HEIC",
+          "duration_s": 3.5,
+          "kind": "photo"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3258.HEIC",
+          "duration_s": 3.3,
+          "kind": "photo"
+        }
+      ]
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Videos\\04_TRAVEL_SOCIAL_SHORT_9x16.mp4",
+      "bytes": 49341008,
+      "sha256": "3a86c7cea5dd785f3dd00a40bb7cc03a6668a7cfd1be4db1b8dad929ee235b19",
+      "metadata": {
+        "duration_s": 25.6,
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "color_primaries": null,
+        "color_transfer": null,
+        "color_space": "bt709"
+      },
+      "full_decode_pass": true,
+      "style": "social",
+      "music": "C:\\davinci ai\\_VideoProductionStudio\\02_Audio\\The_Duel.mp3",
+      "sources": [
+        {
+          "file": "C:\\davinci ai\\IMG_3406.MOV",
+          "duration_s": 3.2,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3407.MOV",
+          "duration_s": 3.3,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_E3069.MOV",
+          "duration_s": 3.5,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3287.MOV",
+          "duration_s": 3.0,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3108.HEIC",
+          "duration_s": 2.7,
+          "kind": "photo"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3439.HEIC",
+          "duration_s": 2.7,
+          "kind": "photo"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3501.HEIC",
+          "duration_s": 2.7,
+          "kind": "photo"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3580.MOV",
+          "duration_s": 3.3,
+          "kind": "video"
+        }
+      ]
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Videos\\05_MONOCHROME_MEMORY_SHORT_9x16.mp4",
+      "bytes": 39331232,
+      "sha256": "d01e5eb089f19f3fbb55df323f21013095b390de8ae6ced829013b8876c46b8d",
+      "metadata": {
+        "duration_s": 19.666667,
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "color_primaries": null,
+        "color_transfer": null,
+        "color_space": "bt709"
+      },
+      "full_decode_pass": true,
+      "style": "monochrome",
+      "music": "C:\\davinci ai\\_VideoProductionStudio\\02_Audio\\Tears_of_Joy.mp3",
+      "sources": [
+        {
+          "file": "C:\\davinci ai\\IMG_3045.MOV",
+          "duration_s": 3.2,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3063.MOV",
+          "duration_s": 3.0,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3329.MOV",
+          "duration_s": 3.0,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3406.MOV",
+          "duration_s": 3.1,
+          "kind": "video"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3408.HEIC",
+          "duration_s": 2.7,
+          "kind": "photo"
+        },
+        {
+          "file": "C:\\davinci ai\\IMG_3485.HEIC",
+          "duration_s": 2.7,
+          "kind": "photo"
+        }
+      ]
+    }
+  ],
+  "photos": [
+    {
+      "source": "C:\\davinci ai\\IMG_3108.HEIC",
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Photos\\STILL_01_CINEMATIC_IMG_3108.jpg",
+      "width": 4032,
+      "height": 3024,
+      "style": "cinematic",
+      "bytes": 6423658,
+      "sha256": "445de6c69408aba1e8e3c354ac4788948599616be835ea5fd7e9f34ca50c2d94",
+      "upscale_2x": {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Photos\\STILL_01_CINEMATIC_IMG_3108_2x.png",
+        "width": 8064,
+        "height": 6048,
+        "bytes": 52432804
+      }
+    },
+    {
+      "source": "C:\\davinci ai\\IMG_3182.HEIC",
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Photos\\STILL_02_ADVENTURE_IMG_3182.jpg",
+      "width": 4032,
+      "height": 3024,
+      "style": "adventure",
+      "bytes": 4693583,
+      "sha256": "db1dea985185267dffdfe868099f093b2585c3977ed7e527600ad13d159ac9cf",
+      "upscale_2x": {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Photos\\STILL_02_ADVENTURE_IMG_3182_2x.png",
+        "width": 8064,
+        "height": 6048,
+        "bytes": 45080883
+      }
+    },
+    {
+      "source": "C:\\davinci ai\\IMG_3207.HEIC",
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Photos\\STILL_03_LUXURY_IMG_3207.jpg",
+      "width": 3024,
+      "height": 4032,
+      "style": "luxury",
+      "bytes": 3781397,
+      "sha256": "d0d1dc94c6f4c2a14fa59952e6e96c8efa69a8a2b847bbd2bdac29c85829e20b",
+      "upscale_2x": {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Photos\\STILL_03_LUXURY_IMG_3207_2x.png",
+        "width": 6048,
+        "height": 8064,
+        "bytes": 44170897
+      }
+    },
+    {
+      "source": "C:\\davinci ai\\IMG_3414.HEIC",
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Photos\\STILL_04_MONOCHROME_IMG_3414.jpg",
+      "width": 4032,
+      "height": 3024,
+      "style": "monochrome",
+      "bytes": 9539834,
+      "sha256": "df02e5a7c4ed60f3d72ee6d2e837012363bdc18ced8e4cee2946f10e1e7a825a",
+      "upscale_2x": {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Photos\\STILL_04_MONOCHROME_IMG_3414_2x.png",
+        "width": 8064,
+        "height": 6048,
+        "bytes": 63360105
+      }
+    },
+    {
+      "source": "C:\\davinci ai\\IMG_3439.HEIC",
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Photos\\STILL_05_VINTAGE_IMG_3439.jpg",
+      "width": 3024,
+      "height": 4032,
+      "style": "vintage",
+      "bytes": 5541618,
+      "sha256": "d0ec93c3bfd36b1e94eb6d052fd70ad70bf6ab19925eb40e6e3874bb38f26d63"
+    },
+    {
+      "source": "C:\\davinci ai\\IMG_3445.HEIC",
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Photos\\STILL_06_SOCIAL_IMG_3445.jpg",
+      "width": 4032,
+      "height": 3024,
+      "style": "social",
+      "bytes": 4623929,
+      "sha256": "cd594b267033dc76489cfa3faaeb86fb048247a8878d2597e8dd03d14d9101b5"
+    }
+  ],
+  "vision_analysis": {
+    "attempted": 4,
+    "completed": 0,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\AI_Scene_Analysis\\showcase_vision_pilot.json"
+  },
+  "technical_qc": {
+    "video_count": 5,
+    "all_full_decodes_pass": true,
+    "all_have_audio": true,
+    "files": [
+      {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Videos\\01_CINEMATIC_TRAVEL_16x9.mp4",
+        "metadata": {
+          "duration_s": 45.125,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "has_audio": true,
+          "color_primaries": null,
+          "color_transfer": null,
+          "color_space": "bt709"
+        },
+        "full_decode_pass": true,
+        "bytes": 95556512,
+        "sha256": "ac70165e32236b8cee09ba43f07337a218c8b41edeffbc53a35926c8cee9e069"
+      },
+      {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Videos\\02_ADVENTURE_FILM_16x9.mp4",
+        "metadata": {
+          "duration_s": 39.583333,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "has_audio": true,
+          "color_primaries": null,
+          "color_transfer": null,
+          "color_space": "bt709"
+        },
+        "full_decode_pass": true,
+        "bytes": 98444596,
+        "sha256": "488acdca2ae9b105718f93853038ba7779aea61b053fe9cda441f9f58625d2bf"
+      },
+      {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Videos\\03_QUIET_LUXURY_16x9.mp4",
+        "metadata": {
+          "duration_s": 29.0,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "has_audio": true,
+          "color_primaries": null,
+          "color_transfer": null,
+          "color_space": "bt709"
+        },
+        "full_decode_pass": true,
+        "bytes": 10911685,
+        "sha256": "1b295eded9fb3463ab99a708ccdaa7d6e200156a2474b24423752d5cb8069777"
+      },
+      {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Videos\\04_TRAVEL_SOCIAL_SHORT_9x16.mp4",
+        "metadata": {
+          "duration_s": 25.6,
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "has_audio": true,
+          "color_primaries": null,
+          "color_transfer": null,
+          "color_space": "bt709"
+        },
+        "full_decode_pass": true,
+        "bytes": 49341008,
+        "sha256": "3a86c7cea5dd785f3dd00a40bb7cc03a6668a7cfd1be4db1b8dad929ee235b19"
+      },
+      {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\Videos\\05_MONOCHROME_MEMORY_SHORT_9x16.mp4",
+        "metadata": {
+          "duration_s": 19.666667,
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "has_audio": true,
+          "color_primaries": null,
+          "color_transfer": null,
+          "color_space": "bt709"
+        },
+        "full_decode_pass": true,
+        "bytes": 39331232,
+        "sha256": "d01e5eb089f19f3fbb55df323f21013095b390de8ae6ced829013b8876c46b8d"
+      }
+    ]
+  },
+  "limitations": [
+    "These showcases use curated segments from original sources with automated grading, titles, transitions, music and rendering. They are not proof of fully autonomous story selection across the entire library.",
+    "Four-frame local vision is only a pilot, not complete semantic annotation.",
+    "Wan 2.2 and SDXL render pipelines and live Resolve MCP/CoWork registration are not claimed as finished.",
+    "Human uninterrupted playback and colour/sound review remains recommended.",
+    "Check local soundtrack rights and attribution notes before commercial publishing."
+  ],
+  "package": {
+    "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\FRAME_Studio_Showcase_Deliverables.zip",
+    "bytes": 533575220,
+    "sha256": "a207371ffa3d5d793ec1f2e8a0f13392356a50eeab8e4b44e400330832b11db6",
+    "entries": 24,
+    "crc_test": "PASS",
+    "bad_entry": null
+  }
+}

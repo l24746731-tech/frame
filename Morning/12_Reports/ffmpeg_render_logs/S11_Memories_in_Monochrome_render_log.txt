@@ -1,0 +1,15 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\09_Exports\FFmpeg_StudioEngine\Shorts_9x16\S11_Memories_in_Monochrome.mp4
+Segments: 9
+Duration: 29.500s
+Style: noir
+Music: Silent_Descent.mp3
+
+[swscaler @ 000002497685db80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002490bb411c0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002490efe9540] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000024911aa4040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002491435c040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000249164a1cc0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000024918b2e180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000249197ae140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002491c1ece80] deprecated pixel format used, make sure you did set range correctly

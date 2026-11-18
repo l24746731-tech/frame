@@ -1,0 +1,147 @@
+{
+  "rev": 31,
+  "durationSec": 33.4,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_59605208",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "MEGHALAYA IN MOTION"
+        },
+        {
+          "id": "clip_bb878783",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 6.5,
+          "durationSec": 4,
+          "label": "m_be5e7664e216"
+        },
+        {
+          "id": "clip_de1feff6",
+          "kind": "media",
+          "startSec": 6.5,
+          "endSec": 10.1,
+          "durationSec": 3.5999999999999996,
+          "label": "m_c10e92152fe7"
+        },
+        {
+          "id": "clip_c2009163",
+          "kind": "media",
+          "startSec": 10.1,
+          "endSec": 14.1,
+          "durationSec": 4,
+          "label": "m_db864d95e171"
+        },
+        {
+          "id": "clip_ee63daa5",
+          "kind": "media",
+          "startSec": 14.1,
+          "endSec": 17.6,
+          "durationSec": 3.5,
+          "label": "m_19bc934276db"
+        },
+        {
+          "id": "clip_183846e1",
+          "kind": "media",
+          "startSec": 17.6,
+          "endSec": 21.400000000000002,
+          "durationSec": 3.8,
+          "label": "m_bb6002ca6a34"
+        },
+        {
+          "id": "clip_e18ab6a1",
+          "kind": "media",
+          "startSec": 21.4,
+          "endSec": 24.599999999999998,
+          "durationSec": 3.2,
+          "label": "m_2693efd1a76d"
+        },
+        {
+          "id": "clip_ca36043f",
+          "kind": "media",
+          "startSec": 24.6,
+          "endSec": 27.8,
+          "durationSec": 3.2,
+          "label": "m_42a7d42592be"
+        },
+        {
+          "id": "clip_64f134b5",
+          "kind": "media",
+          "startSec": 27.8,
+          "endSec": 31,
+          "durationSec": 3.2,
+          "label": "m_ee27ec6f22c3"
+        },
+        {
+          "id": "clip_4ec2f3f6",
+          "kind": "text",
+          "startSec": 31,
+          "endSec": 33.4,
+          "durationSec": 2.4,
+          "label": "GO WHERE THE ROAD TAKES YOU"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_183846e1",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_59605208",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_64f134b5",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_bb878783",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_c2009163",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_ca36043f",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_de1feff6",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_e18ab6a1",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_ee63daa5",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}

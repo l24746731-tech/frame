@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "rev": 67,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "text",
+          "id": "clip_f57d5362",
+          "startSec": 0,
+          "effects": [],
+          "text": "THE WAY TO THE CLOUDS",
+          "durationSec": 2.5,
+          "style": {
+            "fontSize": 58,
+            "color": "#ffffff",
+            "background": "#0b1119",
+            "anchor": "center"
+          }
+        },
+        {
+          "kind": "media",
+          "id": "clip_3a56ba4d",
+          "startSec": 2.5,
+          "effects": [],
+          "mediaId": "m_4c650a8f293d",
+          "sourceInSec": 4,
+          "sourceOutSec": 9.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_4cfb0ec5",
+          "startSec": 8,
+          "effects": [],
+          "mediaId": "m_ecb0bc0d42a1",
+          "sourceInSec": 1,
+          "sourceOutSec": 6.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_6f83276a",
+          "startSec": 13.5,
+          "effects": [],
+          "mediaId": "m_c10e92152fe7",
+          "sourceInSec": 0.6,
+          "sourceOutSec": 6.1
+        },
+        {
+          "kind": "media",
+          "id": "clip_f38ffd5c",
+          "startSec": 19,
+          "effects": [],
+          "mediaId": "m_be5e7664e216",
+          "sourceInSec": 0.6,
+          "sourceOutSec": 7.1
+        },
+        {
+          "kind": "media",
+          "id": "clip_c0e2f6d8",
+          "startSec": 25.5,
+          "effects": [],
+          "mediaId": "m_db864d95e171",
+          "sourceInSec": 52,
+          "sourceOutSec": 58.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_4788ba10",
+          "startSec": 32,
+          "effects": [],
+          "mediaId": "m_f63ae2a8b831",
+          "sourceInSec": 8,
+          "sourceOutSec": 13.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_5305191b",
+          "startSec": 37.5,
+          "effects": [],
+          "mediaId": "m_ddea32020564",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_4ff596f3",
+          "startSec": 41.5,
+          "effects": [],
+          "mediaId": "m_bb6002ca6a34",
+          "sourceInSec": 0.5,
+          "sourceOutSec": 6.3
+        },
+        {
+          "kind": "media",
+          "id": "clip_85eb880e",
+          "startSec": 47.3,
+          "effects": [],
+          "mediaId": "m_2693efd1a76d",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.2
+        },
+        {
+          "kind": "media",
+          "id": "clip_a30ae0b1",
+          "startSec": 51.5,
+          "effects": [],
+          "mediaId": "m_a9ff0efcc57c",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.2
+        },
+        {
+          "kind": "media",
+          "id": "clip_6eb2eced",
+          "startSec": 55.7,
+          "effects": [],
+          "mediaId": "m_6d84f34f7160",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.2
+        },
+        {
+          "kind": "media",
+          "id": "clip_341e01e8",
+          "startSec": 59.9,
+          "effects": [],
+          "mediaId": "m_cd124e91daf5",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_c6f21eaf",
+          "startSec": 63.9,
+          "effects": [],
+          "mediaId": "m_42a7d42592be",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.3
+        },
+        {
+          "kind": "media",
+          "id": "clip_781a53eb",
+          "startSec": 68.2,
+          "effects": [],
+          "mediaId": "m_cae2474df265",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.2
+        },
+        {
+          "kind": "media",
+          "id": "clip_b49dac1a",
+          "startSec": 72.4,
+          "effects": [],
+          "mediaId": "m_ee27ec6f22c3",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.3
+        },
+        {
+          "kind": "media",
+          "id": "clip_d5bbfddf",
+          "startSec": 76.7,
+          "effects": [],
+          "mediaId": "m_370cacf51a99",
+          "sourceInSec": 0.4,
+          "sourceOutSec": 6.4
+        },
+        {
+          "kind": "media",
+          "id": "clip_cef79155",
+          "startSec": 82.7,
+          "effects": [],
+          "mediaId": "m_b7ff9a175ab3",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_5ca99a7e",
+          "startSec": 86.2,
+          "effects": [],
+          "mediaId": "m_0a159eab41c0",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_d64ce54f",
+          "startSec": 90.2,
+          "effects": [],
+          "mediaId": "m_5cc100896df8",
+          "sourceInSec": 2.5,
+          "sourceOutSec": 8.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_fec17f6e",
+          "startSec": 96.2,
+          "effects": [],
+          "mediaId": "m_541cedd3286a",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.4
+        },
+        {
+          "kind": "text",
+          "id": "clip_cdaeb1a7",
+          "startSec": 100.6,
+          "effects": [],
+          "text": "THE JOURNEY STAYS WITH YOU",
+          "durationSec": 2.4,
+          "style": {
+            "fontSize": 30,
+            "color": "#ffffff",
+            "background": "#0b1119",
+            "anchor": "center"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_341e01e8",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_3a56ba4d",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4788ba10",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4cfb0ec5",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4ff596f3",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_5305191b",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_5ca99a7e",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_6eb2eced",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_6f83276a",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_781a53eb",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_85eb880e",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_a30ae0b1",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_b49dac1a",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_c0e2f6d8",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_c6f21eaf",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_cef79155",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_d5bbfddf",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_d64ce54f",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f38ffd5c",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f57d5362",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_fec17f6e",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ],
+      "muted": false
+    }
+  ]
+}

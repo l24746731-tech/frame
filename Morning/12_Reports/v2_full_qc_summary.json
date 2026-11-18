@@ -1,0 +1,14 @@
+{
+  "videos_found": 20,
+  "video_count_by_folder": {
+    "Longform_16x9": 8,
+    "Shorts_9x16": 12
+  },
+  "decode_pass": 20,
+  "audio_streams": 20,
+  "flagged": 0,
+  "total_duration_s": 1093.66,
+  "total_bytes": 1107280234,
+  "completed_at": "2026-11-17T00:51:42",
+  "contact_sheet": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\11_Comparison_and_Review\\video_contact_sheet_4frames.jpg"
+}

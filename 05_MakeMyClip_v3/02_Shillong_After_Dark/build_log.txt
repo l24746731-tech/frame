@@ -1,0 +1,824 @@
+## new rc=0
+{
+  "created": true,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24
+}
+
+
+## title rc=0
+{
+  "added": "text",
+  "clipId": "clip_f23811a6",
+  "trackId": "v0",
+  "startSec": 0
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_3ba5a724",
+  "mediaId": "m_15091afd7bf3",
+  "trackId": "v0",
+  "startSec": 2.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_f23811a6",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_b3980fdf",
+  "mediaId": "m_3eacabfd326b",
+  "trackId": "v0",
+  "startSec": 8.1
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_3ba5a724",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_93a8b5fb",
+  "mediaId": "m_0eb564a37c9c",
+  "trackId": "v0",
+  "startSec": 12.4
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_b3980fdf",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_4637dba2",
+  "mediaId": "m_bfe76f6f8a7f",
+  "trackId": "v0",
+  "startSec": 14.65
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_93a8b5fb",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_2c264494",
+  "mediaId": "m_fc54e81c28ba",
+  "trackId": "v0",
+  "startSec": 20.45
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_4637dba2",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_e4c9dc07",
+  "mediaId": "m_2784b7f24704",
+  "trackId": "v0",
+  "startSec": 27.65
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_2c264494",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_9cfd024c",
+  "mediaId": "m_d76faf2f4356",
+  "trackId": "v0",
+  "startSec": 37.65
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_e4c9dc07",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_b4a61bf5",
+  "mediaId": "m_370cacf51a99",
+  "trackId": "v0",
+  "startSec": 47.15
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_9cfd024c",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_0847cd66",
+  "mediaId": "m_995bc84d5564",
+  "trackId": "v0",
+  "startSec": 54.55
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_b4a61bf5",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_57fe37ee",
+  "mediaId": "m_172e8d58d795",
+  "trackId": "v0",
+  "startSec": 58.35
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_0847cd66",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_71a635e7",
+  "mediaId": "m_69d018fad176",
+  "trackId": "v0",
+  "startSec": 62.15
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_57fe37ee",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_6a878e4b",
+  "mediaId": "m_a683d6590f1a",
+  "trackId": "v0",
+  "startSec": 65.95
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_71a635e7",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_8bc91728",
+  "mediaId": "m_f60bca4cf196",
+  "trackId": "v0",
+  "startSec": 69.45
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_6a878e4b",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_d14ab576",
+  "mediaId": "m_f7688c74a22a",
+  "trackId": "v0",
+  "startSec": 73.25
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_8bc91728",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_12fa8138",
+  "mediaId": "m_3f8bc1dc6d5b",
+  "trackId": "v0",
+  "startSec": 77.05
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_d14ab576",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_f1f03abe",
+  "mediaId": "m_51bd0ae5e877",
+  "trackId": "v0",
+  "startSec": 80.85
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_12fa8138",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_0bb0e5db",
+  "mediaId": "m_0a595be588af",
+  "trackId": "v0",
+  "startSec": 84.65
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_f1f03abe",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_6708aff7",
+  "mediaId": "m_d6e79299566f",
+  "trackId": "v0",
+  "startSec": 88.45
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_0bb0e5db",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_034f3999",
+  "mediaId": "m_a5afcc380c77",
+  "trackId": "v0",
+  "startSec": 92.25
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_6708aff7",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_dcf19eef",
+  "mediaId": "m_87294026b52f",
+  "trackId": "v0",
+  "startSec": 96.05
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_034f3999",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_2b8d6fb4",
+  "mediaId": "m_b51f64adf95c",
+  "trackId": "v0",
+  "startSec": 99.85
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_dcf19eef",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_c9d2d263",
+  "mediaId": "m_7c42fe22b332",
+  "trackId": "v0",
+  "startSec": 103.65
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_2b8d6fb4",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_b21c3db6",
+  "mediaId": "m_ac29fff12af5",
+  "trackId": "v0",
+  "startSec": 107.45
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_c9d2d263",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## end rc=0
+{
+  "added": "text",
+  "clipId": "clip_2d548b4d",
+  "trackId": "v0",
+  "startSec": 111.25
+}
+
+
+## end_transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_b21c3db6",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## show rc=0
+{
+  "rev": 50,
+  "durationSec": 113.65,
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_f23811a6",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "SHILLONG AFTER DARK"
+        },
+        {
+          "id": "clip_3ba5a724",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 8.1,
+          "durationSec": 5.6,
+          "label": "m_15091afd7bf3"
+        },
+        {
+          "id": "clip_b3980fdf",
+          "kind": "media",
+          "startSec": 8.1,
+          "endSec": 12.399999999999999,
+          "durationSec": 4.3,
+          "label": "m_3eacabfd326b"
+        },
+        {
+          "id": "clip_93a8b5fb",
+          "kind": "media",
+          "startSec": 12.4,
+          "endSec": 14.65,
+          "durationSec": 2.25,
+          "label": "m_0eb564a37c9c"
+        },
+        {
+          "id": "clip_4637dba2",
+          "kind": "media",
+          "startSec": 14.65,
+          "endSec": 20.45,
+          "durationSec": 5.8,
+          "label": "m_bfe76f6f8a7f"
+        },
+        {
+          "id": "clip_2c264494",
+          "kind": "media",
+          "startSec": 20.45,
+          "endSec": 27.65,
+          "durationSec": 7.199999999999999,
+          "label": "m_fc54e81c28ba"
+        },
+        {
+          "id": "clip_e4c9dc07",
+          "kind": "media",
+          "startSec": 27.65,
+          "endSec": 37.65,
+          "durationSec": 10,
+          "label": "m_2784b7f24704"
+        },
+        {
+          "id": "clip_9cfd024c",
+          "kind": "media",
+          "startSec": 37.65,
+          "endSec": 47.15,
+          "durationSec": 9.5,
+          "label": "m_d76faf2f4356"
+        },
+        {
+          "id": "clip_b4a61bf5",
+          "kind": "media",
+          "startSec": 47.15,
+          "endSec": 54.55,
+          "durationSec": 7.4,
+          "label": "m_370cacf51a99"
+        },
+        {
+          "id": "clip_0847cd66",
+          "kind": "media",
+          "startSec": 54.55,
+          "endSec": 58.349999999999994,
+          "durationSec": 3.8,
+          "label": "m_995bc84d5564"
+        },
+        {
+          "id": "clip_57fe37ee",
+          "kind": "media",
+          "startSec": 58.35,
+          "endSec": 62.15,
+          "durationSec": 3.8,
+          "label": "m_172e8d58d795"
+        },
+        {
+          "id": "clip_71a635e7",
+          "kind": "media",
+          "startSec": 62.15,
+          "endSec": 65.95,
+          "durationSec": 3.8,
+          "label": "m_69d018fad176"
+        },
+        {
+          "id": "clip_6a878e4b",
+          "kind": "media",
+          "startSec": 65.95,
+          "endSec": 69.45,
+          "durationSec": 3.5,
+          "label": "m_a683d6590f1a"
+        },
+        {
+          "id": "clip_8bc91728",
+          "kind": "media",
+          "startSec": 69.45,
+          "endSec": 73.25,
+          "durationSec": 3.8,
+          "label": "m_f60bca4cf196"
+        },
+        {
+          "id": "clip_d14ab576",
+          "kind": "media",
+          "startSec": 73.25,
+          "endSec": 77.05,
+          "durationSec": 3.8,
+          "label": "m_f7688c74a22a"
+        },
+        {
+          "id": "clip_12fa8138",
+          "kind": "media",
+          "startSec": 77.05,
+          "endSec": 80.85,
+          "durationSec": 3.8,
+          "label": "m_3f8bc1dc6d5b"
+        },
+        {
+          "id": "clip_f1f03abe",
+          "kind": "media",
+          "startSec": 80.85,
+          "endSec": 84.64999999999999,
+          "durationSec": 3.8,
+          "label": "m_51bd0ae5e877"
+        },
+        {
+          "id": "clip_0bb0e5db",
+          "kind": "media",
+          "startSec": 84.65,
+          "endSec": 88.45,
+          "durationSec": 3.8,
+          "label": "m_0a595be588af"
+        },
+        {
+          "id": "clip_6708aff7",
+          "kind": "media",
+          "startSec": 88.45,
+          "endSec": 92.25,
+          "durationSec": 3.8,
+          "label": "m_d6e79299566f"
+        },
+        {
+          "id": "clip_034f3999",
+          "kind": "media",
+          "startSec": 92.25,
+          "endSec": 96.05,
+          "durationSec": 3.8,
+          "label": "m_a5afcc380c77"
+        },
+        {
+          "id": "clip_dcf19eef",
+          "kind": "media",
+          "startSec": 96.05,
+          "endSec": 99.85,
+          "durationSec": 3.8,
+          "label": "m_87294026b52f"
+        },
+        {
+          "id": "clip_2b8d6fb4",
+          "kind": "media",
+          "startSec": 99.85,
+          "endSec": 103.64999999999999,
+          "durationSec": 3.8,
+          "label": "m_b51f64adf95c"
+        },
+        {
+          "id": "clip_c9d2d263",
+          "kind": "media",
+          "startSec": 103.65,
+          "endSec": 107.45,
+          "durationSec": 3.8,
+          "label": "m_7c42fe22b332"
+        },
+        {
+          "id": "clip_b21c3db6",
+          "kind": "media",
+          "startSec": 107.45,
+          "endSec": 111.25,
+          "durationSec": 3.8,
+          "label": "m_ac29fff12af5"
+        },
+        {
+          "id": "clip_2d548b4d",
+          "kind": "text",
+          "startSec": 111.25,
+          "endSec": 113.65,
+          "durationSec": 2.4,
+          "label": "WHEN THE CITY COMES ALIVE"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_034f3999",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_0847cd66",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_0bb0e5db",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_12fa8138",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_2b8d6fb4",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_2c264494",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_3ba5a724",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4637dba2",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_57fe37ee",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_6708aff7",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_6a878e4b",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_71a635e7",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_8bc91728",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_93a8b5fb",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_9cfd024c",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_b21c3db6",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_b3980fdf",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_b4a61bf5",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_c9d2d263",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_d14ab576",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_dcf19eef",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_e4c9dc07",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f1f03abe",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f23811a6",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}
+
+
+## fcpxml rc=1
+Error: Clip "clip_0847cd66" plays its source to 3.8s, but the source is 2.21s long, so an editor would find no media there. Trim the clip to the source.
+
+
+## xmeml rc=1
+Error: Clip "clip_0847cd66" plays its source to 3.8s, but the source is 2.21s long, so an editor would find no media there. Trim the clip to the source.

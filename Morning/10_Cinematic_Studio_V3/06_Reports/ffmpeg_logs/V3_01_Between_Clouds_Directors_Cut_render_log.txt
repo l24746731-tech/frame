@@ -1,0 +1,19 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\10_Cinematic_Studio_V3\03_Master_Exports\Longform_16x9\V3_01_Between_Clouds_Directors_Cut.mp4
+Segments: 15
+Duration: 54.792s
+Style: cinematic
+Music: Vastness.mp3
+
+[hevc @ 0000021285752580] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000021285751a40] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000021285753b80] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 00000212c5026c00] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000212cc596040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000212cd179b80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000212cf7eb180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000212d380b180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000212d5fa5180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000212d842c140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000212da909140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000212dcb2a580] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000212dda21040] deprecated pixel format used, make sure you did set range correctly

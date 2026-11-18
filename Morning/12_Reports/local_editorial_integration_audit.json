@@ -1,0 +1,32 @@
+{
+  "premiere_server_exists": true,
+  "premiere_tools_found": 20,
+  "premiere_tools": [
+    "get_project_info",
+    "list_sequences",
+    "get_active_sequence",
+    "get_sequence_settings",
+    "save_project_as",
+    "open_project",
+    "create_project",
+    "import_media",
+    "create_sequence",
+    "set_sequence_settings",
+    "set_sequence_in_out_points",
+    "validate_export_preset",
+    "export_sequence",
+    "export_sequence_job_start",
+    "get_export_job_status",
+    "create_sequence_from_clips",
+    "get_timeline_summary",
+    "get_used_media_report",
+    "clear_sequence_in_out",
+    "export_and_verify"
+  ],
+  "makemyclip_doctor_exit": 0,
+  "makemyclip_doctor_stdout": "{\n  \"ok\": true,\n  \"checks\": [\n    {\n      \"id\": \"node\",\n      \"label\": \"Node.js\",\n      \"status\": \"ok\",\n      \"detail\": \"24.19.0\"\n    },\n    {\n      \"id\": \"ffmpeg\",\n      \"label\": \"FFmpeg\",\n      \"status\": \"ok\",\n      \"detail\": \"6.1.1-essentials_build-www.gyan.dev (bundled ffmpeg-static) C:\\\\Users\\\\AMITH REDDY YANALA\\\\AppData\\\\Roaming\\\\npm\\\\node_modules\\\\@makemyclip\\\\editor\\\\node_modules\\\\ffmpeg-static\\\\ffmpeg.exe\"\n    },\n    {\n      \"id\": \"drawtext\",\n      \"label\": \"Text and captions\",\n      \"status\": \"ok\",\n      \"detail\": \"drawtext filter\"\n    },\n    {\n      \"id\": \"vidstab\",\n      \"label\": \"Stabilization\",\n      \"status\": \"ok\",\n      \"detail\": \"vidstab filters\"\n    },\n    {\n      \"id\": \"workspace\",\n      \"label\": \"Workspace\",\n      \"status\": \"ok\",\n      \"detail\": \"C:\\\\davinci ai\\\\_VideoProductionStudio\\\\Morning (MAKEMYCLIP_WORKSPACE)\"\n    },\n    {\n      \"id\": \"font\",\n      \"label\": \"Caption font\",\n      \"status\": \"ok\",\n      \"detail\": \"C:\\\\WINDOWS\\\\Fonts\\\\arial.ttf\"\n    },\n    {\n      \"id\": \"whisper\",\n      \"label\": \"whisper.cpp (optional)\",\n      \"status\": \"ok\",\n      \"detail\": \"C:\\\\Tools\\\\Obscura\\\\VideoProductionStudio\\\\tools\\\\whisper-1.9.2-win-x64\\\\Release\\\\whisper-cli.exe (MAKEMYCLIP_WHISPER_PATH)\"\n    },\n    {\n      \"id\": \"whisper-model\",\n      \"label\": \"Whisper model (optional)\",\n      \"status\": \"ok\",\n      \"detail\": \"C:\\\\Tools\\\\Obscura\\\\VideoProductionStudio\\\\tools\\\\whisper-1.9.2-win-x64\\\\ggml-base.bin\"\n    }\n  ],\n  \"howToSet\": \"Set environment variables in your shell profile; for `clip mcp`, set them in the MCP client config for the server.\"\n}\n",
+  "makemyclip_doctor_stderr": "",
+  "whisper_binary_exists": true,
+  "whisper_model_exists": true,
+  "updated_mcp_config": "C:\\Tools\\Obscura\\VideoProductionStudio\\mcp\\video-production-studio.local.json"
+}

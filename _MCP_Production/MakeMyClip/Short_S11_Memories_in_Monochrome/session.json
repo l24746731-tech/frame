@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "rev": 9,
+  "entries": [
+    {
+      "id": "op_48051dbe",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_2848 - Copy.mp4"
+      },
+      "result": {
+        "mediaId": "m_6fc53a32aa83",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_2848 - Copy.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:27.267Z"
+    },
+    {
+      "id": "op_4e2846e2",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_2928.mp4"
+      },
+      "result": {
+        "mediaId": "m_0bd9befea6c8",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_2928.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:27.496Z"
+    },
+    {
+      "id": "op_1e16947a",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3108.mp4"
+      },
+      "result": {
+        "mediaId": "m_2e7add87ef9b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3108.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:27.713Z"
+    },
+    {
+      "id": "op_07e967e1",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3182.mp4"
+      },
+      "result": {
+        "mediaId": "m_2a8552fd04ed",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3182.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:27.920Z"
+    },
+    {
+      "id": "op_51009c24",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3207.mp4"
+      },
+      "result": {
+        "mediaId": "m_f199169a1eef",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3207.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:28.131Z"
+    },
+    {
+      "id": "op_a3609ba3",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3439.mp4"
+      },
+      "result": {
+        "mediaId": "m_de3636895584",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3439.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:28.336Z"
+    },
+    {
+      "id": "op_b6556365",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3525.mp4"
+      },
+      "result": {
+        "mediaId": "m_dbcfa738e5c0",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3525.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:28.533Z"
+    },
+    {
+      "id": "op_8657476a",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3542.mp4"
+      },
+      "result": {
+        "mediaId": "m_7dfaa10e09e6",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3542.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:28.729Z"
+    },
+    {
+      "id": "op_7263e1f0",
+      "timestamp": "2026-11-15T17:49:28.932Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3565.mp4"
+      },
+      "result": {
+        "mediaId": "m_a7b95c3bf3e3",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\imports\\photos_portrait\\IMG_3565.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      }
+    }
+  ]
+}

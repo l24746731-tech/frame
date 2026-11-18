@@ -1,0 +1,147 @@
+{
+  "rev": 40,
+  "durationSec": 34.4,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_608bec39",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "RIVER RESET"
+        },
+        {
+          "id": "clip_5fb1a51e",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 6.5,
+          "durationSec": 4,
+          "label": "m_ddea32020564"
+        },
+        {
+          "id": "clip_ac3d98c7",
+          "kind": "media",
+          "startSec": 6.5,
+          "endSec": 10.5,
+          "durationSec": 4,
+          "label": "m_f63ae2a8b831"
+        },
+        {
+          "id": "clip_9b57be85",
+          "kind": "media",
+          "startSec": 10.5,
+          "endSec": 14.5,
+          "durationSec": 4,
+          "label": "m_bb6002ca6a34"
+        },
+        {
+          "id": "clip_119942ab",
+          "kind": "media",
+          "startSec": 14.5,
+          "endSec": 18,
+          "durationSec": 3.5,
+          "label": "m_6d84f34f7160"
+        },
+        {
+          "id": "clip_15248a1a",
+          "kind": "media",
+          "startSec": 18,
+          "endSec": 21.5,
+          "durationSec": 3.5,
+          "label": "m_cd124e91daf5"
+        },
+        {
+          "id": "clip_bf5c45df",
+          "kind": "media",
+          "startSec": 21.5,
+          "endSec": 25,
+          "durationSec": 3.5,
+          "label": "m_fcbbd83c2bf3"
+        },
+        {
+          "id": "clip_2ae04830",
+          "kind": "media",
+          "startSec": 25,
+          "endSec": 28.5,
+          "durationSec": 3.5,
+          "label": "m_5e5dc059a272"
+        },
+        {
+          "id": "clip_6370f8fc",
+          "kind": "media",
+          "startSec": 28.5,
+          "endSec": 32,
+          "durationSec": 3.5,
+          "label": "m_ee27ec6f22c3"
+        },
+        {
+          "id": "clip_eca24a9a",
+          "kind": "text",
+          "startSec": 32,
+          "endSec": 34.4,
+          "durationSec": 2.4,
+          "label": "BREATHE IT IN"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_119942ab",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_15248a1a",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_2ae04830",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_5fb1a51e",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_608bec39",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_6370f8fc",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_9b57be85",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_ac3d98c7",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_bf5c45df",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}

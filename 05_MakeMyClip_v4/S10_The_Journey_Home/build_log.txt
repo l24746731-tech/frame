@@ -1,0 +1,402 @@
+## new rc=0
+{
+  "created": true,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}
+
+
+## title rc=0
+{
+  "added": "text",
+  "clipId": "clip_6c0d8d0c",
+  "trackId": "v0",
+  "startSec": 0
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_1a1b7bd2",
+  "mediaId": "m_5cc100896df8",
+  "trackId": "v0",
+  "startSec": 2.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_6c0d8d0c",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_d8e42f98",
+  "mediaId": "m_e8a2eec82b1d",
+  "trackId": "v0",
+  "startSec": 6.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_1a1b7bd2",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_cc959b19",
+  "mediaId": "m_b46f6d6ecd7c",
+  "trackId": "v0",
+  "startSec": 10.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_d8e42f98",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_8b5a444a",
+  "mediaId": "m_a6b0617ac35e",
+  "trackId": "v0",
+  "startSec": 14
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_cc959b19",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_ed61eaba",
+  "mediaId": "m_385859558419",
+  "trackId": "v0",
+  "startSec": 18
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_8b5a444a",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_73d18838",
+  "mediaId": "m_fdbabb4b8633",
+  "trackId": "v0",
+  "startSec": 21.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_ed61eaba",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_d849f72c",
+  "mediaId": "m_113568925d1b",
+  "trackId": "v0",
+  "startSec": 25.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_73d18838",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_39aa1557",
+  "mediaId": "m_541cedd3286a",
+  "trackId": "v0",
+  "startSec": 28.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_d849f72c",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_86f894fd",
+  "mediaId": "m_b46038ffed76",
+  "trackId": "v0",
+  "startSec": 31.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_39aa1557",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## end rc=0
+{
+  "added": "text",
+  "clipId": "clip_8ec2321b",
+  "trackId": "v0",
+  "startSec": 34.5
+}
+
+
+## end_transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_86f894fd",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## show rc=0
+{
+  "rev": 44,
+  "durationSec": 36.9,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_6c0d8d0c",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "THE JOURNEY HOME"
+        },
+        {
+          "id": "clip_1a1b7bd2",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 6.5,
+          "durationSec": 4,
+          "label": "m_5cc100896df8"
+        },
+        {
+          "id": "clip_d8e42f98",
+          "kind": "media",
+          "startSec": 6.5,
+          "endSec": 10.5,
+          "durationSec": 4,
+          "label": "m_e8a2eec82b1d"
+        },
+        {
+          "id": "clip_cc959b19",
+          "kind": "media",
+          "startSec": 10.5,
+          "endSec": 14,
+          "durationSec": 3.5,
+          "label": "m_b46f6d6ecd7c"
+        },
+        {
+          "id": "clip_8b5a444a",
+          "kind": "media",
+          "startSec": 14,
+          "endSec": 18,
+          "durationSec": 4,
+          "label": "m_a6b0617ac35e"
+        },
+        {
+          "id": "clip_ed61eaba",
+          "kind": "media",
+          "startSec": 18,
+          "endSec": 21.5,
+          "durationSec": 3.5,
+          "label": "m_385859558419"
+        },
+        {
+          "id": "clip_73d18838",
+          "kind": "media",
+          "startSec": 21.5,
+          "endSec": 25.5,
+          "durationSec": 4,
+          "label": "m_fdbabb4b8633"
+        },
+        {
+          "id": "clip_d849f72c",
+          "kind": "media",
+          "startSec": 25.5,
+          "endSec": 28.5,
+          "durationSec": 3,
+          "label": "m_113568925d1b"
+        },
+        {
+          "id": "clip_39aa1557",
+          "kind": "media",
+          "startSec": 28.5,
+          "endSec": 31.5,
+          "durationSec": 3,
+          "label": "m_541cedd3286a"
+        },
+        {
+          "id": "clip_86f894fd",
+          "kind": "media",
+          "startSec": 31.5,
+          "endSec": 34.5,
+          "durationSec": 3,
+          "label": "m_b46038ffed76"
+        },
+        {
+          "id": "clip_8ec2321b",
+          "kind": "text",
+          "startSec": 34.5,
+          "endSec": 36.9,
+          "durationSec": 2.4,
+          "label": "SEE YOU ON THE NEXT ONE"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_1a1b7bd2",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_39aa1557",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_6c0d8d0c",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_73d18838",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_86f894fd",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_8b5a444a",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_cc959b19",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_d849f72c",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_d8e42f98",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_ed61eaba",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}
+
+
+## still_duration_patch rc=0
+Extended 6 still-image source references to 6 seconds
+
+## fcpxml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S10_The_Journey_Home\\S10_The_Journey_Home.fcpxml",
+  "format": "fcpxml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S10_The_Journey_Home\\S10_The_Journey_Home.fcpxml"
+  ],
+  "durationSec": 34.233333333333334,
+  "notes": [
+    "Text background boxes aren't carried: Basic Title has no box, so captions and titles show without theirs. Add one in the editor."
+  ]
+}
+
+
+## xmeml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S10_The_Journey_Home\\S10_The_Journey_Home.xml",
+  "format": "xmeml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S10_The_Journey_Home\\S10_The_Journey_Home.xml",
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S10_The_Journey_Home\\S10_The_Journey_Home.srt"
+  ],
+  "durationSec": 34.233333333333334,
+  "notes": [
+    "Text clips on the picture track become a background-color matte; their words are in the SRT captions.",
+    "A transition between a clip with sound and one without isn't carried on that track.",
+    "Text is written as SRT captions next to the XML (words and timing only — not color, size, position or background). Import the .srt into the editor and put it on a caption or subtitle track."
+  ]
+}

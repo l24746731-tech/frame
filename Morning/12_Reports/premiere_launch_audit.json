@@ -1,0 +1,19 @@
+﻿{
+    "exeExists":  true,
+    "startRequested":  true,
+    "startError":  null,
+    "checkedAt":  "2026-11-17T00:44:22.6924861+05:30",
+    "project":  "C:\\davinci ai\\_VideoProductionStudio\\Morning\\03_Premiere_Project\\Native_PRPROJ\\Guwahati_Meghalaya_Travel_Collection_MCP_Working_20261116.prproj",
+    "premiereExe":  "C:\\Program Files\\Adobe\\Adobe Premiere Pro 2020\\Adobe Premiere Pro.exe",
+    "after":  [
+                  {
+                      "Id":  19364,
+                      "ProcessName":  "Adobe Premiere Pro",
+                      "StartTime":  "\/Date(1794856454526)\/"
+                  }
+              ],
+    "projectExists":  true,
+    "before":  [
+
+               ]
+}

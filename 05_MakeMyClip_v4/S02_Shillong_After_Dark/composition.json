@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "rev": 40,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "text",
+          "id": "clip_4c0827b5",
+          "startSec": 0,
+          "effects": [],
+          "text": "SHILLONG AFTER DARK",
+          "durationSec": 2.5,
+          "style": {
+            "fontSize": 58,
+            "color": "#ffffff",
+            "background": "#0b1119",
+            "anchor": "center"
+          }
+        },
+        {
+          "kind": "media",
+          "id": "clip_86363c85",
+          "startSec": 2.5,
+          "effects": [],
+          "mediaId": "m_370cacf51a99",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_701983a4",
+          "startSec": 6.5,
+          "effects": [],
+          "mediaId": "m_2784b7f24704",
+          "sourceInSec": 0.8,
+          "sourceOutSec": 4.8
+        },
+        {
+          "kind": "media",
+          "id": "clip_b3fc371b",
+          "startSec": 10.5,
+          "effects": [],
+          "mediaId": "m_15091afd7bf3",
+          "sourceInSec": 0.1,
+          "sourceOutSec": 4.4
+        },
+        {
+          "kind": "media",
+          "id": "clip_a5be4ae9",
+          "startSec": 14.8,
+          "effects": [],
+          "mediaId": "m_85038019abc7",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_8ad759ba",
+          "startSec": 17.8,
+          "effects": [],
+          "mediaId": "m_feebc635cb0c",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_d831d787",
+          "startSec": 20.8,
+          "effects": [],
+          "mediaId": "m_6bb97060e906",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_834a5ad9",
+          "startSec": 23.8,
+          "effects": [],
+          "mediaId": "m_a9717ef43432",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_476a5a4f",
+          "startSec": 26.8,
+          "effects": [],
+          "mediaId": "m_0a159eab41c0",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "text",
+          "id": "clip_ec5fb7c4",
+          "startSec": 29.8,
+          "effects": [],
+          "text": "AFTER HOURS IN SHILLONG",
+          "durationSec": 2.4,
+          "style": {
+            "fontSize": 30,
+            "color": "#ffffff",
+            "background": "#0b1119",
+            "anchor": "center"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_476a5a4f",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4c0827b5",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_701983a4",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_834a5ad9",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_86363c85",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_8ad759ba",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_a5be4ae9",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_b3fc371b",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_d831d787",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ],
+      "muted": false
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<fcpxml version="1.10">
+  <resources>
+    <format id="r1" name="FFVideoFormat1080x1920p30" frameDuration="1/30s" width="1080" height="1920" colorSpace="1-1-1 (Rec. 709)" />
+    <asset id="r2" name="V3_Title_Monsoon_Miles.mp4" start="0s" duration="3.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/Morning/10_Cinematic_Studio_V3/02_VFX_Assets/Blender_Title_Sequences/V3_Title_Monsoon_Miles.mp4" />
+    </asset>
+    <asset id="r3" name="IMG_3045.MOV" start="0s" duration="297.170000s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3045.MOV" />
+    </asset>
+    <asset id="r4" name="IMG_3063.MOV" start="0s" duration="180.970000s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3063.MOV" />
+    </asset>
+    <asset id="r5" name="IMG_3329.MOV" start="0s" duration="194.428333s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3329.MOV" />
+    </asset>
+    <asset id="r6" name="V3_Road_Reveal_RIFE_2xSlowMotion.mp4" start="0s" duration="7.966667s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/Morning/05_VFX_and_Generative/Frame_Generated/V3_Road_Reveal_RIFE_2xSlowMotion.mp4" />
+    </asset>
+    <asset id="r7" name="IMG_3406.MOV" start="0s" duration="12.998333s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3406.MOV" />
+    </asset>
+    <asset id="r8" name="IMG_3408.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3408.jpg" />
+    </asset>
+    <asset id="r9" name="IMG_3485.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3485.jpg" />
+    </asset>
+  </resources>
+  <library>
+    <event name="FINAL_V3_S02_Monsoon_In_Motion_Short">
+      <project name="MONSOON IN MOTION">
+        <sequence format="r1" duration="25.100000s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <asset-clip name="V3_Title_Monsoon_Miles.mp4" ref="r2" offset="0.000000s" start="0.000000s" duration="3.000000s" />
+            <asset-clip name="IMG_3045.MOV" ref="r3" offset="3.000000s" start="86.000000s" duration="3.200000s" />
+            <asset-clip name="IMG_3063.MOV" ref="r4" offset="6.200000s" start="48.000000s" duration="3.000000s" />
+            <asset-clip name="IMG_3329.MOV" ref="r5" offset="9.200000s" start="55.000000s" duration="3.000000s" />
+            <asset-clip name="V3_Road_Reveal_RIFE_2xSlowMotion.mp4" ref="r6" offset="12.200000s" start="0.000000s" duration="4.400000s" />
+            <asset-clip name="IMG_3406.MOV" ref="r7" offset="16.600000s" start="0.200000s" duration="3.100000s" />
+            <asset-clip name="IMG_3408.jpg" ref="r8" offset="19.700000s" start="0.000000s" duration="2.700000s" />
+            <asset-clip name="IMG_3485.jpg" ref="r9" offset="22.400000s" start="0.000000s" duration="2.700000s" />
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

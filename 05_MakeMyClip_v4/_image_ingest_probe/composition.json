@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "rev": 3,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "text",
+          "id": "clip_153b5416",
+          "startSec": 0,
+          "effects": [],
+          "text": "IMAGE TEST",
+          "durationSec": 2.5,
+          "style": {
+            "fontSize": 50,
+            "color": "#ffffff",
+            "background": null,
+            "anchor": "center"
+          }
+        },
+        {
+          "kind": "media",
+          "id": "clip_a05e11a9",
+          "startSec": 2.5,
+          "effects": [],
+          "mediaId": "m_4f3e79af468e",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        }
+      ],
+      "transitions": [],
+      "muted": false
+    }
+  ]
+}

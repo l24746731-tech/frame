@@ -1,0 +1,101 @@
+{
+  "status": "completed",
+  "method": "ComfyUI built-in FrameInterpolationModelLoader + FrameInterpolate (RIFE 4.26)",
+  "source": "C:\\davinci ai\\IMG_3407.MOV",
+  "source_sha256": null,
+  "source_range": {
+    "start_s": 0.4,
+    "duration_s": 4.0
+  },
+  "factor": 2,
+  "fps": 30,
+  "resolution": [
+    1280,
+    720
+  ],
+  "audio_slowed": true,
+  "model_path": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\models\\frame_interpolation\\rife_v4.26.safetensors",
+  "model_bytes": 22674688,
+  "workflow": {
+    "1": {
+      "class_type": "VHS_LoadVideoFFmpeg",
+      "inputs": {
+        "video": "vfx_21de35d952.mp4",
+        "force_rate": 30.0,
+        "custom_width": 1280,
+        "custom_height": 720,
+        "frame_load_cap": 122,
+        "start_time": 0.0,
+        "format": "None"
+      }
+    },
+    "2": {
+      "class_type": "FrameInterpolationModelLoader",
+      "inputs": {
+        "model_name": "rife_v4.26.safetensors"
+      }
+    },
+    "3": {
+      "class_type": "FrameInterpolate",
+      "inputs": {
+        "interp_model": [
+          "2",
+          0
+        ],
+        "images": [
+          "1",
+          0
+        ],
+        "multiplier": 2
+      }
+    },
+    "4": {
+      "class_type": "VHS_VideoCombine",
+      "inputs": {
+        "images": [
+          "3",
+          0
+        ],
+        "frame_rate": 30.0,
+        "loop_count": 0,
+        "filename_prefix": "Morning/VFX_RIFE/V3_Road_Reveal_RIFE_21de35d952",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 17,
+        "save_metadata": true,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": true
+      }
+    }
+  },
+  "comfy_prompt_id": "c83bece9-75f2-4e4a-b31a-3126e9651538",
+  "raw_comfy_output": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\output\\Morning\\VFX_RIFE\\V3_Road_Reveal_RIFE_21de35d952_00001.mp4",
+  "final_output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\05_VFX_and_Generative\\Frame_Generated\\V3_Road_Reveal_RIFE_2xSlowMotion.mp4",
+  "final_bytes": 13332031,
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "30/1"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "7.966667",
+      "size": "13332031"
+    }
+  },
+  "created_at": "2026-11-17T07:31:05.889862+05:30"
+}

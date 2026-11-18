@@ -1,0 +1,561 @@
+## new rc=0
+{
+  "created": true,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}
+
+
+## title rc=0
+{
+  "added": "text",
+  "clipId": "clip_b75f4527",
+  "trackId": "v0",
+  "startSec": 0
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_4d63a104",
+  "mediaId": "m_9036ddcae3a8",
+  "trackId": "v0",
+  "startSec": 2.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_b75f4527",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_36f3bb01",
+  "mediaId": "m_85038019abc7",
+  "trackId": "v0",
+  "startSec": 4.7
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_4d63a104",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_f143cabf",
+  "mediaId": "m_305d8fc7fb13",
+  "trackId": "v0",
+  "startSec": 6.9
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_36f3bb01",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_80420278",
+  "mediaId": "m_59a369c7a1b6",
+  "trackId": "v0",
+  "startSec": 9.1
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_f143cabf",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_5a08495a",
+  "mediaId": "m_2693efd1a76d",
+  "trackId": "v0",
+  "startSec": 11.3
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_80420278",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_72acdb42",
+  "mediaId": "m_a9ff0efcc57c",
+  "trackId": "v0",
+  "startSec": 13.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_5a08495a",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_d5b9fe7b",
+  "mediaId": "m_90f95ac6a57b",
+  "trackId": "v0",
+  "startSec": 15.7
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_72acdb42",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_e94f8acf",
+  "mediaId": "m_b7ff9a175ab3",
+  "trackId": "v0",
+  "startSec": 17.9
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_d5b9fe7b",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_829db727",
+  "mediaId": "m_532a9459fe61",
+  "trackId": "v0",
+  "startSec": 20.1
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_e94f8acf",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_fb1c6429",
+  "mediaId": "m_42a7d42592be",
+  "trackId": "v0",
+  "startSec": 22.3
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_829db727",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_6f32813e",
+  "mediaId": "m_ee27ec6f22c3",
+  "trackId": "v0",
+  "startSec": 24.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_fb1c6429",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_f6d10e17",
+  "mediaId": "m_6bb97060e906",
+  "trackId": "v0",
+  "startSec": 26.7
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_6f32813e",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_4fd072ec",
+  "mediaId": "m_0a159eab41c0",
+  "trackId": "v0",
+  "startSec": 28.9
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_f6d10e17",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_9669ca18",
+  "mediaId": "m_541cedd3286a",
+  "trackId": "v0",
+  "startSec": 31.1
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_4fd072ec",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## end rc=0
+{
+  "added": "text",
+  "clipId": "clip_7e515d8b",
+  "trackId": "v0",
+  "startSec": 33.3
+}
+
+
+## end_transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_9669ca18",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## show rc=0
+{
+  "rev": 64,
+  "durationSec": 35.699999999999996,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_b75f4527",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "THE TRIP IN FRAMES"
+        },
+        {
+          "id": "clip_4d63a104",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 4.7,
+          "durationSec": 2.2,
+          "label": "m_9036ddcae3a8"
+        },
+        {
+          "id": "clip_36f3bb01",
+          "kind": "media",
+          "startSec": 4.7,
+          "endSec": 6.9,
+          "durationSec": 2.2,
+          "label": "m_85038019abc7"
+        },
+        {
+          "id": "clip_f143cabf",
+          "kind": "media",
+          "startSec": 6.9,
+          "endSec": 9.100000000000001,
+          "durationSec": 2.2,
+          "label": "m_305d8fc7fb13"
+        },
+        {
+          "id": "clip_80420278",
+          "kind": "media",
+          "startSec": 9.1,
+          "endSec": 11.3,
+          "durationSec": 2.2,
+          "label": "m_59a369c7a1b6"
+        },
+        {
+          "id": "clip_5a08495a",
+          "kind": "media",
+          "startSec": 11.3,
+          "endSec": 13.5,
+          "durationSec": 2.2,
+          "label": "m_2693efd1a76d"
+        },
+        {
+          "id": "clip_72acdb42",
+          "kind": "media",
+          "startSec": 13.5,
+          "endSec": 15.7,
+          "durationSec": 2.2,
+          "label": "m_a9ff0efcc57c"
+        },
+        {
+          "id": "clip_d5b9fe7b",
+          "kind": "media",
+          "startSec": 15.7,
+          "endSec": 17.9,
+          "durationSec": 2.2,
+          "label": "m_90f95ac6a57b"
+        },
+        {
+          "id": "clip_e94f8acf",
+          "kind": "media",
+          "startSec": 17.9,
+          "endSec": 20.099999999999998,
+          "durationSec": 2.2,
+          "label": "m_b7ff9a175ab3"
+        },
+        {
+          "id": "clip_829db727",
+          "kind": "media",
+          "startSec": 20.1,
+          "endSec": 22.3,
+          "durationSec": 2.2,
+          "label": "m_532a9459fe61"
+        },
+        {
+          "id": "clip_fb1c6429",
+          "kind": "media",
+          "startSec": 22.3,
+          "endSec": 24.5,
+          "durationSec": 2.2,
+          "label": "m_42a7d42592be"
+        },
+        {
+          "id": "clip_6f32813e",
+          "kind": "media",
+          "startSec": 24.5,
+          "endSec": 26.7,
+          "durationSec": 2.2,
+          "label": "m_ee27ec6f22c3"
+        },
+        {
+          "id": "clip_f6d10e17",
+          "kind": "media",
+          "startSec": 26.7,
+          "endSec": 28.9,
+          "durationSec": 2.2,
+          "label": "m_6bb97060e906"
+        },
+        {
+          "id": "clip_4fd072ec",
+          "kind": "media",
+          "startSec": 28.9,
+          "endSec": 31.099999999999998,
+          "durationSec": 2.2,
+          "label": "m_0a159eab41c0"
+        },
+        {
+          "id": "clip_9669ca18",
+          "kind": "media",
+          "startSec": 31.1,
+          "endSec": 33.300000000000004,
+          "durationSec": 2.2,
+          "label": "m_541cedd3286a"
+        },
+        {
+          "id": "clip_7e515d8b",
+          "kind": "text",
+          "startSec": 33.3,
+          "endSec": 35.699999999999996,
+          "durationSec": 2.4,
+          "label": "A FEW FRAMES / A THOUSAND MEMO…"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_36f3bb01",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4d63a104",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4fd072ec",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_5a08495a",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_6f32813e",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_72acdb42",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_80420278",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_829db727",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_9669ca18",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_b75f4527",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_d5b9fe7b",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_e94f8acf",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f143cabf",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f6d10e17",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_fb1c6429",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}
+
+
+## still_duration_patch rc=0
+Extended 28 still-image source references to 6 seconds
+
+## fcpxml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S12_The_Trip_in_Frames\\S12_The_Trip_in_Frames.fcpxml",
+  "format": "fcpxml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S12_The_Trip_in_Frames\\S12_The_Trip_in_Frames.fcpxml"
+  ],
+  "durationSec": 31.7,
+  "notes": [
+    "Text background boxes aren't carried: Basic Title has no box, so captions and titles show without theirs. Add one in the editor."
+  ]
+}
+
+
+## xmeml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S12_The_Trip_in_Frames\\S12_The_Trip_in_Frames.xml",
+  "format": "xmeml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S12_The_Trip_in_Frames\\S12_The_Trip_in_Frames.xml",
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S12_The_Trip_in_Frames\\S12_The_Trip_in_Frames.srt"
+  ],
+  "durationSec": 31.7,
+  "notes": [
+    "Text clips on the picture track become a background-color matte; their words are in the SRT captions.",
+    "Text is written as SRT captions next to the XML (words and timing only — not color, size, position or background). Import the .srt into the editor and put it on a caption or subtitle track."
+  ]
+}

@@ -1,0 +1,26 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\10_Cinematic_Studio_V3\03_Master_Exports\Longform_16x9\V3_02_Monsoon_Miles_Adventure_Cut.mp4
+Segments: 15
+Duration: 55.958s
+Style: adventure
+Music: Forest_Walk.mp3
+
+[hevc @ 000001e3252104c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e32520dfc0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e325210880] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e324f7a6c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e324f7b940] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e324f7aa80] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e3256c9900] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e3256ca400] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e3256c7080] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 000001e36a165f80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e36ed9ff80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e36ef21140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e3735e9680] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e375da1140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e376bff040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e37a326f00] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e37cf71140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e37f044000] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e30189f880] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e303c77f00] deprecated pixel format used, make sure you did set range correctly

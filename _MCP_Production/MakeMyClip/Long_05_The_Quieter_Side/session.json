@@ -1,0 +1,610 @@
+{
+  "version": 1,
+  "rev": 26,
+  "entries": [
+    {
+      "id": "op_7f9a35a1",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_3287.MOV"
+      },
+      "result": {
+        "mediaId": "m_0813b8b8db77",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_3287.MOV",
+          "durationSec": 4.23,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:45:38.493Z"
+    },
+    {
+      "id": "op_b76aa0d6",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_2983.MOV"
+      },
+      "result": {
+        "mediaId": "m_970c042ff390",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_2983.MOV",
+          "durationSec": 36.5,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:45:40.507Z"
+    },
+    {
+      "id": "op_daf799dd",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_2984.MOV"
+      },
+      "result": {
+        "mediaId": "m_08afdcfe2a32",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_2984.MOV",
+          "durationSec": 60.09,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:45:43.805Z"
+    },
+    {
+      "id": "op_3bdb50b7",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_3044.MOV"
+      },
+      "result": {
+        "mediaId": "m_3f2f65a0f4dd",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_3044.MOV",
+          "durationSec": 42.27,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:45:46.850Z"
+    },
+    {
+      "id": "op_25d19403",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_3063.MOV"
+      },
+      "result": {
+        "mediaId": "m_902c4854895d",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_3063.MOV",
+          "durationSec": 180.97,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:45:56.990Z"
+    },
+    {
+      "id": "op_23330db1",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_3063.MOV"
+      },
+      "result": {
+        "mediaId": "m_902c4854895d",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_3063.MOV",
+          "durationSec": 180.97,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:46:06.905Z"
+    },
+    {
+      "id": "op_3d60d981",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_3315.MOV"
+      },
+      "result": {
+        "mediaId": "m_6ead72e56969",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_3315.MOV",
+          "durationSec": 16.77,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:46:08.554Z"
+    },
+    {
+      "id": "op_69908c78",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_3432.MOV"
+      },
+      "result": {
+        "mediaId": "m_45259ecc5094",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_3432.MOV",
+          "durationSec": 9.93,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:46:09.618Z"
+    },
+    {
+      "id": "op_bde9fc4d",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3207.mp4"
+      },
+      "result": {
+        "mediaId": "m_7de4c6886ca4",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3207.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:09.815Z"
+    },
+    {
+      "id": "op_d04b3d4d",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3414.mp4"
+      },
+      "result": {
+        "mediaId": "m_566df8969d12",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3414.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:10.044Z"
+    },
+    {
+      "id": "op_13210226",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3421.mp4"
+      },
+      "result": {
+        "mediaId": "m_d98c8d46c94a",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3421.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:10.243Z"
+    },
+    {
+      "id": "op_ba95989f",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3433.mp4"
+      },
+      "result": {
+        "mediaId": "m_b737617b5446",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3433.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:10.429Z"
+    },
+    {
+      "id": "op_9c8ee4e5",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3434.mp4"
+      },
+      "result": {
+        "mediaId": "m_f35915a03188",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3434.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:10.614Z"
+    },
+    {
+      "id": "op_a52b5f44",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3439.mp4"
+      },
+      "result": {
+        "mediaId": "m_5cedcebd3067",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3439.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:10.797Z"
+    },
+    {
+      "id": "op_f7bf808d",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3445.mp4"
+      },
+      "result": {
+        "mediaId": "m_20d8668676f2",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3445.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:10.968Z"
+    },
+    {
+      "id": "op_3861cb8d",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3446.mp4"
+      },
+      "result": {
+        "mediaId": "m_994dc2d01d1b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3446.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:11.154Z"
+    },
+    {
+      "id": "op_9af5a6c0",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3455.mp4"
+      },
+      "result": {
+        "mediaId": "m_070c926977eb",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3455.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:11.338Z"
+    },
+    {
+      "id": "op_98c236e5",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3461.mp4"
+      },
+      "result": {
+        "mediaId": "m_89e19eff7404",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3461.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:11.523Z"
+    },
+    {
+      "id": "op_1f1dd8c7",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3481.mp4"
+      },
+      "result": {
+        "mediaId": "m_df1556b92886",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3481.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:11.712Z"
+    },
+    {
+      "id": "op_ca6c58ec",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3485.mp4"
+      },
+      "result": {
+        "mediaId": "m_9fe5f5dd0a1c",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3485.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:11.888Z"
+    },
+    {
+      "id": "op_bbe62278",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3501.mp4"
+      },
+      "result": {
+        "mediaId": "m_bffc9457140f",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3501.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:12.074Z"
+    },
+    {
+      "id": "op_fd42b0d7",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3508.mp4"
+      },
+      "result": {
+        "mediaId": "m_4577363af2f5",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3508.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:12.260Z"
+    },
+    {
+      "id": "op_f8287d5c",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3509.mp4"
+      },
+      "result": {
+        "mediaId": "m_9c424c75006b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3509.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:12.462Z"
+    },
+    {
+      "id": "op_618d4fb1",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3511.mp4"
+      },
+      "result": {
+        "mediaId": "m_b668c0243bb2",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3511.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:12.661Z"
+    },
+    {
+      "id": "op_3231fa97",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3518.mp4"
+      },
+      "result": {
+        "mediaId": "m_54eed4ed5c8b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3518.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:46:12.835Z"
+    },
+    {
+      "id": "op_fbb1ad10",
+      "timestamp": "2026-11-15T17:46:13.010Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3552.mp4"
+      },
+      "result": {
+        "mediaId": "m_e92a25259144",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\photos_landscape\\IMG_3552.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      }
+    }
+  ]
+}

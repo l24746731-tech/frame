@@ -1,0 +1,342 @@
+{
+  "rev": 50,
+  "durationSec": 113.65,
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_f23811a6",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "SHILLONG AFTER DARK"
+        },
+        {
+          "id": "clip_3ba5a724",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 8.1,
+          "durationSec": 5.6,
+          "label": "m_15091afd7bf3"
+        },
+        {
+          "id": "clip_b3980fdf",
+          "kind": "media",
+          "startSec": 8.1,
+          "endSec": 12.399999999999999,
+          "durationSec": 4.3,
+          "label": "m_3eacabfd326b"
+        },
+        {
+          "id": "clip_93a8b5fb",
+          "kind": "media",
+          "startSec": 12.4,
+          "endSec": 14.65,
+          "durationSec": 2.25,
+          "label": "m_0eb564a37c9c"
+        },
+        {
+          "id": "clip_4637dba2",
+          "kind": "media",
+          "startSec": 14.65,
+          "endSec": 20.45,
+          "durationSec": 5.8,
+          "label": "m_bfe76f6f8a7f"
+        },
+        {
+          "id": "clip_2c264494",
+          "kind": "media",
+          "startSec": 20.45,
+          "endSec": 27.65,
+          "durationSec": 7.199999999999999,
+          "label": "m_fc54e81c28ba"
+        },
+        {
+          "id": "clip_e4c9dc07",
+          "kind": "media",
+          "startSec": 27.65,
+          "endSec": 37.65,
+          "durationSec": 10,
+          "label": "m_2784b7f24704"
+        },
+        {
+          "id": "clip_9cfd024c",
+          "kind": "media",
+          "startSec": 37.65,
+          "endSec": 47.15,
+          "durationSec": 9.5,
+          "label": "m_d76faf2f4356"
+        },
+        {
+          "id": "clip_b4a61bf5",
+          "kind": "media",
+          "startSec": 47.15,
+          "endSec": 54.55,
+          "durationSec": 7.4,
+          "label": "m_370cacf51a99"
+        },
+        {
+          "id": "clip_0847cd66",
+          "kind": "media",
+          "startSec": 54.55,
+          "endSec": 58.349999999999994,
+          "durationSec": 3.8,
+          "label": "m_995bc84d5564"
+        },
+        {
+          "id": "clip_57fe37ee",
+          "kind": "media",
+          "startSec": 58.35,
+          "endSec": 62.15,
+          "durationSec": 3.8,
+          "label": "m_172e8d58d795"
+        },
+        {
+          "id": "clip_71a635e7",
+          "kind": "media",
+          "startSec": 62.15,
+          "endSec": 65.95,
+          "durationSec": 3.8,
+          "label": "m_69d018fad176"
+        },
+        {
+          "id": "clip_6a878e4b",
+          "kind": "media",
+          "startSec": 65.95,
+          "endSec": 69.45,
+          "durationSec": 3.5,
+          "label": "m_a683d6590f1a"
+        },
+        {
+          "id": "clip_8bc91728",
+          "kind": "media",
+          "startSec": 69.45,
+          "endSec": 73.25,
+          "durationSec": 3.8,
+          "label": "m_f60bca4cf196"
+        },
+        {
+          "id": "clip_d14ab576",
+          "kind": "media",
+          "startSec": 73.25,
+          "endSec": 77.05,
+          "durationSec": 3.8,
+          "label": "m_f7688c74a22a"
+        },
+        {
+          "id": "clip_12fa8138",
+          "kind": "media",
+          "startSec": 77.05,
+          "endSec": 80.85,
+          "durationSec": 3.8,
+          "label": "m_3f8bc1dc6d5b"
+        },
+        {
+          "id": "clip_f1f03abe",
+          "kind": "media",
+          "startSec": 80.85,
+          "endSec": 84.64999999999999,
+          "durationSec": 3.8,
+          "label": "m_51bd0ae5e877"
+        },
+        {
+          "id": "clip_0bb0e5db",
+          "kind": "media",
+          "startSec": 84.65,
+          "endSec": 88.45,
+          "durationSec": 3.8,
+          "label": "m_0a595be588af"
+        },
+        {
+          "id": "clip_6708aff7",
+          "kind": "media",
+          "startSec": 88.45,
+          "endSec": 92.25,
+          "durationSec": 3.8,
+          "label": "m_d6e79299566f"
+        },
+        {
+          "id": "clip_034f3999",
+          "kind": "media",
+          "startSec": 92.25,
+          "endSec": 96.05,
+          "durationSec": 3.8,
+          "label": "m_a5afcc380c77"
+        },
+        {
+          "id": "clip_dcf19eef",
+          "kind": "media",
+          "startSec": 96.05,
+          "endSec": 99.85,
+          "durationSec": 3.8,
+          "label": "m_87294026b52f"
+        },
+        {
+          "id": "clip_2b8d6fb4",
+          "kind": "media",
+          "startSec": 99.85,
+          "endSec": 103.64999999999999,
+          "durationSec": 3.8,
+          "label": "m_b51f64adf95c"
+        },
+        {
+          "id": "clip_c9d2d263",
+          "kind": "media",
+          "startSec": 103.65,
+          "endSec": 107.45,
+          "durationSec": 3.8,
+          "label": "m_7c42fe22b332"
+        },
+        {
+          "id": "clip_b21c3db6",
+          "kind": "media",
+          "startSec": 107.45,
+          "endSec": 111.25,
+          "durationSec": 3.8,
+          "label": "m_ac29fff12af5"
+        },
+        {
+          "id": "clip_2d548b4d",
+          "kind": "text",
+          "startSec": 111.25,
+          "endSec": 113.65,
+          "durationSec": 2.4,
+          "label": "WHEN THE CITY COMES ALIVE"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_034f3999",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_0847cd66",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_0bb0e5db",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_12fa8138",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_2b8d6fb4",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_2c264494",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_3ba5a724",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4637dba2",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_57fe37ee",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_6708aff7",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_6a878e4b",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_71a635e7",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_8bc91728",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_93a8b5fb",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_9cfd024c",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_b21c3db6",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_b3980fdf",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_b4a61bf5",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_c9d2d263",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_d14ab576",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_dcf19eef",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_e4c9dc07",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f1f03abe",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f23811a6",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}

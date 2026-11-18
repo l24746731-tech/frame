@@ -1,0 +1,2537 @@
+{
+  "project": "_mcp_morning_v2_longform_20261117",
+  "group": "Longform",
+  "fps": 24,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "timelines": [
+    {
+      "file": "01_The_Way_to_the_Clouds.mp4",
+      "media_pool_id": "ac2663ac-c43a-4e23-b113-10c09bbf184b",
+      "media": {
+        "fps": 23.51576292559899,
+        "duration": 66.041667,
+        "frames": 1553,
+        "width": 1920,
+        "height": 1080,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "01_The_Way_to_the_Clouds",
+        "id": "00990bb5-46c2-4de3-a063-47a1db606206",
+        "requested_name": "01_The_Way_to_the_Clouds",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_0d93b7a03ea3",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_faa0ef500e4e",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 192,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 192,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_0d93b7a03ea3",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_5b66d327eb6c",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 0,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 0,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "c76b1a75-c651-4a46-bf97-471874f2b266",
+            "name": "01_The_Way_to_the_Clouds.mp4"
+          },
+          {
+            "timeline_item_id": "94fa95e5-fe05-4c12-94df-3dc17c125189",
+            "name": "01_The_Way_to_the_Clouds.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "01_The_Way_to_the_Clouds",
+                "id": "00990bb5-46c2-4de3-a063-47a1db606206"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "01_The_Way_to_the_Clouds",
+                "id": "00990bb5-46c2-4de3-a063-47a1db606206"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "c76b1a75-c651-4a46-bf97-471874f2b266"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "94fa95e5-fe05-4c12-94df-3dc17c125189"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_9ed44db1b60d",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_5e4186b9c6e7",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 39,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 1553 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 1553
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 39,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_9ed44db1b60d",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "01_The_Way_to_the_Clouds.mp4"
+        ],
+        "audio_names": [
+          "01_The_Way_to_the_Clouds.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "02_Shillong_After_Dark.mp4",
+      "media_pool_id": "f2441680-7df5-46ee-8b0a-676e9f2c8f20",
+      "media": {
+        "fps": 24.0,
+        "duration": 90.083333,
+        "frames": 2162,
+        "width": 1920,
+        "height": 1080,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "02_Shillong_After_Dark",
+        "id": "3b855c6e-50ab-4c3d-96d3-7be7767ca556",
+        "requested_name": "02_Shillong_After_Dark",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_b8aacb58270d",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_d09cb1d97f8a",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 148,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from '01_The_Way_to_the_Clouds' to '02_Shillong_After_Dark' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 148,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_b8aacb58270d",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_b3d07b708dac",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 1,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 1,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "9f96eb4e-fb83-4709-9b84-2c36732ab714",
+            "name": "02_Shillong_After_Dark.mp4"
+          },
+          {
+            "timeline_item_id": "d2b60904-07c2-4431-bfb5-d561b20875de",
+            "name": "02_Shillong_After_Dark.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "02_Shillong_After_Dark",
+                "id": "3b855c6e-50ab-4c3d-96d3-7be7767ca556"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "02_Shillong_After_Dark",
+                "id": "3b855c6e-50ab-4c3d-96d3-7be7767ca556"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "9f96eb4e-fb83-4709-9b84-2c36732ab714"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "d2b60904-07c2-4431-bfb5-d561b20875de"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_cfd7830f70b5",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_e162934f506e",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 13,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 2161 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 2161
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 13,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_cfd7830f70b5",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "02_Shillong_After_Dark.mp4"
+        ],
+        "audio_names": [
+          "02_Shillong_After_Dark.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "03_Monsoon_Miles.mp4",
+      "media_pool_id": "56ad0455-f3a2-45c7-8d28-74d1ad62694b",
+      "media": {
+        "fps": 24.0,
+        "duration": 69.25,
+        "frames": 1662,
+        "width": 1920,
+        "height": 1080,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "03_Monsoon_Miles",
+        "id": "e431370e-fa30-46b1-a4d6-5be4cd3c72da",
+        "requested_name": "03_Monsoon_Miles",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_c7fc652b2c11",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_ba9a934772c0",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 145,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from '02_Shillong_After_Dark' to '03_Monsoon_Miles' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 145,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_c7fc652b2c11",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_1f5dcbc10ba8",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 1,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 1,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "aba5bce2-d538-46fe-910a-32afd566cb65",
+            "name": "03_Monsoon_Miles.mp4"
+          },
+          {
+            "timeline_item_id": "7e38e2ad-3b8d-4b4f-8b0e-ea9c90d7c93b",
+            "name": "03_Monsoon_Miles.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "03_Monsoon_Miles",
+                "id": "e431370e-fa30-46b1-a4d6-5be4cd3c72da"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "03_Monsoon_Miles",
+                "id": "e431370e-fa30-46b1-a4d6-5be4cd3c72da"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "aba5bce2-d538-46fe-910a-32afd566cb65"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "7e38e2ad-3b8d-4b4f-8b0e-ea9c90d7c93b"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_6faf17bd130b",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_db4efb1b2f31",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 15,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 1661 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 1661
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 15,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_6faf17bd130b",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "03_Monsoon_Miles.mp4"
+        ],
+        "audio_names": [
+          "03_Monsoon_Miles.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "04_People_Places_Memories.mp4",
+      "media_pool_id": "5ae349eb-ba80-49b8-b58c-e673376cd7df",
+      "media": {
+        "fps": 24.0,
+        "duration": 117.208333,
+        "frames": 2813,
+        "width": 1920,
+        "height": 1080,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "04_People_Places_Memories",
+        "id": "cfe13797-16c8-4582-8258-ea6b57443d13",
+        "requested_name": "04_People_Places_Memories",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_ca93dc217285",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_abec90ebdc34",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 150,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from '03_Monsoon_Miles' to '04_People_Places_Memories' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 150,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_ca93dc217285",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_a5fc6d67ab81",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 2,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 2,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "f91b25a8-d882-4782-97d1-28c6e8a2232c",
+            "name": "04_People_Places_Memories.mp4"
+          },
+          {
+            "timeline_item_id": "8d765ee0-ab2e-495c-b49a-97c085fa6eed",
+            "name": "04_People_Places_Memories.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "04_People_Places_Memories",
+                "id": "cfe13797-16c8-4582-8258-ea6b57443d13"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "04_People_Places_Memories",
+                "id": "cfe13797-16c8-4582-8258-ea6b57443d13"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "f91b25a8-d882-4782-97d1-28c6e8a2232c"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "8d765ee0-ab2e-495c-b49a-97c085fa6eed"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_5a94c915460c",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_e2f570b76afb",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 16,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 2812 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 2812
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 16,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_5a94c915460c",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "04_People_Places_Memories.mp4"
+        ],
+        "audio_names": [
+          "04_People_Places_Memories.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "05_The_Quieter_Side.mp4",
+      "media_pool_id": "37f29c24-25ab-46a7-9dbe-a46a552bf1ae",
+      "media": {
+        "fps": 23.81263940520446,
+        "duration": 112.041667,
+        "frames": 2668,
+        "width": 1920,
+        "height": 1080,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "05_The_Quieter_Side",
+        "id": "17c140c3-3b70-487f-9f7c-1984d095da49",
+        "requested_name": "05_The_Quieter_Side",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_6e7ce85807c8",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_f5c226fa4726",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 143,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from '04_People_Places_Memories' to '05_The_Quieter_Side' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 143,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_6e7ce85807c8",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_f7dc82287f22",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 2,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 2,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "1619eb24-e298-4a2a-90fe-a210faa286d8",
+            "name": "05_The_Quieter_Side.mp4"
+          },
+          {
+            "timeline_item_id": "74775655-1dd0-4e3e-aec1-7ab0c3660846",
+            "name": "05_The_Quieter_Side.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "05_The_Quieter_Side",
+                "id": "17c140c3-3b70-487f-9f7c-1984d095da49"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "05_The_Quieter_Side",
+                "id": "17c140c3-3b70-487f-9f7c-1984d095da49"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "1619eb24-e298-4a2a-90fe-a210faa286d8"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "74775655-1dd0-4e3e-aec1-7ab0c3660846"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_c51f851dd8bc",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_11a5077a27de",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 17,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 2669 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 2669
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 17,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_c51f851dd8bc",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "05_The_Quieter_Side.mp4"
+        ],
+        "audio_names": [
+          "05_The_Quieter_Side.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "L06_Luxury_The_Quiet_Luxury.mp4",
+      "media_pool_id": "94cc6431-d080-49e9-b480-fa2d46362082",
+      "media": {
+        "fps": 23.81263940520446,
+        "duration": 112.041667,
+        "frames": 2668,
+        "width": 1920,
+        "height": 1080,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "L06_Luxury_The_Quiet_Luxury",
+        "id": "81e8cbbd-a74d-4fe3-8be6-f8d6673f73c9",
+        "requested_name": "L06_Luxury_The_Quiet_Luxury",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_e1585a94cb4c",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_feaad2f05d27",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 151,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from '05_The_Quieter_Side' to 'L06_Luxury_The_Quiet_Luxury' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 151,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_e1585a94cb4c",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_bf86f56a887c",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 2,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 2,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "5fb49f20-c932-4f3a-8ebc-99f5f5884419",
+            "name": "L06_Luxury_The_Quiet_Luxury.mp4"
+          },
+          {
+            "timeline_item_id": "59887afc-9a54-42bf-8eea-b04e25575baa",
+            "name": "L06_Luxury_The_Quiet_Luxury.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "L06_Luxury_The_Quiet_Luxury",
+                "id": "81e8cbbd-a74d-4fe3-8be6-f8d6673f73c9"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "L06_Luxury_The_Quiet_Luxury",
+                "id": "81e8cbbd-a74d-4fe3-8be6-f8d6673f73c9"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "5fb49f20-c932-4f3a-8ebc-99f5f5884419"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "59887afc-9a54-42bf-8eea-b04e25575baa"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_8df754af616b",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_5d0ddf34741c",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 16,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 2669 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 2669
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 16,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_8df754af616b",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "L06_Luxury_The_Quiet_Luxury.mp4"
+        ],
+        "audio_names": [
+          "L06_Luxury_The_Quiet_Luxury.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "L07_Documentary_Road_Journal.mp4",
+      "media_pool_id": "a0293ed3-a1dc-4387-aa6e-e892a5c708c8",
+      "media": {
+        "fps": 24.0,
+        "duration": 69.25,
+        "frames": 1662,
+        "width": 1920,
+        "height": 1080,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "L07_Documentary_Road_Journal",
+        "id": "91bfa576-6cf3-4325-88a0-d54b641cb03b",
+        "requested_name": "L07_Documentary_Road_Journal",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_7cc08961df75",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_88632679f0f4",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 148,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from 'L06_Luxury_The_Quiet_Luxury' to 'L07_Documentary_Road_Journal' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 148,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_7cc08961df75",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_3899c2ff46ad",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 3,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 3,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "4fb55ecd-9dab-4729-b223-548ba84c963d",
+            "name": "L07_Documentary_Road_Journal.mp4"
+          },
+          {
+            "timeline_item_id": "d8c54ead-d23e-4a36-8eff-abc42c7cddf9",
+            "name": "L07_Documentary_Road_Journal.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "L07_Documentary_Road_Journal",
+                "id": "91bfa576-6cf3-4325-88a0-d54b641cb03b"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "L07_Documentary_Road_Journal",
+                "id": "91bfa576-6cf3-4325-88a0-d54b641cb03b"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "4fb55ecd-9dab-4729-b223-548ba84c963d"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "d8c54ead-d23e-4a36-8eff-abc42c7cddf9"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_df9f6e60d3eb",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_7c511d96a28b",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 15,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 1661 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 1661
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 15,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_df9f6e60d3eb",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "L07_Documentary_Road_Journal.mp4"
+        ],
+        "audio_names": [
+          "L07_Documentary_Road_Journal.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "L08_Nostalgic_The_Days_We_Carry.mp4",
+      "media_pool_id": "48685ad5-430c-4d84-962b-b98449498644",
+      "media": {
+        "fps": 24.0,
+        "duration": 117.208333,
+        "frames": 2813,
+        "width": 1920,
+        "height": 1080,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "L08_Nostalgic_The_Days_We_Carry",
+        "id": "a22a186a-638e-415f-a47c-c073a72fb5b8",
+        "requested_name": "L08_Nostalgic_The_Days_We_Carry",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_363dc1aeb1f5",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_19c39cda7a18",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 149,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from 'L07_Documentary_Road_Journal' to 'L08_Nostalgic_The_Days_We_Carry' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 149,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_363dc1aeb1f5",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_ed4c135019bc",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 2,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 2,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "1f1c4ebe-3853-435f-8452-9c3e327fb0e4",
+            "name": "L08_Nostalgic_The_Days_We_Carry.mp4"
+          },
+          {
+            "timeline_item_id": "b53bd193-aa18-4cd8-9ac9-3b659aec1992",
+            "name": "L08_Nostalgic_The_Days_We_Carry.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "L08_Nostalgic_The_Days_We_Carry",
+                "id": "a22a186a-638e-415f-a47c-c073a72fb5b8"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "L08_Nostalgic_The_Days_We_Carry",
+                "id": "a22a186a-638e-415f-a47c-c073a72fb5b8"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "1f1c4ebe-3853-435f-8452-9c3e327fb0e4"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "b53bd193-aa18-4cd8-9ac9-3b659aec1992"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_4deaabb7b050",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_fa1d0cf963ff",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 15,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 2812 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 2812
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 15,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_4deaabb7b050",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "L08_Nostalgic_The_Days_We_Carry.mp4"
+        ],
+        "audio_names": [
+          "L08_Nostalgic_The_Days_We_Carry.mp4"
+        ]
+      },
+      "verified": true
+    }
+  ],
+  "save_previous": {
+    "success": true,
+    "_operation": {
+      "status": "success",
+      "operation": "project_manager.save",
+      "execution_id": "exec_47353f21149a",
+      "verification": {
+        "status": "unverified",
+        "checks": [],
+        "contradiction": false
+      },
+      "duration_ms": 6,
+      "lifecycle": {
+        "provenance_trace": {
+          "execution_id": null,
+          "duration_ms": 6,
+          "risk_level": "medium"
+        }
+      }
+    }
+  },
+  "create_project": {
+    "success": true,
+    "project": {
+      "name": "_mcp_morning_v2_longform_20261117",
+      "id": "cdeee84d-d910-47d6-95e4-1a6367e5a737"
+    },
+    "name": "_mcp_morning_v2_longform_20261117",
+    "_operation": {
+      "status": "success",
+      "operation": "project_manager.safe_project_create",
+      "execution_id": "exec_cb1e4ed06688",
+      "verification": {
+        "status": "unverified",
+        "checks": [],
+        "contradiction": false
+      },
+      "duration_ms": 3347,
+      "lifecycle": {
+        "drift_detection": {
+          "drift_detected": false,
+          "baseline_reset": true,
+          "reset_on": "project_name",
+          "notice": "Drift not evaluated: project_name changed from '_mcp_ai_studio_gm_new_edit_v1' to '_mcp_morning_v2_longform_20261117' during 'safe_project_create', so the pre-state duration is no longer a baseline for the post-state duration."
+        },
+        "provenance_trace": {
+          "execution_id": null,
+          "duration_ms": 3347,
+          "risk_level": "medium"
+        }
+      }
+    }
+  },
+  "settings": {
+    "timelineFrameRate": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_e846db9df58a",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 8,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 8,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "timelinePlaybackFrameRate": {
+      "success": false,
+      "known_limitation": {
+        "symbol": "Project.SetSetting('timelinePlaybackFrameRate')",
+        "reality": "Returns False for every value form tried (string, int, float), both before and after a timeline exists, so the playback frame rate cannot be set from the API at all. Reported by a community contributor against Resolve Studio while assembling a vertical timeline (PR #99), and independently on Resolve 20.2 against a freshly created project whose timeline rate already read 60 (issue #141) \u2014 so a matching timelineFrameRate does not unlock the write.",
+        "recommended": "Ask the user to set it in Project Settings > Master Settings > Playback frame rate as a SETUP step, before any timeline exists. Read it back to confirm; do not report it as set on the strength of the call alone. The issue #141 reporter's workaround is worth passing on for repeat setups: duplicate a project that already carries the wanted playback rate rather than creating one and trying to write it.",
+        "ledger_verified_on": "DaVinci Resolve Studio 21.0.2"
+      },
+      "_operation": {
+        "status": "failed",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_4de893295b1f",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 1,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 1,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "timelineResolutionWidth": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_5c833a7e0544",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 0,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 0,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "timelineResolutionHeight": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_cfda5f03cf62",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 0,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 0,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "timelineOutputResolutionWidth": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_f089a4176763",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 1,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 1,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "timelineOutputResolutionHeight": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_a368e754c03e",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 0,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 0,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "colorScienceMode": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_cb8b6a47e24b",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 1,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 1,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "isAutoColorManage": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_f1b333b29fb8",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 1,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 1,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "colorSpaceOutput": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_7982641977fb",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 1,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 1,
+            "risk_level": "medium"
+          }
+        }
+      }
+    }
+  },
+  "import": {
+    "success": true,
+    "imported": 8,
+    "clips": [
+      {
+        "name": "01_The_Way_to_the_Clouds.mp4",
+        "id": "ac2663ac-c43a-4e23-b113-10c09bbf184b",
+        "media_id": "4ff147a9-aa16-4102-a880-af6f992fe8ae",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\01_The_Way_to_the_Clouds.mp4",
+        "type": "Video + Audio",
+        "duration": "00:01:06:00"
+      },
+      {
+        "name": "02_Shillong_After_Dark.mp4",
+        "id": "f2441680-7df5-46ee-8b0a-676e9f2c8f20",
+        "media_id": "0f8e07c1-fbf5-49fa-bea6-5291864d14b8",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\02_Shillong_After_Dark.mp4",
+        "type": "Video + Audio",
+        "duration": "00:01:30:02"
+      },
+      {
+        "name": "03_Monsoon_Miles.mp4",
+        "id": "56ad0455-f3a2-45c7-8d28-74d1ad62694b",
+        "media_id": "e6256676-27ee-4a3b-b78d-cb11aeae07d6",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\03_Monsoon_Miles.mp4",
+        "type": "Video + Audio",
+        "duration": "00:01:09:06"
+      },
+      {
+        "name": "04_People_Places_Memories.mp4",
+        "id": "5ae349eb-ba80-49b8-b58c-e673376cd7df",
+        "media_id": "fb57b6e3-efbf-4238-a291-ef559b4d60a8",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\04_People_Places_Memories.mp4",
+        "type": "Video + Audio",
+        "duration": "00:01:57:05"
+      },
+      {
+        "name": "L07_Documentary_Road_Journal.mp4",
+        "id": "a0293ed3-a1dc-4387-aa6e-e892a5c708c8",
+        "media_id": "f60d950d-182f-435f-802e-dc1fd545b79f",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\L07_Documentary_Road_Journal.mp4",
+        "type": "Video + Audio",
+        "duration": "00:01:09:06"
+      },
+      {
+        "name": "L08_Nostalgic_The_Days_We_Carry.mp4",
+        "id": "48685ad5-430c-4d84-962b-b98449498644",
+        "media_id": "105e4bab-193f-421c-acb4-8081084b61bf",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\L08_Nostalgic_The_Days_We_Carry.mp4",
+        "type": "Video + Audio",
+        "duration": "00:01:57:05"
+      },
+      {
+        "name": "05_The_Quieter_Side.mp4",
+        "id": "37f29c24-25ab-46a7-9dbe-a46a552bf1ae",
+        "media_id": "62262f02-2320-46f9-ae19-0034c8de6bd7",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\05_The_Quieter_Side.mp4",
+        "type": "Video + Audio",
+        "duration": "00:01:51:22"
+      },
+      {
+        "name": "L06_Luxury_The_Quiet_Luxury.mp4",
+        "id": "94cc6431-d080-49e9-b480-fa2d46362082",
+        "media_id": "11658005-5434-4f12-8642-dc47fc96a7dd",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\L06_Luxury_The_Quiet_Luxury.mp4",
+        "type": "Video + Audio",
+        "duration": "00:01:51:22"
+      }
+    ],
+    "_operation": {
+      "status": "success",
+      "operation": "media_pool.safe_import_media",
+      "execution_id": "exec_1bdff72da793",
+      "verification": {
+        "status": "unverified",
+        "checks": [],
+        "contradiction": false
+      },
+      "duration_ms": 3781,
+      "lifecycle": {
+        "provenance_trace": {
+          "execution_id": null,
+          "duration_ms": 3781,
+          "risk_level": "medium"
+        }
+      }
+    }
+  },
+  "imported_count": 8,
+  "save": {
+    "success": true,
+    "_operation": {
+      "status": "success",
+      "operation": "project_manager.save",
+      "execution_id": "exec_45f96c37a237",
+      "verification": {
+        "status": "unverified",
+        "checks": [],
+        "contradiction": false
+      },
+      "duration_ms": 14,
+      "lifecycle": {
+        "provenance_trace": {
+          "execution_id": null,
+          "duration_ms": 14,
+          "risk_level": "medium"
+        }
+      }
+    }
+  },
+  "export_project": {
+    "success": true,
+    "_operation": {
+      "status": "success",
+      "operation": "project_manager.export_project",
+      "execution_id": "exec_5a95c538aab0",
+      "verification": {
+        "status": "unverified",
+        "checks": [],
+        "contradiction": false
+      },
+      "duration_ms": 84,
+      "lifecycle": {
+        "provenance_trace": {
+          "execution_id": null,
+          "duration_ms": 84,
+          "risk_level": "low"
+        }
+      }
+    }
+  },
+  "drp": {
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\02_Resolve_Project\\Morning_V2_Native\\_mcp_morning_v2_longform_20261117.drp",
+    "exists": true,
+    "bytes": 229499
+  },
+  "verified_count": 8,
+  "total": 8
+}

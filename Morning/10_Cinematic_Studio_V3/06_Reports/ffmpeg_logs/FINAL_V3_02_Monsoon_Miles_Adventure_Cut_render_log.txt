@@ -1,0 +1,26 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\10_Cinematic_Studio_V3\03_Master_Exports\Longform_16x9_Final\FINAL_V3_02_Monsoon_Miles_Adventure_Cut.mp4
+Segments: 16
+Duration: 57.708s
+Style: adventure
+Music: Forest_Walk.mp3
+
+[hevc @ 000001e4ce06c380] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e4ce06bfc0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e4ce06c740] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e4ce3ebd40] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e4ce3eab00] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e4ce3ec100] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e4ce893f80] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e4ce892d00] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001e4ce892200] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 000001e48e151740] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e494286880] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e494418f80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e4988aee80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e49af10100] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e49d3a4680] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e49d3b71c0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e4a0818180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e4a4481e80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e4a695cf00] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001e4a8e2fec0] deprecated pixel format used, make sure you did set range correctly

@@ -1,0 +1,25 @@
+{
+  "initialize": {
+    "name": "premiere-pro-mcp",
+    "version": "1.30.0"
+  },
+  "expected_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\03_Premiere_Project\\Native_PRPROJ\\Guwahati_Meghalaya_Travel_Collection_MCP_Working_20261116.prproj",
+  "get_project_info": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Error: Error: Unknown error exception"
+        }
+      ],
+      "structuredContent": {
+        "ok": false,
+        "tool": "get_project_info",
+        "error": "Error: Unknown error exception"
+      },
+      "isError": true
+    },
+    "jsonrpc": "2.0",
+    "id": 2
+  }
+}

@@ -1,0 +1,3641 @@
+{
+  "project": "_mcp_morning_v2_shorts_20261117",
+  "group": "Shorts",
+  "fps": 30,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "timelines": [
+    {
+      "file": "S01_Meghalaya_in_Motion.mp4",
+      "media_pool_id": "07a25686-1d7c-406c-94f8-487343d83887",
+      "media": {
+        "fps": 30.0,
+        "duration": 27.533333,
+        "frames": 826,
+        "width": 1080,
+        "height": 1920,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "S01_Meghalaya_in_Motion",
+        "id": "ab4957d3-6b44-4970-8754-06534e2316bf",
+        "requested_name": "S01_Meghalaya_in_Motion",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_5c3af012d411",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_7bf5bcae443a",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 145,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 145,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_5c3af012d411",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_5aee1d86010c",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 1,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 1,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "2ba0d36f-0c47-481a-97d3-57c7a1297c25",
+            "name": "S01_Meghalaya_in_Motion.mp4"
+          },
+          {
+            "timeline_item_id": "59fe735d-312b-4738-970b-362d04aa5a6e",
+            "name": "S01_Meghalaya_in_Motion.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "S01_Meghalaya_in_Motion",
+                "id": "ab4957d3-6b44-4970-8754-06534e2316bf"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "S01_Meghalaya_in_Motion",
+                "id": "ab4957d3-6b44-4970-8754-06534e2316bf"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "2ba0d36f-0c47-481a-97d3-57c7a1297c25"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "59fe735d-312b-4738-970b-362d04aa5a6e"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_01fea60505ce",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_f9ef72c193d3",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 14,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 825 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 825
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 14,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_01fea60505ce",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "S01_Meghalaya_in_Motion.mp4"
+        ],
+        "audio_names": [
+          "S01_Meghalaya_in_Motion.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "S02_Shillong_After_Dark.mp4",
+      "media_pool_id": "636a0a14-596d-4054-8576-c05cb936a809",
+      "media": {
+        "fps": 30.0,
+        "duration": 26.333333,
+        "frames": 790,
+        "width": 1080,
+        "height": 1920,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "S02_Shillong_After_Dark",
+        "id": "0bd88f60-196a-4b77-8ca9-f24520f9f259",
+        "requested_name": "S02_Shillong_After_Dark",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_3e292a369497",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_f8bb7fdabbff",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 138,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from 'S01_Meghalaya_in_Motion' to 'S02_Shillong_After_Dark' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 138,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_3e292a369497",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_827843675910",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 1,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 1,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "30562c8e-233b-46d3-a1da-32e719820399",
+            "name": "S02_Shillong_After_Dark.mp4"
+          },
+          {
+            "timeline_item_id": "bf76d47d-f0fe-4ac0-8865-6a857fb1dcb8",
+            "name": "S02_Shillong_After_Dark.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "S02_Shillong_After_Dark",
+                "id": "0bd88f60-196a-4b77-8ca9-f24520f9f259"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "S02_Shillong_After_Dark",
+                "id": "0bd88f60-196a-4b77-8ca9-f24520f9f259"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "30562c8e-233b-46d3-a1da-32e719820399"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "bf76d47d-f0fe-4ac0-8865-6a857fb1dcb8"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_27d62ac62249",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_d37780733f52",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 15,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 789 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 789
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 15,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_27d62ac62249",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "S02_Shillong_After_Dark.mp4"
+        ],
+        "audio_names": [
+          "S02_Shillong_After_Dark.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "S03_The_Road_to_the_Hills.mp4",
+      "media_pool_id": "36439582-503d-4c83-a9fc-486a7f5fb1db",
+      "media": {
+        "fps": 30.0,
+        "duration": 25.866667,
+        "frames": 776,
+        "width": 1080,
+        "height": 1920,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "S03_The_Road_to_the_Hills",
+        "id": "bd1aff31-b1b1-4676-827a-fc9ea3f92cb4",
+        "requested_name": "S03_The_Road_to_the_Hills",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_f8ba571e0b91",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_10def238a99e",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 137,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from 'S02_Shillong_After_Dark' to 'S03_The_Road_to_the_Hills' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 137,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_f8ba571e0b91",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_551f896a8ddc",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 1,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 1,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "c438dd8c-bc05-4950-b617-8213b86be1c8",
+            "name": "S03_The_Road_to_the_Hills.mp4"
+          },
+          {
+            "timeline_item_id": "02c47317-9247-4b53-ba43-8e9a44585b36",
+            "name": "S03_The_Road_to_the_Hills.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "S03_The_Road_to_the_Hills",
+                "id": "bd1aff31-b1b1-4676-827a-fc9ea3f92cb4"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "S03_The_Road_to_the_Hills",
+                "id": "bd1aff31-b1b1-4676-827a-fc9ea3f92cb4"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "c438dd8c-bc05-4950-b617-8213b86be1c8"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "02c47317-9247-4b53-ba43-8e9a44585b36"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_561ce2f377cb",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_814378825317",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 21,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 775 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 775
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 21,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_561ce2f377cb",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "S03_The_Road_to_the_Hills.mp4"
+        ],
+        "audio_names": [
+          "S03_The_Road_to_the_Hills.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "S04_Golden_Hour.mp4",
+      "media_pool_id": "6dc1b211-8c5b-4a47-9975-0772376ab04a",
+      "media": {
+        "fps": 30.0,
+        "duration": 30.4,
+        "frames": 912,
+        "width": 1080,
+        "height": 1920,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "S04_Golden_Hour",
+        "id": "b962c9f2-70af-43fa-82b0-bbd0a4055d3c",
+        "requested_name": "S04_Golden_Hour",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_3c91341d2cbb",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_7335b111a49c",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 143,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from 'S03_The_Road_to_the_Hills' to 'S04_Golden_Hour' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 143,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_3c91341d2cbb",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_41e120dafa52",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 2,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 2,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "ca7a9d47-9df3-49ef-b7c6-679af6f9f606",
+            "name": "S04_Golden_Hour.mp4"
+          },
+          {
+            "timeline_item_id": "27aa8757-ab03-48b9-b06a-e7d4ce29e32e",
+            "name": "S04_Golden_Hour.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "S04_Golden_Hour",
+                "id": "b962c9f2-70af-43fa-82b0-bbd0a4055d3c"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "S04_Golden_Hour",
+                "id": "b962c9f2-70af-43fa-82b0-bbd0a4055d3c"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "ca7a9d47-9df3-49ef-b7c6-679af6f9f606"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "27aa8757-ab03-48b9-b06a-e7d4ce29e32e"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_d43773563439",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_45a1657c3a85",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 14,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 911 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 911
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 14,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_d43773563439",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "S04_Golden_Hour.mp4"
+        ],
+        "audio_names": [
+          "S04_Golden_Hour.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "S05_Friends_on_the_Road.mp4",
+      "media_pool_id": "a024c757-dbfc-4071-b866-2fa828a98162",
+      "media": {
+        "fps": 30.0,
+        "duration": 26.9,
+        "frames": 807,
+        "width": 1080,
+        "height": 1920,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "S05_Friends_on_the_Road",
+        "id": "ef5a0c1d-3427-4531-ad1f-cf2eea2828cb",
+        "requested_name": "S05_Friends_on_the_Road",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_efaae826e030",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_850540aa1510",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 138,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from 'S04_Golden_Hour' to 'S05_Friends_on_the_Road' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 138,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_efaae826e030",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_3065deaec579",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 1,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 1,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "1c98c0a6-f48f-440c-a8c3-8e27df6d5e04",
+            "name": "S05_Friends_on_the_Road.mp4"
+          },
+          {
+            "timeline_item_id": "40002cda-2082-4968-9572-47d029ea5a72",
+            "name": "S05_Friends_on_the_Road.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "S05_Friends_on_the_Road",
+                "id": "ef5a0c1d-3427-4531-ad1f-cf2eea2828cb"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "S05_Friends_on_the_Road",
+                "id": "ef5a0c1d-3427-4531-ad1f-cf2eea2828cb"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "1c98c0a6-f48f-440c-a8c3-8e27df6d5e04"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "40002cda-2082-4968-9572-47d029ea5a72"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_fe3715a0bce8",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_9d5b46d7e060",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 17,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 806 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 806
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 17,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_fe3715a0bce8",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "S05_Friends_on_the_Road.mp4"
+        ],
+        "audio_names": [
+          "S05_Friends_on_the_Road.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "S06_Guwahati_City_Pulse.mp4",
+      "media_pool_id": "01376daf-f628-4c2d-9874-78b70c50e9c8",
+      "media": {
+        "fps": 30.0,
+        "duration": 28.633333,
+        "frames": 859,
+        "width": 1080,
+        "height": 1920,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "S06_Guwahati_City_Pulse",
+        "id": "2dfbdd9f-cb6d-43d2-acaf-e6400fdb987f",
+        "requested_name": "S06_Guwahati_City_Pulse",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_61806a98c434",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_4d8ab6b1dee7",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 141,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from 'S05_Friends_on_the_Road' to 'S06_Guwahati_City_Pulse' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 141,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_61806a98c434",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_31833785be5b",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 2,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 2,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "45a66061-ef38-4c09-8075-0957871f7343",
+            "name": "S06_Guwahati_City_Pulse.mp4"
+          },
+          {
+            "timeline_item_id": "e956b5b0-816f-4dc1-a082-70c24d59fd16",
+            "name": "S06_Guwahati_City_Pulse.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "S06_Guwahati_City_Pulse",
+                "id": "2dfbdd9f-cb6d-43d2-acaf-e6400fdb987f"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "S06_Guwahati_City_Pulse",
+                "id": "2dfbdd9f-cb6d-43d2-acaf-e6400fdb987f"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "45a66061-ef38-4c09-8075-0957871f7343"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "e956b5b0-816f-4dc1-a082-70c24d59fd16"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_8323b4525a73",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_38b0f18c84df",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 17,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 858 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 858
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 17,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_8323b4525a73",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "S06_Guwahati_City_Pulse.mp4"
+        ],
+        "audio_names": [
+          "S06_Guwahati_City_Pulse.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "S07_Monsoon_Mood.mp4",
+      "media_pool_id": "8613f6c8-c429-4144-81eb-2719086b71e6",
+      "media": {
+        "fps": 30.0,
+        "duration": 30.033333,
+        "frames": 901,
+        "width": 1080,
+        "height": 1920,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "S07_Monsoon_Mood",
+        "id": "7440902e-ef55-4419-b0ae-8c9fcc63f8cc",
+        "requested_name": "S07_Monsoon_Mood",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_fd94dffa7ee5",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_93b6b1bb6f0f",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 147,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from 'S06_Guwahati_City_Pulse' to 'S07_Monsoon_Mood' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 147,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_fd94dffa7ee5",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_2309ecdc0401",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 3,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 3,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "e427e71c-634b-4c40-b927-31dc8df695de",
+            "name": "S07_Monsoon_Mood.mp4"
+          },
+          {
+            "timeline_item_id": "a086a996-632c-477e-ad9e-8cd6a9cc7359",
+            "name": "S07_Monsoon_Mood.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "S07_Monsoon_Mood",
+                "id": "7440902e-ef55-4419-b0ae-8c9fcc63f8cc"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "S07_Monsoon_Mood",
+                "id": "7440902e-ef55-4419-b0ae-8c9fcc63f8cc"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "e427e71c-634b-4c40-b927-31dc8df695de"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "a086a996-632c-477e-ad9e-8cd6a9cc7359"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_842315baa59a",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_e0115913ed5f",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 15,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 900 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 900
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 15,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_842315baa59a",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "S07_Monsoon_Mood.mp4"
+        ],
+        "audio_names": [
+          "S07_Monsoon_Mood.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "S08_Culture_in_Colour.mp4",
+      "media_pool_id": "978c92c7-3574-4fc3-aa85-94a7f617491f",
+      "media": {
+        "fps": 30.0,
+        "duration": 26.9,
+        "frames": 807,
+        "width": 1080,
+        "height": 1920,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "S08_Culture_in_Colour",
+        "id": "9d97854f-9184-46f9-acd1-d72128aa1e52",
+        "requested_name": "S08_Culture_in_Colour",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_eecd62b264c0",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_625b29ea4b32",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 147,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from 'S07_Monsoon_Mood' to 'S08_Culture_in_Colour' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 147,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_eecd62b264c0",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_780279cc04b6",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 3,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 3,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "e4c16c4a-5647-48de-9e8c-7f133db82518",
+            "name": "S08_Culture_in_Colour.mp4"
+          },
+          {
+            "timeline_item_id": "b5bb163d-a447-4f0a-b420-fdb1a8efb850",
+            "name": "S08_Culture_in_Colour.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "S08_Culture_in_Colour",
+                "id": "9d97854f-9184-46f9-acd1-d72128aa1e52"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "S08_Culture_in_Colour",
+                "id": "9d97854f-9184-46f9-acd1-d72128aa1e52"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "e4c16c4a-5647-48de-9e8c-7f133db82518"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "b5bb163d-a447-4f0a-b420-fdb1a8efb850"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_1a7192f76a9c",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_5cf54c07db67",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 17,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 806 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 806
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 17,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_1a7192f76a9c",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "S08_Culture_in_Colour.mp4"
+        ],
+        "audio_names": [
+          "S08_Culture_in_Colour.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "S09_River_Reset.mp4",
+      "media_pool_id": "ecc213ff-baae-422b-a56a-6ff1de47ef61",
+      "media": {
+        "fps": 30.0,
+        "duration": 28.533333,
+        "frames": 856,
+        "width": 1080,
+        "height": 1920,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "S09_River_Reset",
+        "id": "afbc2363-81b4-44fd-b7ce-f8359c345f31",
+        "requested_name": "S09_River_Reset",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_ff212460cff2",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_313d41e1f206",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 138,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from 'S08_Culture_in_Colour' to 'S09_River_Reset' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 138,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_ff212460cff2",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_70213f9c9365",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 3,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 3,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "6b059939-91e9-469e-a751-736cbff39a1d",
+            "name": "S09_River_Reset.mp4"
+          },
+          {
+            "timeline_item_id": "c303503b-ca44-44d8-92e5-895edbce494b",
+            "name": "S09_River_Reset.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "S09_River_Reset",
+                "id": "afbc2363-81b4-44fd-b7ce-f8359c345f31"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "S09_River_Reset",
+                "id": "afbc2363-81b4-44fd-b7ce-f8359c345f31"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "6b059939-91e9-469e-a751-736cbff39a1d"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "c303503b-ca44-44d8-92e5-895edbce494b"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_f90328c576cd",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_438c232cbc37",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 15,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 855 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 855
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 15,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_f90328c576cd",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "S09_River_Reset.mp4"
+        ],
+        "audio_names": [
+          "S09_River_Reset.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "S10_The_Journey_Home.mp4",
+      "media_pool_id": "d8c0cc09-59f4-4e5a-8ea7-69c59c9a793b",
+      "media": {
+        "fps": 30.0,
+        "duration": 30.9,
+        "frames": 927,
+        "width": 1080,
+        "height": 1920,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "S10_The_Journey_Home",
+        "id": "2b88587d-bb3f-4c7b-b7ce-f621bf3228ca",
+        "requested_name": "S10_The_Journey_Home",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_40c26a1762f2",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_47ea45ca62ed",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 142,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from 'S09_River_Reset' to 'S10_The_Journey_Home' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 142,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_40c26a1762f2",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_3ca857c6cae1",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 3,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 3,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "aad8c4e0-e49b-407d-8180-c839a27a6799",
+            "name": "S10_The_Journey_Home.mp4"
+          },
+          {
+            "timeline_item_id": "388efcd8-766a-4618-8d4c-6344b778fbc3",
+            "name": "S10_The_Journey_Home.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "S10_The_Journey_Home",
+                "id": "2b88587d-bb3f-4c7b-b7ce-f621bf3228ca"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "S10_The_Journey_Home",
+                "id": "2b88587d-bb3f-4c7b-b7ce-f621bf3228ca"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "aad8c4e0-e49b-407d-8180-c839a27a6799"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "388efcd8-766a-4618-8d4c-6344b778fbc3"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_1150ab48c9f1",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_03cf8dd30ebb",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 14,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 926 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 926
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 14,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_1150ab48c9f1",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "S10_The_Journey_Home.mp4"
+        ],
+        "audio_names": [
+          "S10_The_Journey_Home.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "S11_Memories_in_Monochrome.mp4",
+      "media_pool_id": "7d61bd63-9c18-46d1-b3ef-92edf8be1f04",
+      "media": {
+        "fps": 30.0,
+        "duration": 29.5,
+        "frames": 885,
+        "width": 1080,
+        "height": 1920,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "S11_Memories_in_Monochrome",
+        "id": "0fdcc2ee-306f-4cc3-abe9-9070ad70b9fe",
+        "requested_name": "S11_Memories_in_Monochrome",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_31b29aa1b3eb",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_ba1bf8e50135",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 144,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from 'S10_The_Journey_Home' to 'S11_Memories_in_Monochrome' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 144,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_31b29aa1b3eb",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_a95f0c93f03d",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 3,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 3,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "1102dad0-ec9d-4eb9-b4d1-9fdae1aada6d",
+            "name": "S11_Memories_in_Monochrome.mp4"
+          },
+          {
+            "timeline_item_id": "235508b6-22cb-4e5a-b331-5c223ba741fd",
+            "name": "S11_Memories_in_Monochrome.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "S11_Memories_in_Monochrome",
+                "id": "0fdcc2ee-306f-4cc3-abe9-9070ad70b9fe"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "S11_Memories_in_Monochrome",
+                "id": "0fdcc2ee-306f-4cc3-abe9-9070ad70b9fe"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "1102dad0-ec9d-4eb9-b4d1-9fdae1aada6d"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "235508b6-22cb-4e5a-b331-5c223ba741fd"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_c3dfa122ae0f",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_e2e624d1f56b",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 18,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 884 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 884
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 18,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_c3dfa122ae0f",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "S11_Memories_in_Monochrome.mp4"
+        ],
+        "audio_names": [
+          "S11_Memories_in_Monochrome.mp4"
+        ]
+      },
+      "verified": true
+    },
+    {
+      "file": "S12_The_Trip_in_Frames.mp4",
+      "media_pool_id": "f48f7e1b-3032-480a-a956-b23661adb29a",
+      "media": {
+        "fps": 30.0,
+        "duration": 29.0,
+        "frames": 870,
+        "width": 1080,
+        "height": 1920,
+        "audio": true
+      },
+      "create_timeline": {
+        "success": true,
+        "name": "S12_The_Trip_in_Frames",
+        "id": "1c0fcae1-f66c-4b3a-a71d-70644e879068",
+        "requested_name": "S12_The_Trip_in_Frames",
+        "created_new": true,
+        "versioned_name": false,
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_d189bb12608b",
+        "security": {
+          "risk_level": "low",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.create_timeline",
+          "execution_id": "exec_48a8aa911aad",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 150,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.create_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": false,
+              "baseline_reset": true,
+              "reset_on": "timeline_name",
+              "notice": "Drift not evaluated: timeline_name changed from 'S11_Memories_in_Monochrome' to 'S12_The_Trip_in_Frames' during 'create_timeline', so the pre-state duration is no longer a baseline for the post-state duration."
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 150,
+              "risk_level": "low"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_d189bb12608b",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "set_current": {
+        "success": true,
+        "_operation": {
+          "status": "success",
+          "operation": "timeline.set_current",
+          "execution_id": "exec_e13dea5b4021",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 4,
+          "lifecycle": {
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 4,
+              "risk_level": "medium"
+            }
+          }
+        }
+      },
+      "append": {
+        "success": true,
+        "count": 2,
+        "items": [
+          {
+            "timeline_item_id": "606842ae-781b-4092-990f-0bea5da4c814",
+            "name": "S12_The_Trip_in_Frames.mp4"
+          },
+          {
+            "timeline_item_id": "7d663263-d6ff-4ae8-883f-27d174041254",
+            "name": "S12_The_Trip_in_Frames.mp4"
+          }
+        ],
+        "verified_operation": {
+          "name": "media_pool.append_to_timeline",
+          "preflight": {
+            "ok": true,
+            "current_timeline_available": true,
+            "expected_item_count_delta": 2
+          },
+          "requested": {
+            "mode": "clip_infos",
+            "clip_info_count": 2,
+            "expected_count": 2
+          },
+          "execution": {
+            "api": "MediaPool.AppendToTimeline",
+            "attempted": true,
+            "success": true
+          },
+          "readback": {
+            "before": {
+              "available": true,
+              "timeline": {
+                "name": "S12_The_Trip_in_Frames",
+                "id": "1c0fcae1-f66c-4b3a-a71d-70644e879068"
+              },
+              "item_count": 0,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 0,
+                      "item_ids": []
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "after": {
+              "available": true,
+              "timeline": {
+                "name": "S12_The_Trip_in_Frames",
+                "id": "1c0fcae1-f66c-4b3a-a71d-70644e879068"
+              },
+              "item_count": 2,
+              "tracks": {
+                "video": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "606842ae-781b-4092-990f-0bea5da4c814"
+                      ]
+                    }
+                  ]
+                },
+                "audio": {
+                  "track_count": 1,
+                  "tracks": [
+                    {
+                      "track_index": 1,
+                      "item_count": 1,
+                      "item_ids": [
+                        "7d663263-d6ff-4ae8-883f-27d174041254"
+                      ]
+                    }
+                  ]
+                },
+                "subtitle": {
+                  "track_count": 0,
+                  "tracks": []
+                }
+              },
+              "warnings": []
+            },
+            "before_item_count": 0,
+            "after_item_count": 2,
+            "item_count_delta": 2,
+            "expected_item_count_delta": 2
+          },
+          "verified": true,
+          "verification_status": "readback_verified",
+          "journal_event": {
+            "type": "timeline.appended",
+            "success": true,
+            "verified": true,
+            "expected_count": 2,
+            "item_count_delta": 2
+          }
+        },
+        "_versioning": {
+          "analysis_run_id": "run_fcb84ebd84b2",
+          "category": "media_pool",
+          "initiator": "auto"
+        },
+        "operation_id": "op_40f2ee8b6627",
+        "security": {
+          "risk_level": "medium",
+          "risk_established": true,
+          "safe_mode": false,
+          "blocked": false
+        },
+        "_operation": {
+          "status": "success",
+          "operation": "media_pool.append_to_timeline",
+          "execution_id": "exec_25bcda70f172",
+          "verification": {
+            "status": "unverified",
+            "checks": [],
+            "contradiction": false
+          },
+          "duration_ms": 14,
+          "run_id": "run_fcb84ebd84b2",
+          "lifecycle": {
+            "readback_verification": {
+              "readback_checked": false,
+              "status": "unverified",
+              "notice": "Destructive operation media_pool.append_to_timeline completed without readback verification"
+            },
+            "drift_detection": {
+              "drift_detected": true,
+              "drift_warnings": [
+                "Timeline duration drifted unexpectedly from 0 to 869 frames during non-duration altering action 'append_to_timeline'"
+              ],
+              "duration_delta_frames": 869
+            },
+            "provenance_trace": {
+              "execution_id": null,
+              "duration_ms": 14,
+              "risk_level": "medium"
+            },
+            "operation_log": {
+              "logged": true,
+              "operation_id": "op_40f2ee8b6627",
+              "path": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\logs\\operation-log.jsonl"
+            }
+          }
+        }
+      },
+      "readback": {
+        "video_count": 1,
+        "audio_count": 1,
+        "video_names": [
+          "S12_The_Trip_in_Frames.mp4"
+        ],
+        "audio_names": [
+          "S12_The_Trip_in_Frames.mp4"
+        ]
+      },
+      "verified": true
+    }
+  ],
+  "save_previous": {
+    "success": true,
+    "_operation": {
+      "status": "success",
+      "operation": "project_manager.save",
+      "execution_id": "exec_046d944a4633",
+      "verification": {
+        "status": "unverified",
+        "checks": [],
+        "contradiction": false
+      },
+      "duration_ms": 5,
+      "lifecycle": {
+        "provenance_trace": {
+          "execution_id": null,
+          "duration_ms": 5,
+          "risk_level": "medium"
+        }
+      }
+    }
+  },
+  "create_project": {
+    "success": true,
+    "project": {
+      "name": "_mcp_morning_v2_shorts_20261117",
+      "id": "71333bec-5f4b-4a07-9698-15f0d75696fb"
+    },
+    "name": "_mcp_morning_v2_shorts_20261117",
+    "_operation": {
+      "status": "success",
+      "operation": "project_manager.safe_project_create",
+      "execution_id": "exec_9dba95b14a3c",
+      "verification": {
+        "status": "unverified",
+        "checks": [],
+        "contradiction": false
+      },
+      "duration_ms": 257,
+      "lifecycle": {
+        "drift_detection": {
+          "drift_detected": false,
+          "baseline_reset": true,
+          "reset_on": "project_name",
+          "notice": "Drift not evaluated: project_name changed from '_mcp_morning_v2_longform_20261117' to '_mcp_morning_v2_shorts_20261117' during 'safe_project_create', so the pre-state duration is no longer a baseline for the post-state duration."
+        },
+        "provenance_trace": {
+          "execution_id": null,
+          "duration_ms": 257,
+          "risk_level": "medium"
+        }
+      }
+    }
+  },
+  "settings": {
+    "timelineFrameRate": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_0860359223bf",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 0,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 0,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "timelinePlaybackFrameRate": {
+      "success": false,
+      "known_limitation": {
+        "symbol": "Project.SetSetting('timelinePlaybackFrameRate')",
+        "reality": "Returns False for every value form tried (string, int, float), both before and after a timeline exists, so the playback frame rate cannot be set from the API at all. Reported by a community contributor against Resolve Studio while assembling a vertical timeline (PR #99), and independently on Resolve 20.2 against a freshly created project whose timeline rate already read 60 (issue #141) \u2014 so a matching timelineFrameRate does not unlock the write.",
+        "recommended": "Ask the user to set it in Project Settings > Master Settings > Playback frame rate as a SETUP step, before any timeline exists. Read it back to confirm; do not report it as set on the strength of the call alone. The issue #141 reporter's workaround is worth passing on for repeat setups: duplicate a project that already carries the wanted playback rate rather than creating one and trying to write it.",
+        "ledger_verified_on": "DaVinci Resolve Studio 21.0.2"
+      },
+      "_operation": {
+        "status": "failed",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_3df323ab228a",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 1,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 1,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "timelineResolutionWidth": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_5ba909503fa3",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 0,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 0,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "timelineResolutionHeight": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_ed46f50b6b77",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 0,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 0,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "timelineOutputResolutionWidth": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_89c88c172b30",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 0,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 0,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "timelineOutputResolutionHeight": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_1fd978bf1693",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 0,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 0,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "colorScienceMode": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_bc2dec64ef5b",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 0,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 0,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "isAutoColorManage": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_0f5cb8bb3a07",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 0,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 0,
+            "risk_level": "medium"
+          }
+        }
+      }
+    },
+    "colorSpaceOutput": {
+      "success": true,
+      "_operation": {
+        "status": "success",
+        "operation": "project_settings.set_setting",
+        "execution_id": "exec_0e301ff092d4",
+        "verification": {
+          "status": "unverified",
+          "checks": [],
+          "contradiction": false
+        },
+        "duration_ms": 0,
+        "lifecycle": {
+          "provenance_trace": {
+            "execution_id": null,
+            "duration_ms": 0,
+            "risk_level": "medium"
+          }
+        }
+      }
+    }
+  },
+  "import": {
+    "success": true,
+    "imported": 12,
+    "clips": [
+      {
+        "name": "S02_Shillong_After_Dark.mp4",
+        "id": "636a0a14-596d-4054-8576-c05cb936a809",
+        "media_id": "8213b953-36c4-495e-8adf-eaaa0688670d",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S02_Shillong_After_Dark.mp4",
+        "type": "Video + Audio",
+        "duration": "00:00:26:10"
+      },
+      {
+        "name": "S01_Meghalaya_in_Motion.mp4",
+        "id": "07a25686-1d7c-406c-94f8-487343d83887",
+        "media_id": "d5f46d4f-66fa-40cb-b68a-bea9db04d2e5",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S01_Meghalaya_in_Motion.mp4",
+        "type": "Video + Audio",
+        "duration": "00:00:27:16"
+      },
+      {
+        "name": "S10_The_Journey_Home.mp4",
+        "id": "d8c0cc09-59f4-4e5a-8ea7-69c59c9a793b",
+        "media_id": "5ee6f9b0-d3e4-4463-bb49-798d3d1f78d1",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S10_The_Journey_Home.mp4",
+        "type": "Video + Audio",
+        "duration": "00:00:30:27"
+      },
+      {
+        "name": "S07_Monsoon_Mood.mp4",
+        "id": "8613f6c8-c429-4144-81eb-2719086b71e6",
+        "media_id": "37cafcc1-0253-4201-bf93-01bf9a4c1edb",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S07_Monsoon_Mood.mp4",
+        "type": "Video + Audio",
+        "duration": "00:00:30:01"
+      },
+      {
+        "name": "S04_Golden_Hour.mp4",
+        "id": "6dc1b211-8c5b-4a47-9975-0772376ab04a",
+        "media_id": "43121624-d8ed-4fbb-8112-b77a1ae2b1e2",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S04_Golden_Hour.mp4",
+        "type": "Video + Audio",
+        "duration": "00:00:30:12"
+      },
+      {
+        "name": "S12_The_Trip_in_Frames.mp4",
+        "id": "f48f7e1b-3032-480a-a956-b23661adb29a",
+        "media_id": "9479c742-41fd-4b03-b59a-710755b1acb4",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S12_The_Trip_in_Frames.mp4",
+        "type": "Video + Audio",
+        "duration": "00:00:29:00"
+      },
+      {
+        "name": "S09_River_Reset.mp4",
+        "id": "ecc213ff-baae-422b-a56a-6ff1de47ef61",
+        "media_id": "0d9660c1-40f3-4fea-ac7e-b9d5e149c39b",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S09_River_Reset.mp4",
+        "type": "Video + Audio",
+        "duration": "00:00:28:16"
+      },
+      {
+        "name": "S08_Culture_in_Colour.mp4",
+        "id": "978c92c7-3574-4fc3-aa85-94a7f617491f",
+        "media_id": "3c8fda02-ac86-4d8b-86e2-ea23d543def1",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S08_Culture_in_Colour.mp4",
+        "type": "Video + Audio",
+        "duration": "00:00:26:27"
+      },
+      {
+        "name": "S06_Guwahati_City_Pulse.mp4",
+        "id": "01376daf-f628-4c2d-9874-78b70c50e9c8",
+        "media_id": "c1e47567-6e9c-4e87-9479-7b78ad5dd20d",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S06_Guwahati_City_Pulse.mp4",
+        "type": "Video + Audio",
+        "duration": "00:00:28:19"
+      },
+      {
+        "name": "S03_The_Road_to_the_Hills.mp4",
+        "id": "36439582-503d-4c83-a9fc-486a7f5fb1db",
+        "media_id": "555a848c-c65d-4c29-8a65-7a0af7fbdafc",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S03_The_Road_to_the_Hills.mp4",
+        "type": "Video + Audio",
+        "duration": "00:00:25:26"
+      },
+      {
+        "name": "S11_Memories_in_Monochrome.mp4",
+        "id": "7d61bd63-9c18-46d1-b3ef-92edf8be1f04",
+        "media_id": "d9667474-d41a-4a22-8d51-a1152764c098",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S11_Memories_in_Monochrome.mp4",
+        "type": "Video + Audio",
+        "duration": "00:00:29:15"
+      },
+      {
+        "name": "S05_Friends_on_the_Road.mp4",
+        "id": "a024c757-dbfc-4071-b866-2fa828a98162",
+        "media_id": "6cd52f9e-165a-486e-945f-c3ff8036fa2b",
+        "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S05_Friends_on_the_Road.mp4",
+        "type": "Video + Audio",
+        "duration": "00:00:26:27"
+      }
+    ],
+    "_operation": {
+      "status": "success",
+      "operation": "media_pool.safe_import_media",
+      "execution_id": "exec_37f5835500fa",
+      "verification": {
+        "status": "unverified",
+        "checks": [],
+        "contradiction": false
+      },
+      "duration_ms": 1233,
+      "lifecycle": {
+        "provenance_trace": {
+          "execution_id": null,
+          "duration_ms": 1233,
+          "risk_level": "medium"
+        }
+      }
+    }
+  },
+  "imported_count": 12,
+  "save": {
+    "success": true,
+    "_operation": {
+      "status": "success",
+      "operation": "project_manager.save",
+      "execution_id": "exec_1443314ad5e6",
+      "verification": {
+        "status": "unverified",
+        "checks": [],
+        "contradiction": false
+      },
+      "duration_ms": 13,
+      "lifecycle": {
+        "provenance_trace": {
+          "execution_id": null,
+          "duration_ms": 13,
+          "risk_level": "medium"
+        }
+      }
+    }
+  },
+  "export_project": {
+    "success": true,
+    "_operation": {
+      "status": "success",
+      "operation": "project_manager.export_project",
+      "execution_id": "exec_8184b370e4e5",
+      "verification": {
+        "status": "unverified",
+        "checks": [],
+        "contradiction": false
+      },
+      "duration_ms": 85,
+      "lifecycle": {
+        "provenance_trace": {
+          "execution_id": null,
+          "duration_ms": 85,
+          "risk_level": "low"
+        }
+      }
+    }
+  },
+  "drp": {
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\02_Resolve_Project\\Morning_V2_Native\\_mcp_morning_v2_shorts_20261117.drp",
+    "exists": true,
+    "bytes": 174173
+  },
+  "verified_count": 12,
+  "total": 12
+}

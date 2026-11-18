@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-11-16T16:26:48",
+  "source": "C:\\davinci ai",
+  "asset_count": 144,
+  "video_count": 59,
+  "photo_count": 85,
+  "scene_count": 192,
+  "errors": 0,
+  "total_video_minutes": 44.35,
+  "manifest": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\workspace\\scans\\20261116_161410\\media_manifest.json",
+  "scene_catalog": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\workspace\\scans\\20261116_161410\\scene_catalog.json",
+  "contact_sheet": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\workspace\\scans\\20261116_161410\\contact_sheet.jpg",
+  "hashes_enabled": false
+}

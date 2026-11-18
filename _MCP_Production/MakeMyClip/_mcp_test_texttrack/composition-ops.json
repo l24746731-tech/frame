@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "rev": 2,
+  "cursor": 1,
+  "entries": [
+    {
+      "id": "dop_6ea2955f",
+      "label": "addTrack+addClip+addClip+addTrack+addClip+addTransition",
+      "forward": [
+        {
+          "op": "addTrack",
+          "track": {
+            "id": "v0",
+            "kind": "video",
+            "clips": [],
+            "transitions": [],
+            "muted": false
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "a",
+            "startSec": 0,
+            "effects": [],
+            "mediaId": "m_fb40e34c6c1d",
+            "sourceInSec": 2,
+            "sourceOutSec": 7
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "b",
+            "startSec": 5,
+            "effects": [],
+            "mediaId": "m_2a96d6fe4d8a",
+            "sourceInSec": 2,
+            "sourceOutSec": 7
+          }
+        },
+        {
+          "op": "addTrack",
+          "track": {
+            "id": "t1",
+            "kind": "video",
+            "clips": [],
+            "transitions": [],
+            "muted": false
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "t1",
+          "clip": {
+            "kind": "text",
+            "id": "title",
+            "startSec": 0.5,
+            "effects": [],
+            "text": "TEST TITLE",
+            "durationSec": 3,
+            "style": {
+              "fontSize": 48,
+              "color": "white",
+              "background": null,
+              "anchor": "center"
+            }
+          }
+        },
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "a",
+            "kind": "dissolve",
+            "durationSec": 0.25
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "a"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "title"
+        },
+        {
+          "op": "removeTrack",
+          "trackId": "t1"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "b"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "a"
+        },
+        {
+          "op": "removeTrack",
+          "trackId": "v0"
+        }
+      ]
+    }
+  ]
+}

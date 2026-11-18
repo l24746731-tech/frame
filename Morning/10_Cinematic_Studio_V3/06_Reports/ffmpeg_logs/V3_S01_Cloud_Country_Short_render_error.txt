@@ -1,0 +1,33 @@
+[hevc @ 000002227b877e80] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000002227b879840] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000002227b879fc0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[Parsed_xfade_91 @ 00000222178a1280] First input link main timebase (1/1000000) do not match the corresponding second input link xfade timebase (1/30)
+[Parsed_xfade_91 @ 00000222178a1280] Failed to configure output pad on Parsed_xfade_91
+[fc#0 @ 00000222777da100] Error reinitializing filters!
+[fc#0 @ 00000222777da100] Task finished with error code: -22 (Invalid argument)
+[fc#0 @ 00000222777da100] Terminating thread with return code -22 (Invalid argument)
+[vost#0:0/h264_nvenc @ 0000022279b49b40] [enc:h264_nvenc @ 0000022279d91340] Could not open encoder before EOF
+[vost#0:0/h264_nvenc @ 0000022279b49b40] Task finished with error code: -22 (Invalid argument)
+[aost#0:1/aac @ 0000022279b1a280] [enc:aac @ 0000022279d92b40] Could not open encoder before EOF
+[aost#0:1/aac @ 0000022279b1a280] Task finished with error code: -22 (Invalid argument)
+[aost#0:1/aac @ 0000022279b1a280] Terminating thread with return code -22 (Invalid argument)
+[vost#0:0/h264_nvenc @ 0000022279b49b40] Terminating thread with return code -22 (Invalid argument)
+[out#0/mp4 @ 00000222799589c0] Nothing was written into output file, because at least one of its streams received no packets.
+
+NVENC fallback:
+[vost#0:0/libx264 @ 000001ec35e73680] Multiple -pix_fmt options specified for stream 0, only the last option '-pix_fmt yuv420p' will be used.
+[hevc @ 000001ec39ec5700] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001ec39ec44c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001ec39ec5ac0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[Parsed_xfade_91 @ 000001ec55f237c0] First input link main timebase (1/1000000) do not match the corresponding second input link xfade timebase (1/30)
+[Parsed_xfade_91 @ 000001ec55f237c0] Failed to configure output pad on Parsed_xfade_91
+[fc#0 @ 000001ec35daaf40] Error reinitializing filters!
+[fc#0 @ 000001ec35daaf40] Task finished with error code: -22 (Invalid argument)
+[fc#0 @ 000001ec35daaf40] Terminating thread with return code -22 (Invalid argument)
+[aost#0:1/aac @ 000001ec37acc880] [enc:aac @ 000001ec382511c0] Could not open encoder before EOF
+[aost#0:1/aac @ 000001ec37acc880] Task finished with error code: -22 (Invalid argument)
+[vost#0:0/libx264 @ 000001ec35e73680] [enc:libx264 @ 000001ec38251040] Could not open encoder before EOF
+[vost#0:0/libx264 @ 000001ec35e73680] Task finished with error code: -22 (Invalid argument)
+[vost#0:0/libx264 @ 000001ec35e73680] Terminating thread with return code -22 (Invalid argument)
+[aost#0:1/aac @ 000001ec37acc880] Terminating thread with return code -22 (Invalid argument)
+[out#0/mp4 @ 000001ec37acba40] Nothing was written into output file, because at least one of its streams received no packets.

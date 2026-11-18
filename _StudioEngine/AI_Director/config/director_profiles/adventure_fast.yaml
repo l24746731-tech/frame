@@ -1,0 +1,19 @@
+name: adventure_fast
+description: Energetic adventure travel film with purposeful kinetic pacing and strong movement.
+goals:
+  - open immediately with the strongest action or landscape shot
+  - use movement, roads, arrivals and changing viewpoints to propel the edit
+  - maintain shot variety and coherent geography
+  - accelerate during action passages and breathe between peaks
+  - finish with a decisive visual payoff
+preferences:
+  chronology: flexible
+  visual_variety: very_high
+  natural_audio: important
+  duplicate_shots: avoid
+  pace: fast
+avoid:
+  - random cuts without visual or rhythmic motivation
+  - overusing speed ramps
+  - cutting away before an action resolves
+  - repetitive aerial or wide shots

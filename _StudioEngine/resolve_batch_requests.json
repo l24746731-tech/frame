@@ -1,0 +1,49 @@
+﻿[
+    {
+        "args":  {
+                     "params":  {
+                                    "name":  "_mcp_gm_longs_20261115"
+                                },
+                     "action":  "load"
+                 },
+        "tool":  "project_manager"
+    },
+    {
+        "args":  {
+                     "params":  {
+                                    "path":  "C:\\Users\\AMITHR~1\\AppData\\Local\\Temp\\AIStudio_Longs_Existing_Final.drp",
+                                    "name":  "_mcp_gm_longs_20261115",
+                                    "dry_run":  false,
+                                    "with_stills_and_luts":  true
+                                },
+                     "action":  "safe_project_export"
+                 },
+        "tool":  "project_manager"
+    },
+    {
+        "args":  {
+                     "params":  {
+                                    "path":  "C:\\Users\\AMITHR~1\\AppData\\Local\\Temp\\AIStudio_Longs_Existing_Final.drp",
+                                    "name":  "_mcp_ai_studio_longs_base",
+                                    "dry_run":  false
+                                },
+                     "action":  "safe_project_import"
+                 },
+        "tool":  "project_manager"
+    },
+    {
+        "args":  {
+                     "params":  {
+                                    "name":  "_mcp_ai_studio_longs_base"
+                                },
+                     "action":  "load"
+                 },
+        "tool":  "project_manager"
+    },
+    {
+        "args":  {
+                     "action":  "list"
+                 },
+        "tool":  "timeline"
+    }
+]

@@ -1,0 +1,147 @@
+{
+  "rev": 40,
+  "durationSec": 34.5,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_3a0dc463",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "GUWAHATI CITY PULSE"
+        },
+        {
+          "id": "clip_f939711d",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 6.5,
+          "durationSec": 4,
+          "label": "m_4c650a8f293d"
+        },
+        {
+          "id": "clip_9068af40",
+          "kind": "media",
+          "startSec": 6.5,
+          "endSec": 10.5,
+          "durationSec": 4,
+          "label": "m_ecb0bc0d42a1"
+        },
+        {
+          "id": "clip_a4607074",
+          "kind": "media",
+          "startSec": 10.5,
+          "endSec": 14.5,
+          "durationSec": 4,
+          "label": "m_2784b7f24704"
+        },
+        {
+          "id": "clip_036a5ffe",
+          "kind": "media",
+          "startSec": 14.5,
+          "endSec": 18.5,
+          "durationSec": 4,
+          "label": "m_d76faf2f4356"
+        },
+        {
+          "id": "clip_c50e6c1f",
+          "kind": "media",
+          "startSec": 18.5,
+          "endSec": 22.5,
+          "durationSec": 4,
+          "label": "m_082ee791ac99"
+        },
+        {
+          "id": "clip_f4bc10b1",
+          "kind": "media",
+          "startSec": 22.5,
+          "endSec": 26.5,
+          "durationSec": 4,
+          "label": "m_370cacf51a99"
+        },
+        {
+          "id": "clip_e021058f",
+          "kind": "media",
+          "startSec": 26.5,
+          "endSec": 29.3,
+          "durationSec": 2.8,
+          "label": "m_a064828462d1"
+        },
+        {
+          "id": "clip_1426541e",
+          "kind": "media",
+          "startSec": 29.3,
+          "endSec": 32.1,
+          "durationSec": 2.8,
+          "label": "m_36d15d951de2"
+        },
+        {
+          "id": "clip_daea7be1",
+          "kind": "text",
+          "startSec": 32.1,
+          "endSec": 34.5,
+          "durationSec": 2.4,
+          "label": "A CITY IN MOTION"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_036a5ffe",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_1426541e",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_3a0dc463",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_9068af40",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_a4607074",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_c50e6c1f",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_e021058f",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f4bc10b1",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f939711d",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}

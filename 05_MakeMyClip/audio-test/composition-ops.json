@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "rev": 2,
+  "cursor": 1,
+  "entries": [
+    {
+      "id": "dop_a5abef68",
+      "label": "addTrack+addClip",
+      "forward": [
+        {
+          "op": "addTrack",
+          "track": {
+            "id": "v0",
+            "kind": "video",
+            "clips": [],
+            "transitions": [],
+            "muted": false
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_f49f005c",
+            "startSec": 0,
+            "effects": [],
+            "mediaId": "m_4140dffb16b1",
+            "sourceInSec": 0,
+            "sourceOutSec": 10
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_f49f005c"
+        },
+        {
+          "op": "removeTrack",
+          "trackId": "v0"
+        }
+      ]
+    }
+  ]
+}

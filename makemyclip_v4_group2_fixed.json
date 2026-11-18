@@ -1,0 +1,38 @@
+[
+  {
+    "id": "03_Monsoon_Miles",
+    "ok": true,
+    "segments_added": 20,
+    "segments_dropped": [],
+    "durationSec": 111.2,
+    "canvas": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 24
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\03_Monsoon_Miles\\03_Monsoon_Miles.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\03_Monsoon_Miles\\03_Monsoon_Miles.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\03_Monsoon_Miles"
+  },
+  {
+    "id": "04_People_Places_Memories",
+    "ok": true,
+    "segments_added": 27,
+    "segments_dropped": [],
+    "durationSec": 127.80000000000001,
+    "canvas": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 24
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\04_People_Places_Memories\\04_People_Places_Memories.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\04_People_Places_Memories\\04_People_Places_Memories.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\04_People_Places_Memories"
+  }
+]

@@ -1,0 +1,689 @@
+{
+  "created_at": "2026-11-17T09:54:12+05:30",
+  "workspace": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase",
+  "source_media_policy": "Original camera source footage is read-only. No original or prior master was overwritten.",
+  "outputs": [
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\Videos\\01_ANAMORPHIC_CINEMATIC_TRAILER.mp4",
+      "bytes": 72114927,
+      "sha256": "b929abe1c120e3fa7339ce6319305e9547bd3868baecd557ca67714656bbf87e",
+      "metadata": {
+        "duration_s": 42.5,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_space": "bt709",
+        "rotation": 0
+      },
+      "full_decode_pass": true,
+      "look": "cinematic",
+      "lut": "01_Natural_Cinematic.cube",
+      "music": "C:\\davinci ai\\_VideoProductionStudio\\02_Audio\\Vastness.mp3",
+      "title": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\01_ANAMORPHIC_CINEMATIC_TRAILER\\title.mp4",
+        "duration": 3.0,
+        "type": "blender_animated_title",
+        "source": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\02_VFX_Assets\\Blender_Title_Sequences\\V3_Title_Cloud_Country.mp4"
+      },
+      "shots": [
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\01_ANAMORPHIC_CINEMATIC_TRAILER\\shot_01.mp4",
+          "duration": 5.0,
+          "source": "C:\\davinci ai\\VID_20260824_235223085.mp4",
+          "start": 4.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\01_ANAMORPHIC_CINEMATIC_TRAILER\\shot_02.mp4",
+          "duration": 4.7,
+          "source": "C:\\davinci ai\\VID_20260825_170045871.mp4",
+          "start": 1.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\01_ANAMORPHIC_CINEMATIC_TRAILER\\shot_03.mp4",
+          "duration": 5.3,
+          "source": "C:\\davinci ai\\IMG_3406.MOV",
+          "start": 0.6
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\01_ANAMORPHIC_CINEMATIC_TRAILER\\shot_04.mp4",
+          "duration": 5.8,
+          "source": "C:\\davinci ai\\IMG_3407.MOV",
+          "start": 0.6
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\01_ANAMORPHIC_CINEMATIC_TRAILER\\shot_05.mp4",
+          "duration": 5.8,
+          "source": "C:\\davinci ai\\IMG_E3069.MOV",
+          "start": 52.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\01_ANAMORPHIC_CINEMATIC_TRAILER\\shot_06.mp4",
+          "duration": 5.2,
+          "source": "C:\\davinci ai\\IMG_2983.MOV",
+          "start": 8.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\01_ANAMORPHIC_CINEMATIC_TRAILER\\shot_07.mp4",
+          "duration": 4.183333,
+          "source": "C:\\davinci ai\\IMG_3287.MOV",
+          "start": 0.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\01_ANAMORPHIC_CINEMATIC_TRAILER\\shot_08.mp4",
+          "duration": 5.4,
+          "source": "C:\\davinci ai\\IMG_3044.MOV",
+          "start": 0.5
+        }
+      ],
+      "vfx": {
+        "light_leak_overlay": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\01_ANAMORPHIC_CINEMATIC_TRAILER\\light_leak.mp4",
+        "light_leak_opacity": 0.1,
+        "clip_effects": [
+          "Natural Cinematic LUT",
+          "2.39:1 letterbox",
+          "fine film grain",
+          "chromatic fringing",
+          "animated light-leak pass",
+          "Blender animated title"
+        ],
+        "transitions": [
+          {
+            "after_clip": 1,
+            "transition": "dissolve",
+            "duration_s": 0.48,
+            "offset_s": 2.52
+          },
+          {
+            "after_clip": 2,
+            "transition": "smoothleft",
+            "duration_s": 0.48,
+            "offset_s": 7.04
+          },
+          {
+            "after_clip": 3,
+            "transition": "fadegrays",
+            "duration_s": 0.48,
+            "offset_s": 11.26
+          },
+          {
+            "after_clip": 4,
+            "transition": "wipeleft",
+            "duration_s": 0.48,
+            "offset_s": 16.08
+          },
+          {
+            "after_clip": 5,
+            "transition": "fadeblack",
+            "duration_s": 0.48,
+            "offset_s": 21.4
+          },
+          {
+            "after_clip": 6,
+            "transition": "radial",
+            "duration_s": 0.48,
+            "offset_s": 26.72
+          },
+          {
+            "after_clip": 7,
+            "transition": "circleopen",
+            "duration_s": 0.48,
+            "offset_s": 31.44
+          },
+          {
+            "after_clip": 8,
+            "transition": "smoothright",
+            "duration_s": 0.48,
+            "offset_s": 35.1433
+          },
+          {
+            "after_clip": 9,
+            "transition": "dissolve",
+            "duration_s": 0.48,
+            "offset_s": 40.0633
+          }
+        ],
+        "anamorphic_letterbox": true
+      }
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\Videos\\02_MONSOON_EDGE_ADVENTURE.mp4",
+      "bytes": 130933759,
+      "sha256": "f11e038fbb4f664215941dc04c789b4bb8a4c6439f52137cdc557ea0b32fa660",
+      "metadata": {
+        "duration_s": 51.833333,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_space": "bt709",
+        "rotation": 0
+      },
+      "full_decode_pass": true,
+      "look": "adventure",
+      "lut": "03_Adventure_TealWarm.cube",
+      "music": "C:\\davinci ai\\_VideoProductionStudio\\02_Audio\\Epical_Drums_01.mp3",
+      "title": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\02_MONSOON_EDGE_ADVENTURE\\title.mp4",
+        "duration": 3.0,
+        "type": "blender_animated_title",
+        "source": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\10_Cinematic_Studio_V3\\02_VFX_Assets\\Blender_Title_Sequences\\V3_Title_Monsoon_Miles.mp4"
+      },
+      "shots": [
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\02_MONSOON_EDGE_ADVENTURE\\shot_01.mp4",
+          "duration": 5.8,
+          "source": "C:\\davinci ai\\IMG_3045.MOV",
+          "start": 86.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\02_MONSOON_EDGE_ADVENTURE\\shot_02.mp4",
+          "duration": 5.8,
+          "source": "C:\\davinci ai\\IMG_3063.MOV",
+          "start": 48.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\02_MONSOON_EDGE_ADVENTURE\\shot_03.mp4",
+          "duration": 5.8,
+          "source": "C:\\davinci ai\\IMG_3329.MOV",
+          "start": 55.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\02_MONSOON_EDGE_ADVENTURE\\shot_04.mp4",
+          "duration": 5.2,
+          "source": "C:\\davinci ai\\IMG_3330.MOV",
+          "start": 12.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\02_MONSOON_EDGE_ADVENTURE\\shot_05.mp4",
+          "duration": 5.8,
+          "source": "C:\\davinci ai\\IMG_E3069.MOV",
+          "start": 90.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\02_MONSOON_EDGE_ADVENTURE\\shot_06.mp4",
+          "duration": 5.8,
+          "source": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\05_VFX_and_Generative\\Frame_Generated\\V3_Road_Reveal_RIFE_2xSlowMotion.mp4",
+          "start": 0.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\02_MONSOON_EDGE_ADVENTURE\\shot_07.mp4",
+          "duration": 5.8,
+          "source": "C:\\davinci ai\\IMG_3406.MOV",
+          "start": 0.2
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\02_MONSOON_EDGE_ADVENTURE\\shot_08.mp4",
+          "duration": 5.6,
+          "source": "C:\\davinci ai\\IMG_3409.MOV",
+          "start": 2.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\02_MONSOON_EDGE_ADVENTURE\\shot_09.mp4",
+          "duration": 5.6,
+          "source": "C:\\davinci ai\\IMG_3315.MOV",
+          "start": 6.5
+        }
+      ],
+      "vfx": {
+        "light_leak_overlay": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\02_MONSOON_EDGE_ADVENTURE\\light_leak.mp4",
+        "light_leak_opacity": 0.08,
+        "clip_effects": [
+          "Adventure Teal-Warm LUT",
+          "3-frame motion trail",
+          "speed-ramped source inserts",
+          "chroma offset",
+          "edge vignette",
+          "animated warm leak pass",
+          "Blender title"
+        ],
+        "transitions": [
+          {
+            "after_clip": 1,
+            "transition": "smoothleft",
+            "duration_s": 0.48,
+            "offset_s": 2.52
+          },
+          {
+            "after_clip": 2,
+            "transition": "slideleft",
+            "duration_s": 0.48,
+            "offset_s": 7.84
+          },
+          {
+            "after_clip": 3,
+            "transition": "wipeleft",
+            "duration_s": 0.48,
+            "offset_s": 13.16
+          },
+          {
+            "after_clip": 4,
+            "transition": "zoomin",
+            "duration_s": 0.48,
+            "offset_s": 18.48
+          },
+          {
+            "after_clip": 5,
+            "transition": "coverleft",
+            "duration_s": 0.48,
+            "offset_s": 23.2
+          },
+          {
+            "after_clip": 6,
+            "transition": "dissolve",
+            "duration_s": 0.48,
+            "offset_s": 28.52
+          },
+          {
+            "after_clip": 7,
+            "transition": "fadeblack",
+            "duration_s": 0.48,
+            "offset_s": 33.84
+          },
+          {
+            "after_clip": 8,
+            "transition": "smoothup",
+            "duration_s": 0.48,
+            "offset_s": 39.16
+          },
+          {
+            "after_clip": 9,
+            "transition": "smoothleft",
+            "duration_s": 0.48,
+            "offset_s": 44.28
+          },
+          {
+            "after_clip": 10,
+            "transition": "slideleft",
+            "duration_s": 0.48,
+            "offset_s": 49.4
+          }
+        ],
+        "anamorphic_letterbox": false
+      }
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\Videos\\03_SHILLONG_AFTER_DARK_NEON.mp4",
+      "bytes": 109121940,
+      "sha256": "4472b8e38605cd1e0e2a952bec89ddbac0238419860667d3536c605b44b0be4c",
+      "metadata": {
+        "duration_s": 36.916667,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_space": "bt709",
+        "rotation": 0
+      },
+      "full_decode_pass": true,
+      "look": "neon",
+      "lut": "02_Dark_Cinematic.cube",
+      "music": "C:\\davinci ai\\_VideoProductionStudio\\02_Audio\\Cyberpunk_City.mp3",
+      "title": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\03_SHILLONG_AFTER_DARK_NEON\\title.mp4",
+        "duration": 3.0,
+        "type": "custom_animated_title_card",
+        "source": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\03_SHILLONG_AFTER_DARK_NEON\\title.jpg"
+      },
+      "shots": [
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\03_SHILLONG_AFTER_DARK_NEON\\shot_01.mp4",
+          "duration": 4.4,
+          "source": "C:\\davinci ai\\IMG_2879 - Copy.MOV",
+          "start": 0.2
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\03_SHILLONG_AFTER_DARK_NEON\\shot_02.mp4",
+          "duration": 4.0,
+          "source": "C:\\davinci ai\\IMG_2904 - Copy.MOV",
+          "start": 0.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\03_SHILLONG_AFTER_DARK_NEON\\shot_03.mp4",
+          "duration": 2.3150000000000004,
+          "source": "C:\\davinci ai\\IMG_2908 - Copy.MOV",
+          "start": 0.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\03_SHILLONG_AFTER_DARK_NEON\\shot_04.mp4",
+          "duration": 4.4,
+          "source": "C:\\davinci ai\\IMG_2913.MOV",
+          "start": 0.2
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\03_SHILLONG_AFTER_DARK_NEON\\shot_05.mp4",
+          "duration": 4.6,
+          "source": "C:\\davinci ai\\IMG_2914.MOV",
+          "start": 1.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\03_SHILLONG_AFTER_DARK_NEON\\shot_06.mp4",
+          "duration": 3.8,
+          "source": "C:\\davinci ai\\IMG_3261.MOV",
+          "start": 0.6
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\03_SHILLONG_AFTER_DARK_NEON\\shot_07.mp4",
+          "duration": 4.5,
+          "source": "C:\\davinci ai\\IMG_3267.MOV",
+          "start": 0.2
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\03_SHILLONG_AFTER_DARK_NEON\\shot_08.mp4",
+          "duration": 4.3,
+          "source": "C:\\davinci ai\\IMG_3517.MOV",
+          "start": 0.3
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\03_SHILLONG_AFTER_DARK_NEON\\shot_09.mp4",
+          "duration": 4.0,
+          "source": "C:\\davinci ai\\VID_20260825_174813900.mp4",
+          "start": 0.0
+        }
+      ],
+      "vfx": {
+        "light_leak_overlay": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\03_SHILLONG_AFTER_DARK_NEON\\light_leak.mp4",
+        "light_leak_opacity": 0.14,
+        "clip_effects": [
+          "Dark Cinematic LUT",
+          "cyan-magenta channel split",
+          "RGB chromatic aberration",
+          "night contrast and saturation",
+          "animated neon light streak overlay",
+          "film grain"
+        ],
+        "transitions": [
+          {
+            "after_clip": 1,
+            "transition": "pixelize",
+            "duration_s": 0.48,
+            "offset_s": 2.52
+          },
+          {
+            "after_clip": 2,
+            "transition": "circleopen",
+            "duration_s": 0.48,
+            "offset_s": 6.44
+          },
+          {
+            "after_clip": 3,
+            "transition": "smoothright",
+            "duration_s": 0.48,
+            "offset_s": 9.96
+          },
+          {
+            "after_clip": 4,
+            "transition": "fadeblack",
+            "duration_s": 0.48,
+            "offset_s": 11.795
+          },
+          {
+            "after_clip": 5,
+            "transition": "wipeleft",
+            "duration_s": 0.48,
+            "offset_s": 15.715
+          },
+          {
+            "after_clip": 6,
+            "transition": "radial",
+            "duration_s": 0.48,
+            "offset_s": 19.835
+          },
+          {
+            "after_clip": 7,
+            "transition": "slideleft",
+            "duration_s": 0.48,
+            "offset_s": 23.155
+          },
+          {
+            "after_clip": 8,
+            "transition": "dissolve",
+            "duration_s": 0.48,
+            "offset_s": 27.175
+          },
+          {
+            "after_clip": 9,
+            "transition": "pixelize",
+            "duration_s": 0.48,
+            "offset_s": 30.995
+          },
+          {
+            "after_clip": 10,
+            "transition": "circleopen",
+            "duration_s": 0.48,
+            "offset_s": 34.515
+          }
+        ],
+        "anamorphic_letterbox": false
+      }
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\Videos\\04_VERTICAL_SOCIAL_HIGHLIGHTS.mp4",
+      "bytes": 52132890,
+      "sha256": "38ebae3ccab2d25d765d2753d4474f3b1ebcade8c93445db75d93f171b9a440b",
+      "metadata": {
+        "duration_s": 19.666667,
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "video_codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_space": "bt709",
+        "rotation": 0
+      },
+      "full_decode_pass": true,
+      "look": "social",
+      "lut": "08_Social_Vivid.cube",
+      "music": "C:\\davinci ai\\_VideoProductionStudio\\02_Audio\\The_Duel.mp3",
+      "title": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\04_VERTICAL_SOCIAL_HIGHLIGHTS\\title.mp4",
+        "duration": 3.0,
+        "type": "custom_animated_title_card",
+        "source": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\04_VERTICAL_SOCIAL_HIGHLIGHTS\\title.jpg"
+      },
+      "shots": [
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\04_VERTICAL_SOCIAL_HIGHLIGHTS\\shot_01.mp4",
+          "duration": 3.2,
+          "source": "C:\\davinci ai\\IMG_3406.MOV",
+          "start": 0.6
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\04_VERTICAL_SOCIAL_HIGHLIGHTS\\shot_02.mp4",
+          "duration": 3.3,
+          "source": "C:\\davinci ai\\IMG_3407.MOV",
+          "start": 0.6
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\04_VERTICAL_SOCIAL_HIGHLIGHTS\\shot_03.mp4",
+          "duration": 3.5,
+          "source": "C:\\davinci ai\\IMG_E3069.MOV",
+          "start": 52.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\04_VERTICAL_SOCIAL_HIGHLIGHTS\\shot_04.mp4",
+          "duration": 3.0,
+          "source": "C:\\davinci ai\\IMG_3287.MOV",
+          "start": 0.0
+        },
+        {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\04_VERTICAL_SOCIAL_HIGHLIGHTS\\shot_08.mp4",
+          "duration": 3.3,
+          "source": "C:\\davinci ai\\IMG_3580.MOV",
+          "start": 2.5
+        }
+      ],
+      "vfx": {
+        "light_leak_overlay": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\_render_work\\04_VERTICAL_SOCIAL_HIGHLIGHTS\\light_leak.mp4",
+        "light_leak_opacity": 0.07,
+        "clip_effects": [
+          "Social Vivid LUT",
+          "9:16 centre-aware crop",
+          "punchy contrast",
+          "micro chromatic split",
+          "animated light-leak overlay",
+          "fast transitions"
+        ],
+        "transitions": [
+          {
+            "after_clip": 1,
+            "transition": "slideleft",
+            "duration_s": 0.34,
+            "offset_s": 2.66
+          },
+          {
+            "after_clip": 2,
+            "transition": "smoothleft",
+            "duration_s": 0.34,
+            "offset_s": 5.52
+          },
+          {
+            "after_clip": 3,
+            "transition": "wipeleft",
+            "duration_s": 0.34,
+            "offset_s": 8.48
+          },
+          {
+            "after_clip": 4,
+            "transition": "circleopen",
+            "duration_s": 0.34,
+            "offset_s": 11.64
+          },
+          {
+            "after_clip": 5,
+            "transition": "dissolve",
+            "duration_s": 0.34,
+            "offset_s": 14.3
+          },
+          {
+            "after_clip": 6,
+            "transition": "zoomin",
+            "duration_s": 0.34,
+            "offset_s": 17.26
+          }
+        ],
+        "anamorphic_letterbox": false
+      }
+    }
+  ],
+  "pipeline_tools": [
+    "FFmpeg/FFprobe 9.0.2",
+    "8 creative .cube LUT library (five LUTs used in this batch)",
+    "Blender-rendered V3 animated title sequences",
+    "RIFE 2x slow-motion source insert where present in the adventure edit",
+    "FFmpeg xfade transition engine",
+    "RGB/chroma shift",
+    "temporal motion mix",
+    "animated procedural light-leak overlays",
+    "vignette and temporal film grain"
+  ],
+  "technical_qc": {
+    "all_full_decodes_pass": true,
+    "all_have_audio": true,
+    "all_rec709": true,
+    "files": [
+      {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\Videos\\01_ANAMORPHIC_CINEMATIC_TRAILER.mp4",
+        "metadata": {
+          "duration_s": 42.5,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "has_audio": true,
+          "color_primaries": "bt709",
+          "color_transfer": "bt709",
+          "color_space": "bt709"
+        },
+        "full_decode_pass": true,
+        "bytes": 72114927,
+        "sha256": "b929abe1c120e3fa7339ce6319305e9547bd3868baecd557ca67714656bbf87e"
+      },
+      {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\Videos\\02_MONSOON_EDGE_ADVENTURE.mp4",
+        "metadata": {
+          "duration_s": 51.833333,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "has_audio": true,
+          "color_primaries": "bt709",
+          "color_transfer": "bt709",
+          "color_space": "bt709"
+        },
+        "full_decode_pass": true,
+        "bytes": 130933759,
+        "sha256": "f11e038fbb4f664215941dc04c789b4bb8a4c6439f52137cdc557ea0b32fa660"
+      },
+      {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\Videos\\03_SHILLONG_AFTER_DARK_NEON.mp4",
+        "metadata": {
+          "duration_s": 36.916667,
+          "width": 1920,
+          "height": 1080,
+          "fps": "24/1",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "has_audio": true,
+          "color_primaries": "bt709",
+          "color_transfer": "bt709",
+          "color_space": "bt709"
+        },
+        "full_decode_pass": true,
+        "bytes": 109121940,
+        "sha256": "4472b8e38605cd1e0e2a952bec89ddbac0238419860667d3536c605b44b0be4c"
+      },
+      {
+        "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\Videos\\04_VERTICAL_SOCIAL_HIGHLIGHTS.mp4",
+        "metadata": {
+          "duration_s": 19.666667,
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "codec": "h264",
+          "audio_codec": "aac",
+          "has_audio": true,
+          "color_primaries": "bt709",
+          "color_transfer": "bt709",
+          "color_space": "bt709"
+        },
+        "full_decode_pass": true,
+        "bytes": 52132890,
+        "sha256": "38ebae3ccab2d25d765d2753d4474f3b1ebcade8c93445db75d93f171b9a440b"
+      }
+    ],
+    "metadata_fix": "H.264 VUI colour primaries/transfer/matrix set to BT.709 using stream-copy bitstream metadata; audio/video essence not re-encoded."
+  },
+  "limitations": [
+    "These are curated edits assisted by the existing V3 shot plan, not a claim of fully autonomous semantic shot selection.",
+    "No generative AI B-roll was used; Wan 2.2 generation remains separately unvalidated.",
+    "No human uninterrupted playback review on a calibrated display has been performed in this batch.",
+    "Check music licence/attribution notes before commercial publication."
+  ],
+  "package": {
+    "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\15_VFX_Showcase\\FRAME_Studio_VFX_Showcase.zip",
+    "bytes": 366593912,
+    "sha256": "b8fbbe53c188c5ea0f6a2018160cade0e0931b15baf92f7c7f51726b2f57a097",
+    "entries": 13,
+    "crc_test": "PASS",
+    "bad_entry": null
+  }
+}

@@ -1,0 +1,19 @@
+name: nostalgic_memory
+description: Intimate memory film with warm emotional continuity and personal travel moments.
+goals:
+  - make the trip feel personal and remembered
+  - retain candid details and natural imperfections when they carry emotion
+  - create gentle transitions between moments
+  - balance atmosphere, people, journey and place
+  - end with a reflective emotional note
+preferences:
+  chronology: preferred
+  visual_variety: high
+  natural_audio: essential
+  duplicate_shots: avoid
+  pace: slow
+avoid:
+  - generic stock-style montage patterns
+  - over-polished artificial transitions
+  - excluding quiet moments
+  - invented narrative facts

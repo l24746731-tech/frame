@@ -1,0 +1,402 @@
+## new rc=0
+{
+  "created": true,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}
+
+
+## title rc=0
+{
+  "added": "text",
+  "clipId": "clip_5635280f",
+  "trackId": "v0",
+  "startSec": 0
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_b94488a0",
+  "mediaId": "m_ddea32020564",
+  "trackId": "v0",
+  "startSec": 2.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_5635280f",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_01809dc6",
+  "mediaId": "m_532cc5504a4d",
+  "trackId": "v0",
+  "startSec": 6
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_b94488a0",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_eedfb12b",
+  "mediaId": "m_42a7d42592be",
+  "trackId": "v0",
+  "startSec": 9.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_01809dc6",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_02a2ca8d",
+  "mediaId": "m_cae2474df265",
+  "trackId": "v0",
+  "startSec": 13
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_eedfb12b",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_8f767f9e",
+  "mediaId": "m_c59f9520a446",
+  "trackId": "v0",
+  "startSec": 16.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_02a2ca8d",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_aa27fbb6",
+  "mediaId": "m_4027ccc3dd64",
+  "trackId": "v0",
+  "startSec": 20
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_8f767f9e",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_391fb69f",
+  "mediaId": "m_70748e2dd1b6",
+  "trackId": "v0",
+  "startSec": 23.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_aa27fbb6",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_22a0e5d2",
+  "mediaId": "m_a8d69ecb86c9",
+  "trackId": "v0",
+  "startSec": 27
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_391fb69f",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_2365b3b7",
+  "mediaId": "m_ee27ec6f22c3",
+  "trackId": "v0",
+  "startSec": 30.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_22a0e5d2",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## end rc=0
+{
+  "added": "text",
+  "clipId": "clip_046a1b37",
+  "trackId": "v0",
+  "startSec": 34
+}
+
+
+## end_transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_2365b3b7",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## show rc=0
+{
+  "rev": 44,
+  "durationSec": 36.4,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_5635280f",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "GOLDEN HOUR"
+        },
+        {
+          "id": "clip_b94488a0",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 6,
+          "durationSec": 3.5,
+          "label": "m_ddea32020564"
+        },
+        {
+          "id": "clip_01809dc6",
+          "kind": "media",
+          "startSec": 6,
+          "endSec": 9.5,
+          "durationSec": 3.4999999999999996,
+          "label": "m_532cc5504a4d"
+        },
+        {
+          "id": "clip_eedfb12b",
+          "kind": "media",
+          "startSec": 9.5,
+          "endSec": 13,
+          "durationSec": 3.5,
+          "label": "m_42a7d42592be"
+        },
+        {
+          "id": "clip_02a2ca8d",
+          "kind": "media",
+          "startSec": 13,
+          "endSec": 16.5,
+          "durationSec": 3.5,
+          "label": "m_cae2474df265"
+        },
+        {
+          "id": "clip_8f767f9e",
+          "kind": "media",
+          "startSec": 16.5,
+          "endSec": 20,
+          "durationSec": 3.5,
+          "label": "m_c59f9520a446"
+        },
+        {
+          "id": "clip_aa27fbb6",
+          "kind": "media",
+          "startSec": 20,
+          "endSec": 23.5,
+          "durationSec": 3.5,
+          "label": "m_4027ccc3dd64"
+        },
+        {
+          "id": "clip_391fb69f",
+          "kind": "media",
+          "startSec": 23.5,
+          "endSec": 27,
+          "durationSec": 3.5,
+          "label": "m_70748e2dd1b6"
+        },
+        {
+          "id": "clip_22a0e5d2",
+          "kind": "media",
+          "startSec": 27,
+          "endSec": 30.5,
+          "durationSec": 3.5,
+          "label": "m_a8d69ecb86c9"
+        },
+        {
+          "id": "clip_2365b3b7",
+          "kind": "media",
+          "startSec": 30.5,
+          "endSec": 34,
+          "durationSec": 3.5,
+          "label": "m_ee27ec6f22c3"
+        },
+        {
+          "id": "clip_046a1b37",
+          "kind": "text",
+          "startSec": 34,
+          "endSec": 36.4,
+          "durationSec": 2.4,
+          "label": "A MOMENT TO KEEP"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_01809dc6",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_02a2ca8d",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_22a0e5d2",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_2365b3b7",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_391fb69f",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_5635280f",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_8f767f9e",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_aa27fbb6",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_b94488a0",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_eedfb12b",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}
+
+
+## still_duration_patch rc=0
+Extended 14 still-image source references to 6 seconds
+
+## fcpxml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S04_Golden_Hour\\S04_Golden_Hour.fcpxml",
+  "format": "fcpxml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S04_Golden_Hour\\S04_Golden_Hour.fcpxml"
+  ],
+  "durationSec": 33.733333333333334,
+  "notes": [
+    "Text background boxes aren't carried: Basic Title has no box, so captions and titles show without theirs. Add one in the editor."
+  ]
+}
+
+
+## xmeml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S04_Golden_Hour\\S04_Golden_Hour.xml",
+  "format": "xmeml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S04_Golden_Hour\\S04_Golden_Hour.xml",
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S04_Golden_Hour\\S04_Golden_Hour.srt"
+  ],
+  "durationSec": 33.733333333333334,
+  "notes": [
+    "Text clips on the picture track become a background-color matte; their words are in the SRT captions.",
+    "A transition between a clip with sound and one without isn't carried on that track.",
+    "Text is written as SRT captions next to the XML (words and timing only — not color, size, position or background). Import the .srt into the editor and put it on a caption or subtitle track."
+  ]
+}

@@ -1,0 +1,1226 @@
+{
+  "version": 1,
+  "rev": 54,
+  "entries": [
+    {
+      "id": "op_52b7e887",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3409.MOV"
+      },
+      "result": {
+        "mediaId": "m_be7fd68d4787",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3409.MOV",
+          "durationSec": 15.1,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 29.99
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:42:17.131Z"
+    },
+    {
+      "id": "op_82e9ff9b",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3267.MOV"
+      },
+      "result": {
+        "mediaId": "m_8ea56f964ced",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3267.MOV",
+          "durationSec": 59.97,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:42:20.779Z"
+    },
+    {
+      "id": "op_ece0f8eb",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3045.MOV"
+      },
+      "result": {
+        "mediaId": "m_5f876866aaf9",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3045.MOV",
+          "durationSec": 297.17,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:42:41.705Z"
+    },
+    {
+      "id": "op_21da5fa6",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3517.MOV"
+      },
+      "result": {
+        "mediaId": "m_398728b5a35c",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3517.MOV",
+          "durationSec": 12.57,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:42:42.692Z"
+    },
+    {
+      "id": "op_e2c797db",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_2848 - Copy.mp4"
+      },
+      "result": {
+        "mediaId": "m_cc5b111a15b1",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_2848 - Copy.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:42.878Z"
+    },
+    {
+      "id": "op_19b3d064",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_2928.mp4"
+      },
+      "result": {
+        "mediaId": "m_4d6f74601abc",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_2928.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:43.054Z"
+    },
+    {
+      "id": "op_375168ac",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_2945.mp4"
+      },
+      "result": {
+        "mediaId": "m_655a579c887d",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_2945.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:43.228Z"
+    },
+    {
+      "id": "op_43739320",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3108.mp4"
+      },
+      "result": {
+        "mediaId": "m_e498845681f6",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3108.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:43.404Z"
+    },
+    {
+      "id": "op_1d298a1f",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3120.mp4"
+      },
+      "result": {
+        "mediaId": "m_415774039778",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3120.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:43.578Z"
+    },
+    {
+      "id": "op_7a15a6b4",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3132.mp4"
+      },
+      "result": {
+        "mediaId": "m_2803372f71dc",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3132.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:43.755Z"
+    },
+    {
+      "id": "op_54abf723",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3135.mp4"
+      },
+      "result": {
+        "mediaId": "m_1431fb8358a9",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3135.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:43.938Z"
+    },
+    {
+      "id": "op_d6c61cba",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3139.mp4"
+      },
+      "result": {
+        "mediaId": "m_912e83dc699a",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3139.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:44.109Z"
+    },
+    {
+      "id": "op_818be4a7",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3182.mp4"
+      },
+      "result": {
+        "mediaId": "m_5a32dd325ac2",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3182.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:44.299Z"
+    },
+    {
+      "id": "op_2dc824be",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3184.mp4"
+      },
+      "result": {
+        "mediaId": "m_2778a3d65d17",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3184.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:44.478Z"
+    },
+    {
+      "id": "op_9bec85bf",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3235.mp4"
+      },
+      "result": {
+        "mediaId": "m_fb62727ddd90",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3235.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:44.657Z"
+    },
+    {
+      "id": "op_a8ccc5cc",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3246.mp4"
+      },
+      "result": {
+        "mediaId": "m_e11fb8897806",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3246.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:44.829Z"
+    },
+    {
+      "id": "op_16180250",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3248.mp4"
+      },
+      "result": {
+        "mediaId": "m_6241eca77c26",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3248.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:45.001Z"
+    },
+    {
+      "id": "op_cb207ea7",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3257.mp4"
+      },
+      "result": {
+        "mediaId": "m_5647b0f79f25",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3257.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:45.197Z"
+    },
+    {
+      "id": "op_409cd796",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3285.mp4"
+      },
+      "result": {
+        "mediaId": "m_cd92c345a781",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3285.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:45.383Z"
+    },
+    {
+      "id": "op_85fbecda",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3365.mp4"
+      },
+      "result": {
+        "mediaId": "m_2645711b1296",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3365.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:45.565Z"
+    },
+    {
+      "id": "op_4c7b2d31",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3367.mp4"
+      },
+      "result": {
+        "mediaId": "m_8c258a8574f3",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3367.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:45.743Z"
+    },
+    {
+      "id": "op_02459dfe",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3369.mp4"
+      },
+      "result": {
+        "mediaId": "m_705034b93529",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3369.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:45.933Z"
+    },
+    {
+      "id": "op_ba62e0de",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3371.mp4"
+      },
+      "result": {
+        "mediaId": "m_dc4b10da5c33",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3371.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:46.133Z"
+    },
+    {
+      "id": "op_b8277c5e",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3379.mp4"
+      },
+      "result": {
+        "mediaId": "m_87230a16c004",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3379.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:46.321Z"
+    },
+    {
+      "id": "op_b9039a24",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3381.mp4"
+      },
+      "result": {
+        "mediaId": "m_f6b781e1b239",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3381.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:46.512Z"
+    },
+    {
+      "id": "op_8ca5c775",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3391.mp4"
+      },
+      "result": {
+        "mediaId": "m_1eda809248a4",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3391.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:46.706Z"
+    },
+    {
+      "id": "op_a85d90ed",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3542.mp4"
+      },
+      "result": {
+        "mediaId": "m_1f6b99509a75",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3542.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:42:46.876Z"
+    },
+    {
+      "id": "op_a8bb8018",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3409.MOV"
+      },
+      "result": {
+        "mediaId": "m_be7fd68d4787",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3409.MOV",
+          "durationSec": 15.1,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 29.99
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:45:06.172Z"
+    },
+    {
+      "id": "op_3dceb98e",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3267.MOV"
+      },
+      "result": {
+        "mediaId": "m_8ea56f964ced",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3267.MOV",
+          "durationSec": 59.97,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:45:09.564Z"
+    },
+    {
+      "id": "op_ea461d10",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3045.MOV"
+      },
+      "result": {
+        "mediaId": "m_5f876866aaf9",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3045.MOV",
+          "durationSec": 297.17,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:45:29.672Z"
+    },
+    {
+      "id": "op_f1eeb460",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3517.MOV"
+      },
+      "result": {
+        "mediaId": "m_398728b5a35c",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3517.MOV",
+          "durationSec": 12.57,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:45:30.558Z"
+    },
+    {
+      "id": "op_736180f9",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_2848 - Copy.mp4"
+      },
+      "result": {
+        "mediaId": "m_cc5b111a15b1",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_2848 - Copy.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:30.748Z"
+    },
+    {
+      "id": "op_0ce36942",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_2928.mp4"
+      },
+      "result": {
+        "mediaId": "m_4d6f74601abc",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_2928.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:30.944Z"
+    },
+    {
+      "id": "op_6aef0186",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_2945.mp4"
+      },
+      "result": {
+        "mediaId": "m_655a579c887d",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_2945.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:31.127Z"
+    },
+    {
+      "id": "op_03674c0f",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3108.mp4"
+      },
+      "result": {
+        "mediaId": "m_e498845681f6",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3108.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:31.329Z"
+    },
+    {
+      "id": "op_a988d3c4",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3120.mp4"
+      },
+      "result": {
+        "mediaId": "m_415774039778",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3120.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:31.517Z"
+    },
+    {
+      "id": "op_054a035d",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3132.mp4"
+      },
+      "result": {
+        "mediaId": "m_2803372f71dc",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3132.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:31.706Z"
+    },
+    {
+      "id": "op_1bb46ae1",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3135.mp4"
+      },
+      "result": {
+        "mediaId": "m_1431fb8358a9",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3135.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:31.902Z"
+    },
+    {
+      "id": "op_3db53e87",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3139.mp4"
+      },
+      "result": {
+        "mediaId": "m_912e83dc699a",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3139.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:32.101Z"
+    },
+    {
+      "id": "op_74058d03",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3182.mp4"
+      },
+      "result": {
+        "mediaId": "m_5a32dd325ac2",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3182.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:32.303Z"
+    },
+    {
+      "id": "op_4b8942ae",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3184.mp4"
+      },
+      "result": {
+        "mediaId": "m_2778a3d65d17",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3184.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:32.496Z"
+    },
+    {
+      "id": "op_5bcaac86",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3235.mp4"
+      },
+      "result": {
+        "mediaId": "m_fb62727ddd90",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3235.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:32.686Z"
+    },
+    {
+      "id": "op_afd817e1",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3246.mp4"
+      },
+      "result": {
+        "mediaId": "m_e11fb8897806",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3246.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:32.863Z"
+    },
+    {
+      "id": "op_45ae42a3",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3248.mp4"
+      },
+      "result": {
+        "mediaId": "m_6241eca77c26",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3248.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:33.047Z"
+    },
+    {
+      "id": "op_41bc3976",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3257.mp4"
+      },
+      "result": {
+        "mediaId": "m_5647b0f79f25",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3257.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:33.231Z"
+    },
+    {
+      "id": "op_59ad2c73",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3285.mp4"
+      },
+      "result": {
+        "mediaId": "m_cd92c345a781",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3285.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:33.413Z"
+    },
+    {
+      "id": "op_2ee95397",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3365.mp4"
+      },
+      "result": {
+        "mediaId": "m_2645711b1296",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3365.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:33.594Z"
+    },
+    {
+      "id": "op_540ae720",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3367.mp4"
+      },
+      "result": {
+        "mediaId": "m_8c258a8574f3",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3367.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:33.802Z"
+    },
+    {
+      "id": "op_544b4b3f",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3369.mp4"
+      },
+      "result": {
+        "mediaId": "m_705034b93529",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3369.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:33.990Z"
+    },
+    {
+      "id": "op_5b0e70df",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3371.mp4"
+      },
+      "result": {
+        "mediaId": "m_dc4b10da5c33",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3371.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:34.179Z"
+    },
+    {
+      "id": "op_fbd61dbc",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3379.mp4"
+      },
+      "result": {
+        "mediaId": "m_87230a16c004",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3379.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:34.368Z"
+    },
+    {
+      "id": "op_d41e75d2",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3381.mp4"
+      },
+      "result": {
+        "mediaId": "m_f6b781e1b239",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3381.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:34.547Z"
+    },
+    {
+      "id": "op_848ef842",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3391.mp4"
+      },
+      "result": {
+        "mediaId": "m_1eda809248a4",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3391.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:45:34.732Z"
+    },
+    {
+      "id": "op_ba14f8fa",
+      "timestamp": "2026-11-15T17:45:34.903Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3542.mp4"
+      },
+      "result": {
+        "mediaId": "m_1f6b99509a75",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\photos_landscape\\IMG_3542.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      }
+    }
+  ]
+}

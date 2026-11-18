@@ -1,0 +1,62 @@
+{
+  "report": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\00_Delivery\\Morning_Studio_Production_Report.md",
+  "tools_report": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\00_Delivery\\Installed_Studio_Tools_and_Models.md",
+  "zip": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\00_Delivery\\Morning_Studio_Deliverables_20261117.zip",
+  "zip_bytes": 1246881156,
+  "zip_entries": 349,
+  "videos": 20,
+  "longform": 8,
+  "shorts": 12,
+  "full_decode_pass": 20,
+  "audio_streams": 20,
+  "qc_flags": 0,
+  "photo_variants": 195,
+  "square_variants": 6,
+  "resolve_projects": [
+    {
+      "project": "_mcp_morning_v2_longform_20261117",
+      "group": "Longform",
+      "fps": 24,
+      "canvas": [
+        1920,
+        1080
+      ],
+      "timelines": 8,
+      "verified_timelines": 8,
+      "drp": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\02_Resolve_Project\\Morning_V2_Native\\_mcp_morning_v2_longform_20261117.drp",
+        "exists": true,
+        "bytes": 229499
+      }
+    },
+    {
+      "project": "_mcp_morning_v2_shorts_20261117",
+      "group": "Shorts",
+      "fps": 30,
+      "canvas": [
+        1080,
+        1920
+      ],
+      "timelines": 12,
+      "verified_timelines": 12,
+      "drp": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\02_Resolve_Project\\Morning_V2_Native\\_mcp_morning_v2_shorts_20261117.drp",
+        "exists": true,
+        "bytes": 174173
+      }
+    }
+  ],
+  "premiere": {
+    "app_launched": true,
+    "existing_project_copy_open_attempted": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\03_Premiere_Project\\Native_PRPROJ\\Guwahati_Meghalaya_Travel_Collection_MCP_Working_20261116.prproj",
+    "mcp_bridge_server_present": true,
+    "bridge_telemetry": "healthy / idle",
+    "project_read_write": "failed: Unknown error exception",
+    "native_v2_prproj_created": false,
+    "xml_import_packages": 20,
+    "xml_packages_well_formed": 20
+  },
+  "premiere_xml_valid": 20,
+  "vfx_status": "failed",
+  "completed_at": "2026-11-17T00:58:52"
+}

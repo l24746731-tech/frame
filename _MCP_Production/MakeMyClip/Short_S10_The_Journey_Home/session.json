@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "rev": 9,
+  "entries": [
+    {
+      "id": "op_5735406a",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\videos\\IMG_3580.MOV"
+      },
+      "result": {
+        "mediaId": "m_11450a79df1c",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\videos\\IMG_3580.MOV",
+          "durationSec": 20.93,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:49:12.270Z"
+    },
+    {
+      "id": "op_c1e6ad30",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\videos\\IMG_3581.MOV"
+      },
+      "result": {
+        "mediaId": "m_83704898adc6",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\videos\\IMG_3581.MOV",
+          "durationSec": 33.43,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:49:15.363Z"
+    },
+    {
+      "id": "op_940ecd2f",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\videos\\IMG_3583.MOV"
+      },
+      "result": {
+        "mediaId": "m_f63dcce59c55",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\videos\\IMG_3583.MOV",
+          "durationSec": 15,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:49:16.393Z"
+    },
+    {
+      "id": "op_b7712ecd",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\videos\\IMG_3584.MOV"
+      },
+      "result": {
+        "mediaId": "m_1177afa22700",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\videos\\IMG_3584.MOV",
+          "durationSec": 39.03,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:49:19.889Z"
+    },
+    {
+      "id": "op_6f57d68e",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\videos\\IMG_3588.MOV"
+      },
+      "result": {
+        "mediaId": "m_c56b83ccd007",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\videos\\IMG_3588.MOV",
+          "durationSec": 6.8,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:49:20.339Z"
+    },
+    {
+      "id": "op_cec8c0d9",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\videos\\IMG_3593.MOV"
+      },
+      "result": {
+        "mediaId": "m_fd594f71cc78",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\videos\\IMG_3593.MOV",
+          "durationSec": 54.4,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:49:25.060Z"
+    },
+    {
+      "id": "op_9cb734fa",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\photos_portrait\\IMG_3577.mp4"
+      },
+      "result": {
+        "mediaId": "m_4d6d67100318",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\photos_portrait\\IMG_3577.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:25.282Z"
+    },
+    {
+      "id": "op_e0292ddf",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\photos_portrait\\IMG_3594.mp4"
+      },
+      "result": {
+        "mediaId": "m_67aebfee6378",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\photos_portrait\\IMG_3594.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:49:25.483Z"
+    },
+    {
+      "id": "op_8b77a21a",
+      "timestamp": "2026-11-15T17:49:25.687Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\photos_portrait\\IMG_3595.mp4"
+      },
+      "result": {
+        "mediaId": "m_29c5447f8660",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S10_The_Journey_Home\\imports\\photos_portrait\\IMG_3595.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      }
+    }
+  ]
+}

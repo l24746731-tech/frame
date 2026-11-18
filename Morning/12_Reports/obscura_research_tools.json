@@ -1,0 +1,143 @@
+{
+  "initialize": {
+    "name": "obscura-mcp",
+    "version": "0.2.7"
+  },
+  "tools": [
+    {
+      "name": "browser_navigate",
+      "description": "Navigate to a URL and wait for the page to load",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "URL to navigate to"
+          },
+          "waitUntil": {
+            "type": "string",
+            "enum": [
+              "load",
+              "domcontentloaded",
+              "networkidle0"
+            ],
+            "description": "Navigation wait condition (default: load)"
+          }
+        },
+        "required": [
+          "url"
+        ]
+      }
+    },
+    {
+      "name": "browser_snapshot",
+      "description": "Get URL, title, actionable element references, control states, and visible body text",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "max_chars": {
+            "type": "number",
+            "minimum": 0,
+            "description": "Character budget shared by whole control descriptions and visible body text (default: 4000); URL and title are separately capped at 256 characters each"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "browser_wait_for",
+      "description": "Wait for a CSS selector to appear in the DOM",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "selector": {
+            "type": "string",
+            "description": "CSS selector to wait for"
+          },
+          "timeout": {
+            "type": "number",
+            "description": "Timeout in seconds (default: 30)"
+          }
+        },
+        "required": [
+          "selector"
+        ]
+      }
+    },
+    {
+      "name": "browser_screenshot",
+      "description": "Capture the current rendered viewport as a PNG image. Width and height default to the page's current CSS viewport.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "width": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 32768,
+            "description": "Optional CSS-pixel capture width"
+          },
+          "height": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 32768,
+            "description": "Optional CSS-pixel capture height"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "browser_pdf",
+      "description": "Export the current rendered document as a paginated raster PDF using print media and bounded PDF defaults.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "landscape": {
+            "type": "boolean"
+          },
+          "print_background": {
+            "type": "boolean"
+          },
+          "scale": {
+            "type": "number",
+            "minimum": 0.1,
+            "maximum": 2.0
+          },
+          "paper_width": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 200,
+            "description": "Paper width in inches"
+          },
+          "paper_height": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 200,
+            "description": "Paper height in inches"
+          },
+          "margin_top": {
+            "type": "number",
+            "minimum": 0,
+            "description": "Top margin in inches"
+          },
+          "margin_bottom": {
+            "type": "number",
+            "minimum": 0,
+            "description": "Bottom margin in inches"
+          },
+          "margin_left": {
+            "type": "number",
+            "minimum": 0,
+            "description": "Left margin in inches"
+          },
+          "margin_right": {
+            "type": "number",
+            "minimum": 0,
+            "description": "Right margin in inches"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ]
+}

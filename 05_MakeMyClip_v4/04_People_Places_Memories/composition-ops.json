@@ -1,0 +1,1372 @@
+{
+  "version": 1,
+  "rev": 58,
+  "cursor": 57,
+  "entries": [
+    {
+      "id": "dop_096e9b3a",
+      "label": "addTrack+addClip",
+      "forward": [
+        {
+          "op": "addTrack",
+          "track": {
+            "id": "v0",
+            "kind": "video",
+            "clips": [],
+            "transitions": [],
+            "muted": false
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "text",
+            "id": "clip_807c2288",
+            "startSec": 0,
+            "effects": [],
+            "text": "PEOPLE, PLACES, MEMORIES",
+            "durationSec": 2.5,
+            "style": {
+              "fontSize": 58,
+              "color": "#ffffff",
+              "background": "#0b1119",
+              "anchor": "center"
+            }
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_807c2288"
+        },
+        {
+          "op": "removeTrack",
+          "trackId": "v0"
+        }
+      ]
+    },
+    {
+      "id": "dop_71d52a5a",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_2e0db313",
+            "startSec": 2.5,
+            "effects": [],
+            "mediaId": "m_19bc934276db",
+            "sourceInSec": 1,
+            "sourceOutSec": 9
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_2e0db313"
+        }
+      ]
+    },
+    {
+      "id": "dop_9d4bfc49",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_807c2288",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_807c2288"
+        }
+      ]
+    },
+    {
+      "id": "dop_77fd82df",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_66752c4f",
+            "startSec": 10.5,
+            "effects": [],
+            "mediaId": "m_d76faf2f4356",
+            "sourceInSec": 0.5,
+            "sourceOutSec": 11.5
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_66752c4f"
+        }
+      ]
+    },
+    {
+      "id": "dop_b1010baa",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_2e0db313",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_2e0db313"
+        }
+      ]
+    },
+    {
+      "id": "dop_97c995be",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_d7ab77d9",
+            "startSec": 21.5,
+            "effects": [],
+            "mediaId": "m_082ee791ac99",
+            "sourceInSec": 10,
+            "sourceOutSec": 16.5
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_d7ab77d9"
+        }
+      ]
+    },
+    {
+      "id": "dop_0d570198",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_66752c4f",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_66752c4f"
+        }
+      ]
+    },
+    {
+      "id": "dop_27f6aecd",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_c4d45b1c",
+            "startSec": 28,
+            "effects": [],
+            "mediaId": "m_370cacf51a99",
+            "sourceInSec": 2,
+            "sourceOutSec": 7.2
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_c4d45b1c"
+        }
+      ]
+    },
+    {
+      "id": "dop_81df8c9f",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_d7ab77d9",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_d7ab77d9"
+        }
+      ]
+    },
+    {
+      "id": "dop_f31d54de",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_77ca84af",
+            "startSec": 33.2,
+            "effects": [],
+            "mediaId": "m_9b819ff45a24",
+            "sourceInSec": 0,
+            "sourceOutSec": 4.2
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_77ca84af"
+        }
+      ]
+    },
+    {
+      "id": "dop_303307e9",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_c4d45b1c",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_c4d45b1c"
+        }
+      ]
+    },
+    {
+      "id": "dop_57c16653",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_db1cfa94",
+            "startSec": 37.4,
+            "effects": [],
+            "mediaId": "m_305d8fc7fb13",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_db1cfa94"
+        }
+      ]
+    },
+    {
+      "id": "dop_c6681e37",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_77ca84af",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_77ca84af"
+        }
+      ]
+    },
+    {
+      "id": "dop_b7353d9d",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_5e95436c",
+            "startSec": 41.4,
+            "effects": [],
+            "mediaId": "m_4f3e79af468e",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_5e95436c"
+        }
+      ]
+    },
+    {
+      "id": "dop_3b1c238a",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_db1cfa94",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_db1cfa94"
+        }
+      ]
+    },
+    {
+      "id": "dop_b77ed619",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_c9907260",
+            "startSec": 45.4,
+            "effects": [],
+            "mediaId": "m_2693efd1a76d",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_c9907260"
+        }
+      ]
+    },
+    {
+      "id": "dop_4b799164",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_5e95436c",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_5e95436c"
+        }
+      ]
+    },
+    {
+      "id": "dop_a21711d3",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_31dee047",
+            "startSec": 49.4,
+            "effects": [],
+            "mediaId": "m_58485fe65d1a",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_31dee047"
+        }
+      ]
+    },
+    {
+      "id": "dop_2bf93dd3",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_c9907260",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_c9907260"
+        }
+      ]
+    },
+    {
+      "id": "dop_f642344e",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_b19b91d9",
+            "startSec": 53.4,
+            "effects": [],
+            "mediaId": "m_6a8a5dbb8db4",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_b19b91d9"
+        }
+      ]
+    },
+    {
+      "id": "dop_4b0b0662",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_31dee047",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_31dee047"
+        }
+      ]
+    },
+    {
+      "id": "dop_97c7c958",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_e29f1640",
+            "startSec": 57.4,
+            "effects": [],
+            "mediaId": "m_c43c3ed7d50e",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_e29f1640"
+        }
+      ]
+    },
+    {
+      "id": "dop_860fc75e",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_b19b91d9",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_b19b91d9"
+        }
+      ]
+    },
+    {
+      "id": "dop_bae794e4",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_38f2607b",
+            "startSec": 61.4,
+            "effects": [],
+            "mediaId": "m_4c4c6641a1b7",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_38f2607b"
+        }
+      ]
+    },
+    {
+      "id": "dop_a2f413a4",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_e29f1640",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_e29f1640"
+        }
+      ]
+    },
+    {
+      "id": "dop_a576cd07",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_3c00c0f6",
+            "startSec": 65.4,
+            "effects": [],
+            "mediaId": "m_a9ff0efcc57c",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_3c00c0f6"
+        }
+      ]
+    },
+    {
+      "id": "dop_baee7bc1",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_38f2607b",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_38f2607b"
+        }
+      ]
+    },
+    {
+      "id": "dop_3d28fcbf",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_0a5442b0",
+            "startSec": 69.4,
+            "effects": [],
+            "mediaId": "m_a7cfb689c436",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_0a5442b0"
+        }
+      ]
+    },
+    {
+      "id": "dop_7d401084",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_3c00c0f6",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_3c00c0f6"
+        }
+      ]
+    },
+    {
+      "id": "dop_861be95a",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_1bf2f236",
+            "startSec": 73.4,
+            "effects": [],
+            "mediaId": "m_59295bdbe9b9",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_1bf2f236"
+        }
+      ]
+    },
+    {
+      "id": "dop_5e8a1509",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_0a5442b0",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_0a5442b0"
+        }
+      ]
+    },
+    {
+      "id": "dop_d74764ad",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_cfb6e108",
+            "startSec": 77.4,
+            "effects": [],
+            "mediaId": "m_90f95ac6a57b",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_cfb6e108"
+        }
+      ]
+    },
+    {
+      "id": "dop_2ece9c25",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_1bf2f236",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_1bf2f236"
+        }
+      ]
+    },
+    {
+      "id": "dop_e625b9ea",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_eeccbf31",
+            "startSec": 81.4,
+            "effects": [],
+            "mediaId": "m_9644511349d0",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_eeccbf31"
+        }
+      ]
+    },
+    {
+      "id": "dop_c82000df",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_cfb6e108",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_cfb6e108"
+        }
+      ]
+    },
+    {
+      "id": "dop_0fb6387a",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_612b5ab3",
+            "startSec": 85.4,
+            "effects": [],
+            "mediaId": "m_36d15d951de2",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_612b5ab3"
+        }
+      ]
+    },
+    {
+      "id": "dop_4c073130",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_eeccbf31",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_eeccbf31"
+        }
+      ]
+    },
+    {
+      "id": "dop_77d78937",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_1a72f4e1",
+            "startSec": 89.4,
+            "effects": [],
+            "mediaId": "m_5c0f9914341d",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_1a72f4e1"
+        }
+      ]
+    },
+    {
+      "id": "dop_ba2bf1f8",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_612b5ab3",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_612b5ab3"
+        }
+      ]
+    },
+    {
+      "id": "dop_75df1612",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_49f86369",
+            "startSec": 93.4,
+            "effects": [],
+            "mediaId": "m_532a9459fe61",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_49f86369"
+        }
+      ]
+    },
+    {
+      "id": "dop_37324776",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_1a72f4e1",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_1a72f4e1"
+        }
+      ]
+    },
+    {
+      "id": "dop_ff2caeb8",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_f54f9be3",
+            "startSec": 97.4,
+            "effects": [],
+            "mediaId": "m_99327129d9b8",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_f54f9be3"
+        }
+      ]
+    },
+    {
+      "id": "dop_8a84d545",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_49f86369",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_49f86369"
+        }
+      ]
+    },
+    {
+      "id": "dop_c2b4ad84",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_15de8570",
+            "startSec": 101.4,
+            "effects": [],
+            "mediaId": "m_8f0d023e4c91",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_15de8570"
+        }
+      ]
+    },
+    {
+      "id": "dop_beeb7118",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_f54f9be3",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_f54f9be3"
+        }
+      ]
+    },
+    {
+      "id": "dop_13a9a9ed",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_db3a610a",
+            "startSec": 105.4,
+            "effects": [],
+            "mediaId": "m_dbc5bd3b0977",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_db3a610a"
+        }
+      ]
+    },
+    {
+      "id": "dop_3fa97010",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_15de8570",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_15de8570"
+        }
+      ]
+    },
+    {
+      "id": "dop_2b3fb2ae",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_11fcaaee",
+            "startSec": 109.4,
+            "effects": [],
+            "mediaId": "m_4fab93a84a42",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_11fcaaee"
+        }
+      ]
+    },
+    {
+      "id": "dop_b7138ea0",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_db3a610a",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_db3a610a"
+        }
+      ]
+    },
+    {
+      "id": "dop_7d76c518",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_a95ff08d",
+            "startSec": 113.4,
+            "effects": [],
+            "mediaId": "m_cf4c442ae13f",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_a95ff08d"
+        }
+      ]
+    },
+    {
+      "id": "dop_f7b05f9e",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_11fcaaee",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_11fcaaee"
+        }
+      ]
+    },
+    {
+      "id": "dop_54f925ed",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_4ac2bb23",
+            "startSec": 117.4,
+            "effects": [],
+            "mediaId": "m_ac048b2e01f7",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_4ac2bb23"
+        }
+      ]
+    },
+    {
+      "id": "dop_89cf89e3",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_a95ff08d",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_a95ff08d"
+        }
+      ]
+    },
+    {
+      "id": "dop_957f63c6",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_da6651ed",
+            "startSec": 121.4,
+            "effects": [],
+            "mediaId": "m_f6667e64ff56",
+            "sourceInSec": 0,
+            "sourceOutSec": 4
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_da6651ed"
+        }
+      ]
+    },
+    {
+      "id": "dop_fb81166d",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_4ac2bb23",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_4ac2bb23"
+        }
+      ]
+    },
+    {
+      "id": "dop_dc9f68fc",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "text",
+            "id": "clip_33edc0d6",
+            "startSec": 125.4,
+            "effects": [],
+            "text": "SOME DAYS STAY FOREVER",
+            "durationSec": 2.4,
+            "style": {
+              "fontSize": 30,
+              "color": "#ffffff",
+              "background": "#0b1119",
+              "anchor": "center"
+            }
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_33edc0d6"
+        }
+      ]
+    },
+    {
+      "id": "dop_76a77ca1",
+      "label": "addTransition",
+      "forward": [
+        {
+          "op": "addTransition",
+          "trackId": "v0",
+          "transition": {
+            "afterClipId": "clip_da6651ed",
+            "kind": "fade",
+            "durationSec": 0.28
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeTransition",
+          "trackId": "v0",
+          "afterClipId": "clip_da6651ed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1590 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Director</title>
+<link rel="icon" type="image/png" href="/favicon.png">
+<style>
+  :root {
+    --ground:#14161b; --surface:#1c1f26; --surface2:#22262e; --line:#2c313b;
+    --ink:#e9e7df; --muted:#939990; --patina:#7fb59a; --bronze:#c9a55e;
+    --dusk:#8a9bb0; --danger:#c97a6e;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; background:var(--ground); color:var(--ink);
+    font-family:"Noto Sans CJK JP","Hiragino Kaku Gothic ProN",system-ui,sans-serif;
+    font-size:14px; line-height:1.6;
+  }
+  .mono { font-family:ui-monospace,Menlo,Consolas,monospace; font-variant-numeric:tabular-nums; }
+
+  header {
+    position:sticky; top:0; z-index:10; display:flex; align-items:center; gap:12px;
+    padding:10px 18px; background:var(--surface); border-bottom:1px solid var(--line);
+    flex-wrap:wrap;
+  }
+  header h1 { font-size:15px; margin:0 8px 0 0; font-weight:600; letter-spacing:.06em; }
+  header h1 span { color:var(--patina); }
+  select, input[type=text], input[type=number] {
+    background:var(--surface2); color:var(--ink); border:1px solid var(--line);
+    border-radius:5px; padding:4px 8px; font-size:13px;
+  }
+  input:focus, select:focus, button:focus-visible { outline:2px solid var(--patina); outline-offset:1px; }
+  button {
+    background:var(--surface2); color:var(--ink); border:1px solid var(--line);
+    border-radius:5px; padding:5px 12px; font-size:13px; cursor:pointer;
+  }
+  button:hover { border-color:var(--muted); }
+  button.primary { background:var(--patina); color:#10130f; border-color:transparent; font-weight:600; }
+  button.small { padding:2px 8px; font-size:12px; }
+  button:disabled { opacity:.45; cursor:default; }
+  .spacer { flex:1; }
+  .total { color:var(--muted); }
+  .total b { color:var(--ink); }
+  .total.over b { color:var(--danger); }
+  #status { color:var(--muted); font-size:12.5px; min-width:120px; }
+
+  main { display:grid; grid-template-columns: minmax(430px,1fr) minmax(360px,520px); gap:20px; padding:18px; }
+  @media (max-width:980px){ main { grid-template-columns:1fr; } }
+  h2 { font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin:4px 0 10px; font-weight:600; }
+
+  /* timeline */
+  #timeline { display:flex; flex-direction:column; gap:10px; }
+  .clip {
+    display:grid; grid-template-columns:128px 1fr auto; gap:12px;
+    background:var(--surface); border:1px solid var(--line); border-radius:8px; padding:10px;
+  }
+  .clip img { width:128px; border-radius:4px; display:block; background:#000; }
+  .musicicon { width:128px; display:flex; align-items:center; justify-content:center;
+               font-size:40px; background:#14161b; border-radius:4px; min-height:72px; }
+  #musicCard:not(:empty) { margin-bottom:10px; }
+  .clip .head { display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
+  .beat { font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; font-weight:700;
+          padding:1px 7px; border-radius:3px; color:#14161b; background:var(--dusk); }
+  .beat.b0{background:var(--bronze)} .beat.b1{background:var(--patina)} .beat.b2{background:var(--dusk)} .beat.b3{background:#b58ea6}
+  .fname { color:var(--muted); font-size:12px; }
+  .desc { color:var(--muted); font-size:12.5px; margin:2px 0 6px; display:-webkit-box;
+          -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .row { display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin-top:4px; }
+  .row label { color:var(--muted); font-size:12px; }
+  .row input[type=number]{ width:76px; }
+  .row input.cap { width:150px; }
+  .dur { color:var(--patina); }
+  .subline { display:flex; gap:6px; align-items:center; width:100%; }
+  .subline input { flex:1; }
+  .subline .tc2 { color:var(--muted); font-size:11.5px; min-width:82px; }
+
+  /* filmstrip trim editor */
+  .strip {
+    position:relative; height:52px; margin-top:8px; border-radius:5px;
+    overflow:hidden; background:#000; user-select:none; touch-action:none;
+    border:1px solid var(--line);
+  }
+  .strip .tiles { position:absolute; inset:0; display:flex; }
+  .strip .tiles div { flex:1; background-size:cover; background-position:center; }
+  .strip .shade { position:absolute; top:0; bottom:0; background:rgba(10,12,15,.72); pointer-events:none; }
+  .strip .win {
+    position:absolute; top:0; bottom:0; border:2px solid var(--patina);
+    border-radius:4px; cursor:grab; box-sizing:border-box;
+  }
+  .strip .win:active { cursor:grabbing; }
+  .strip .handle {
+    position:absolute; top:0; bottom:0; width:12px; cursor:ew-resize;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .strip .handle::after {
+    content:""; width:4px; height:60%; border-radius:2px; background:var(--patina);
+  }
+  .strip .handle.l { left:-7px; } .strip .handle.r { right:-7px; }
+  .strip .tip {
+    position:absolute; top:2px; transform:translateX(-50%);
+    background:rgba(10,12,15,.9); color:var(--ink); font-size:11px;
+    padding:1px 6px; border-radius:3px; pointer-events:none; display:none;
+    font-family:ui-monospace,Menlo,monospace;
+  }
+  .ops { display:flex; flex-direction:column; gap:4px; }
+  .flag { color:var(--danger); font-size:11.5px; }
+
+  /* right column */
+  video { width:100%; border-radius:6px; background:#000; display:block; }
+  #renderState { color:var(--muted); font-size:12.5px; margin:6px 0 14px; }
+  #memory { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; }
+  .mem { background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:6px; cursor:pointer; position:relative; }
+  .mem:hover { border-color:var(--patina); }
+  .mem .playbtn { position:absolute; top:10px; right:10px; width:26px; height:26px;
+    border-radius:50%; border:none; background:rgba(0,0,0,.55); color:#fff;
+    font-size:11px; cursor:pointer; opacity:0; transition:opacity .15s; }
+  .mem .infobtn { position:absolute; top:10px; right:42px; width:26px; height:26px;
+    border-radius:50%; border:none; background:rgba(0,0,0,.55); color:#fff;
+    font-size:12px; cursor:pointer; opacity:0; transition:opacity .15s; }
+  .mem:hover .playbtn, .mem:hover .infobtn { opacity:1; }
+  .mem .playbtn:hover, .mem .infobtn:hover { background:rgba(0,0,0,.8); }
+  .metatable { width:100%; border-collapse:collapse; font-size:12.5px; }
+  .metatable td { padding:3px 8px; border-bottom:1px solid var(--line);
+    vertical-align:top; word-break:break-all; }
+  .metatable td:first-child { color:var(--muted); white-space:nowrap; width:34%; }
+  .metasep td { padding-top:12px; color:var(--patina); font-weight:600;
+    border-bottom:1px solid var(--patina); }
+  .mem img { width:100%; border-radius:3px; display:block; background:#000; }
+  .mem .t { font-size:11.5px; color:var(--muted); margin-top:4px;
+            display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .mem .m { font-size:11px; color:var(--patina); }
+  .empty { color:var(--muted); padding:30px 0; text-align:center; }
+
+  /* creation panel */
+  #createPanel {
+    margin:16px 18px 0; background:var(--surface); border:1px solid var(--line);
+    border-radius:8px; padding:16px 18px; display:none;
+  }
+  #createPanel.open { display:block; }
+  #createPanel h2 { margin-top:0; }
+  .form { display:grid; grid-template-columns:110px 1fr; gap:10px 12px; align-items:center; max-width:760px; }
+  .form label { color:var(--muted); font-size:13px; }
+  .form input[type=text], .form textarea, .form select { width:100%; }
+  .form textarea {
+    background:var(--surface2); color:var(--ink); border:1px solid var(--line);
+    border-radius:5px; padding:6px 8px; font:inherit; font-size:13px; min-height:56px; resize:vertical;
+  }
+  .form .inline { display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+  .form .inline input[type=number] { width:90px; }
+  .pathinfo { font-size:12.5px; margin-top:4px; }
+  .pathinfo.ok { color:var(--patina); }
+  .pathinfo.bad { color:var(--danger); }
+  .form-actions { grid-column:2; display:flex; gap:10px; align-items:center; }
+
+  /* progress view */
+  #progressView { display:none; }
+  #progressView.open { display:block; }
+  .phases { display:flex; gap:6px; flex-wrap:wrap; margin:10px 0; }
+  .phase {
+    font-size:11.5px; letter-spacing:.06em; padding:3px 10px; border-radius:12px;
+    border:1px solid var(--line); color:var(--muted);
+  }
+  .phase.active { border-color:var(--patina); color:var(--patina); font-weight:600; }
+  .phase.done2 { color:var(--ink); border-color:var(--muted); }
+  #phaseProgress { margin:10px 0 4px; }
+  .pbar { height:6px; background:var(--line); border-radius:3px; overflow:hidden; }
+  #pbarFill { height:100%; width:0; background:var(--patina); transition:width .4s; }
+  #phaseDetail { margin-top:5px; }
+  #joblog {
+    background:#0e1013; border:1px solid var(--line); border-radius:6px;
+    padding:10px 12px; height:180px; overflow-y:auto; font-size:12px;
+    font-family:ui-monospace,Menlo,Consolas,monospace; white-space:pre-wrap;
+    color:var(--muted); margin:0;
+  }
+  #jobError { color:var(--danger); white-space:pre-wrap; font-size:13px; }
+  .runbadge { color:var(--patina); font-size:12.5px; }
+  .selgroup { display:flex; align-items:center; gap:5px; }
+  .sellabel { font-size:11px; color:var(--muted); letter-spacing:.08em; }
+
+  /* directory browser modal */
+  .modal-bg {
+    position:fixed; inset:0; background:rgba(8,10,13,.66); z-index:40;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .modal-bg[hidden] { display:none; }
+
+  /* home screen: project gallery */
+  #homeView { max-width:1200px; margin:0 auto; padding:26px 18px 60px; }
+  #homeView h2 { margin-top:0; }
+  .projgrid {
+    display:grid; grid-template-columns:repeat(auto-fill, minmax(250px, 1fr));
+    gap:18px;
+  }
+  .projcard {
+    background:var(--surface); border:1px solid var(--line); border-radius:10px;
+    overflow:hidden; cursor:pointer; box-shadow:var(--shadow);
+    transition:border-color .15s, transform .15s;
+  }
+  .projcard:hover { border-color:var(--patina); transform:translateY(-2px); }
+  .projcard .pthumb {
+    aspect-ratio:16/9; background-color:#000;
+    background-size:cover; background-position:center;
+    display:flex; align-items:center; justify-content:center;
+    color:var(--muted); font-size:26px;
+  }
+  .projcard .pbody { padding:10px 14px 12px; }
+  .projcard .pname { font-weight:600; font-size:15px; letter-spacing:.02em; }
+  .projcard .pmeta { color:var(--muted); font-size:12px; margin-top:3px; }
+  .projcard.newcard {
+    border-style:dashed; display:flex; align-items:center; justify-content:center;
+    min-height:200px; color:var(--muted); font-size:15px; box-shadow:none;
+  }
+  .projcard.newcard:hover { color:var(--patina); }
+  body.home main { display:none; }
+  body.home .editor-only { display:none; }
+  body:not(.home) #homeView { display:none; }
+  .modal {
+    width:min(560px, 92vw); background:var(--surface); border:1px solid var(--line);
+    border-radius:10px; padding:14px 16px; box-shadow:0 8px 32px rgba(0,0,0,.5);
+  }
+  .modal-head { font-size:12.5px; color:var(--muted); margin-bottom:8px;
+                overflow-wrap:anywhere; }
+  .dirlist { max-height:320px; overflow-y:auto; border:1px solid var(--line);
+             border-radius:6px; background:var(--surface2); }
+  .diritem { padding:6px 12px; cursor:pointer; font-size:13.5px;
+             border-bottom:1px solid var(--line); }
+  .diritem:last-child { border-bottom:none; }
+  .diritem:hover { background:var(--ground); color:var(--patina); }
+  .diritem .ico { color:var(--muted); margin-right:8px; }
+  .modal-foot { display:flex; align-items:center; gap:10px; margin-top:12px; }
+
+  /* BGM library modal */
+  .mustrack { padding:8px 12px; border-bottom:1px solid var(--line);
+              display:flex; gap:10px; align-items:flex-start; }
+  .mustrack:last-child { border-bottom:none; }
+  .mustrack .facts { font-size:12px; color:var(--muted); margin-top:2px; }
+  .mustrack .desc2 { font-size:12px; color:var(--muted); margin-top:2px;
+                     font-style:italic; overflow-wrap:anywhere; }
+  .mubadge { font-size:10px; letter-spacing:.06em; padding:1px 6px;
+             border-radius:3px; background:var(--surface2);
+             border:1px solid var(--line); color:var(--muted); }
+  .mubadge.ok { color:var(--patina); border-color:var(--patina); }
+  @keyframes pulse { 50% { opacity:.45; } }
+  .runbadge.on { animation:pulse 1.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce){ .runbadge.on { animation:none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="homeLink" style="cursor:pointer;" title="プロジェクト一覧へ戻る">AI <span>Director</span></h1>
+  <span class="selgroup editor-only">
+    <span class="sellabel">プロジェクト</span>
+    <select id="projectSel" title="プロジェクト(素材フォルダ単位)"></select>
+    <button id="projRename" class="small" title="プロジェクト名を変更">✎</button>
+  </span>
+  <span class="selgroup editor-only">
+    <span class="sellabel">編集案</span>
+    <select id="planSel" title="編集案(保存するたびに新バージョン)"></select>
+    <button id="planRename" class="small" title="編集案の名前を変更">✎</button>
+  </span>
+  <span class="total editor-only" id="total"></span>
+  <span class="spacer"></span>
+  <span class="runbadge" id="runBadge"></span>
+  <span id="status"></span>
+  <button id="createToggle">+ 新規作成</button>
+  <select id="exportSel" class="editor-only" title="編集ソフトへ書き出し(元素材を参照します)">
+    <option value="">書き出し…</option>
+    <option value="fcpxml">FCPXML(FCP / Resolve)</option>
+    <option value="otio">OTIO</option>
+    <option value="edl">EDL</option>
+    <option value="srt">SRT 字幕</option>
+  </select>
+  <button id="renderBtn" class="editor-only">プレビュー生成</button>
+  <button id="saveBtn" class="primary editor-only" disabled>保存(新バージョン)</button>
+</header>
+
+<section id="homeView">
+  <h2 class="serif" style="font-size:19px;">プロジェクト</h2>
+  <div class="projgrid" id="projGrid"></div>
+</section>
+
+<section id="createPanel">
+  <div id="createForm">
+    <h2 class="serifless">新規作成 — 素材から編集案を生成</h2>
+    <div class="form">
+      <label for="cfPath">素材パス</label>
+      <div>
+        <div style="display:flex; gap:6px;">
+          <input type="text" id="cfPath" list="pathHistory" style="flex:1"
+                 placeholder="/path/to/footage (Dockerでは /footage)">
+          <button id="browseBtn" type="button">参照…</button>
+        </div>
+        <datalist id="pathHistory"></datalist>
+        <div class="pathinfo" id="pathInfo"></div>
+      </div>
+
+      <label for="cfProject">プロジェクト名</label>
+      <input type="text" id="cfProject" placeholder="(省略時はフォルダ名)">
+
+      <label for="cfMusic">BGMフォルダ</label>
+      <div>
+        <div style="display:flex; gap:6px;">
+          <input type="text" id="cfMusic" style="flex:1"
+                 placeholder="(任意).mp3/.wav/.m4a からAIが選曲します">
+          <button id="musicBrowseBtn" type="button">参照…</button>
+        </div>
+      </div>
+
+      <label for="cfPrompt">指示</label>
+      <textarea id="cfPrompt" placeholder="例: 雨の町を静かに歩く旅行Vlog。電車で到着し、川沿いを歩き、古い寺を訪ねる"></textarea>
+
+      <label for="cfFlow">流れ(任意)</label>
+      <textarea id="cfFlow" rows="2"
+                placeholder="動画の構成をこの順で固定します。「,」「、」「→」または改行区切り&#10;例: 出発 → 電車移動 → レストラン → ワイナリー1 → ワイナリー2 → 徒歩 → 電車移動"></textarea>
+
+      <label>設定</label>
+      <div class="inline">
+        <span><label for="cfDuration">目標尺</label>
+          <input type="number" id="cfDuration" value="60" min="5" step="5"> 秒</span>
+        <span><label for="cfProfile">プロファイル</label>
+          <select id="cfProfile"></select></span>
+        <span><label for="cfCanvas">キャンバス</label>
+          <select id="cfCanvas">
+            <option value="auto">自動</option>
+            <option value="landscape">横 16:9</option>
+            <option value="portrait">縦 9:16</option>
+          </select></span>
+      </div>
+
+      <label>キャプション</label>
+      <div class="inline">
+        <select id="cfCaptions">
+          <option value="none">なし</option>
+          <option value="beats">場面転換ごと</option>
+          <option value="clips">全クリップ</option>
+        </select>
+        <input type="text" id="cfCapFmt" value="{PLACE}\n{DATE} {TIME}"
+               title="トークン: {PLACE} {DATE} {TIME} {YYYY} {MO} {DD} {HH} {MM}"
+               style="display:none; width:220px;">
+        <label style="display:flex; align-items:center; gap:5px;">
+          <input type="checkbox" id="cfSubtitles"> 発話テロップ(文字起こし)
+        </label>
+      </div>
+
+      <span></span>
+      <div class="form-actions">
+        <button id="createBtn" class="primary">作成開始</button>
+        <span class="fname">analyze はキャッシュされるため、同じ素材の2回目以降は director だけが走ります</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="progressView">
+    <h2>作成中…</h2>
+    <div class="phases" id="phaseChips"></div>
+    <div id="phaseProgress" style="display:none;">
+      <div class="pbar"><div id="pbarFill"></div></div>
+      <div class="fname mono" id="phaseDetail"></div>
+    </div>
+    <pre id="joblog"></pre>
+    <div id="jobError"></div>
+    <div style="margin-top:10px;">
+      <button id="jobCloseBtn" style="display:none;">閉じる</button>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section>
+    <h2>タイムライン</h2>
+    <div id="musicCard"></div>
+    <div id="timeline"></div>
+  </section>
+  <section>
+    <h2>プレビュー</h2>
+    <video id="player" controls preload="metadata"></video>
+    <div id="renderState">未レンダリング</div>
+    <h2>Media Memory(クリックで末尾に追加)
+      <button id="reanalyzeBtn" class="small" style="float:right"
+              title="現在の映像理解モデルで全セグメントを解析し直します">VLM再解析…</button>
+    </h2>
+    <div id="memory"></div>
+  </section>
+</main>
+
+<div id="dirModal" class="modal-bg" hidden>
+  <div class="modal">
+    <div class="modal-head mono" id="dirPath"></div>
+    <div class="dirlist" id="dirList"></div>
+    <div class="modal-foot">
+      <span class="fname" id="dirInfo"></span>
+      <span class="spacer"></span>
+      <button id="dirCancel">キャンセル</button>
+      <button id="dirSelect" class="primary">このフォルダを選択</button>
+    </div>
+  </div>
+</div>
+
+<div id="musicModal" class="modal-bg" hidden>
+  <div class="modal" style="width:min(780px, 94vw);">
+    <div class="modal-head">BGMライブラリ — クリックで差し替え</div>
+    <div style="display:flex; gap:6px; margin-bottom:8px;">
+      <input type="text" id="mlPath" style="flex:1" placeholder="/path/to/music">
+      <button id="mlLoad" type="button">読み込み</button>
+    </div>
+    <div class="dirlist" id="mlList" style="max-height:400px;"></div>
+    <div class="modal-foot">
+      <span class="fname" id="mlInfo"></span>
+      <span class="spacer"></span>
+      <button id="mlAnalyze" type="button">このフォルダを解析</button>
+      <button id="mlClose" type="button">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<div id="metaModal" class="modal-bg" hidden>
+  <div class="modal" style="width:min(720px, 94vw);">
+    <div class="modal-head mono" id="mmTitle"></div>
+    <div id="mmBody" style="max-height:62vh; overflow:auto;"></div>
+    <div class="modal-foot">
+      <span class="spacer"></span>
+      <button id="mmClose" type="button">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<div id="videoModal" class="modal-bg" hidden>
+  <div class="modal" style="width:min(880px, 94vw);">
+    <div class="modal-head mono" id="vmTitle"></div>
+    <video id="vmPlayer" controls playsinline preload="metadata"
+           style="width:100%; max-height:70vh; background:#000; border-radius:6px;"></video>
+    <div class="modal-foot">
+      <span class="fname" id="vmRange"></span>
+      <span class="spacer"></span>
+      <button id="vmClose" type="button">閉じる</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let projectId = null, planId = null;
+let plan = null;           // {intent, story, clips:[{clip, segment}]}
+let feedback = [];
+let beatColors = {};
+let dirty = false;
+let pollTimer = null;
+
+const fmt = n => (Math.round(n*10)/10).toFixed(1);
+
+function setDirty(v){ dirty = v; $("saveBtn").disabled = !v; }
+function note(msg){ $("status").textContent = msg; }
+
+async function api(path, opts){
+  const res = await fetch(path, opts);
+  if(!res.ok){
+    const body = await res.json().catch(()=>({detail:res.statusText}));
+    throw new Error(body.detail || res.statusText);
+  }
+  return res.json();
+}
+
+let projectsCache = [];
+
+function fillProjects(projects, keepId){
+  projectsCache = projects;
+  const sel = $("projectSel");
+  sel.innerHTML = "";
+  for(const p of projects){
+    const o = document.createElement("option");
+    o.value = p.id; o.textContent = p.name;
+    sel.appendChild(o);
+  }
+  if(keepId && projects.some(p => p.id === keepId)) sel.value = keepId;
+}
+
+async function refreshProjects(){
+  const { projects } = await api("/api/projects");
+  fillProjects(projects, projectId);
+  initCreate(projects);
+  renderHome(projects);
+  return projects;
+}
+
+function renderHome(projects){
+  const grid = $("projGrid");
+  grid.innerHTML = "";
+  for(const p of projects){
+    const card = document.createElement("div");
+    card.className = "projcard";
+    const minutes = (p.total_duration || 0) / 60;
+    card.innerHTML =
+      `<div class="pthumb">🎬</div>` +
+      `<div class="pbody"><div class="pname"></div>` +
+      `<div class="pmeta">動画 ${p.video_count} 本 ・ ${minutes.toFixed(1)} 分 ・ 編集案 ${p.plan_count} 件</div></div>`;
+    card.querySelector(".pname").textContent = p.name;
+    const thumbBox = card.querySelector(".pthumb");
+    const img = new Image();
+    img.onload = () => {
+      thumbBox.textContent = "";
+      thumbBox.style.backgroundImage = `url(${p.thumb})`;
+    };
+    img.src = p.thumb;
+    card.onclick = () => openProject(p.id);
+    grid.appendChild(card);
+  }
+  const create = document.createElement("div");
+  create.className = "projcard newcard";
+  create.textContent = "+ 新規作成";
+  create.onclick = () => {
+    $("createPanel").classList.add("open");
+    $("createPanel").scrollIntoView({behavior:"smooth"});
+  };
+  grid.appendChild(create);
+}
+
+function showHome(){
+  document.body.classList.add("home");
+  refreshProjects();
+}
+
+async function openProject(id){
+  projectId = id;
+  document.body.classList.remove("home");
+  $("projectSel").value = id;
+  location.hash = `project=${id}`;
+  await loadProject();
+}
+
+async function init(){
+  $("homeLink").onclick = () => { location.hash = ""; showHome(); };
+  $("projectSel").onchange = () => openProject($("projectSel").value);
+  const projects = await refreshProjects();
+  if(!projects.length) $("createPanel").classList.add("open");
+  document.body.classList.add("home");
+  // Deep link / reload restore: #project=<id>&plan=<id>
+  const params = new URLSearchParams(location.hash.slice(1));
+  const wanted = params.get("project");
+  if(wanted && projects.some(p => p.id === wanted)){
+    await openProject(wanted);
+    const wantedPlan = params.get("plan");
+    if(wantedPlan){
+      try{ await loadPlan(wantedPlan); }catch(e){ /* stale link */ }
+    }
+  }
+}
+
+async function loadProject(){
+  const { plans } = await api(`/api/projects/${projectId}/plans`);
+  const sel = $("planSel");
+  sel.innerHTML = "";
+  for(const p of plans){
+    const o = document.createElement("option");
+    o.value = p.id;
+    o.textContent = `${p.name || p.id} (v${p.version})`;
+    sel.appendChild(o);
+  }
+  sel.onchange = () => loadPlan(sel.value);
+  loadMemory();
+  if(plans.length) await loadPlan(plans[0].id);
+  else {
+    $("musicCard").innerHTML = "";
+    $("timeline").innerHTML = '<div class="empty">編集案がまだありません。</div>';
+  }
+}
+
+async function loadPlan(id){
+  planId = id;
+  $("planSel").value = id;
+  plan = await api(`/api/plans/${id}`);
+  if(projectId) location.hash = `project=${projectId}&plan=${id}`;
+  feedback = [];
+  setDirty(false);
+  beatColors = {};
+  for(const c of plan.clips){
+    const b = c.clip.story_beat;
+    if(!(b in beatColors)) beatColors[b] = Object.keys(beatColors).length % 4;
+  }
+  renderTimeline();
+  updatePreviewLink();
+}
+
+function totalDuration(){
+  return plan.clips.reduce((a,c)=>a + (c.clip.source_out - c.clip.source_in), 0);
+}
+
+function renderMusicCard(){
+  const holder = $("musicCard");
+  holder.innerHTML = "";
+  const m = plan && plan.music;
+  if(!m){
+    if(plan){
+      const add = document.createElement("button");
+      add.className = "small";
+      add.textContent = "+ BGMを追加…";
+      add.onclick = openMusicLibrary;
+      holder.appendChild(add);
+    }
+    return;
+  }
+  const div = document.createElement("div");
+  div.className = "clip";
+  div.innerHTML = `
+    <div class="musicicon">🎵</div>
+    <div>
+      <div class="head">
+        <span class="beat b0">BGM</span>
+        <span class="fname mono">${escapeAttr(m.file_name || m.path)}</span>
+        ${ m.duration ? `<span class="fname mono">${fmt(m.duration)}s</span>` : "" }
+      </div>
+      <div class="desc">${escapeAttr(m.reason || "")}</div>
+      <div class="desc" data-k="mFacts" style="font-size:12px;"></div>
+      <div class="row">
+        <label style="display:flex; align-items:center; gap:5px;">
+          <input type="checkbox" data-k="mEnabled" ${m.enabled ? "checked" : ""}> 有効
+        </label>
+        <label>音量</label>
+        <input type="range" data-k="mGain" min="-30" max="0" step="1" value="${m.gain_db}">
+        <span class="mono" data-k="mGainVal">${m.gain_db} dB</span>
+        <label style="display:flex; align-items:center; gap:5px;"
+               title="本編の音声が鳴っている間はBGMを自動で下げます">
+          <input type="checkbox" data-k="mDuck" ${m.ducking ? "checked" : ""}> ダッキング
+        </label>
+        <button class="small" data-k="mChange">曲を変更…</button>
+        <button class="small" data-k="mDel">✕ 削除</button>
+      </div>
+    </div>`;
+  const q = k => div.querySelector(`[data-k="${k}"]`);
+  q("mEnabled").onchange = e => { m.enabled = e.target.checked; setDirty(true); };
+  q("mGain").oninput = e => {
+    m.gain_db = parseFloat(e.target.value);
+    q("mGainVal").textContent = `${m.gain_db} dB`;
+    setDirty(true);
+  };
+  q("mDuck").onchange = e => { m.ducking = e.target.checked; setDirty(true); };
+  q("mChange").onclick = openMusicLibrary;
+  q("mDel").onclick = () => {
+    if(!confirm("BGMをこの編集案から削除しますか?")) return;
+    plan.music = null;
+    setDirty(true);
+    renderMusicCard();
+  };
+  holder.appendChild(div);
+  loadMusicFacts(m, q("mFacts"));
+}
+
+async function loadMusicFacts(m, el){
+  // Analysis facts for the chosen track (cached lookup, cheap).
+  try{
+    const parent = m.path.replace(/[/\\][^/\\]+$/, "");
+    const res = await api(`/api/music/tracks?path=${encodeURIComponent(parent)}`);
+    const t = res.tracks.find(x => x.path === m.path || x.file_name === m.file_name);
+    if(t && t.analyzed) el.textContent = musicFactsLine(t);
+  }catch(e){ /* facts are optional */ }
+}
+
+function musicFactsLine(t){
+  const parts = [];
+  if(t.bpm) parts.push(`${Math.round(t.bpm)} BPM`);
+  if(t.key) parts.push(t.key);
+  if(t.energy) parts.push(`energy ${t.energy}`);
+  if(t.tags && t.tags.length) parts.push(t.tags.slice(0,5).join(", "));
+  if(t.is_vocal != null)
+    parts.push(t.is_vocal ? `ボーカルあり${t.lyrics_language ? " ("+t.lyrics_language+")" : ""}` : "インスト");
+  return parts.join(" ・ ");
+}
+
+function renderTimeline(){
+  const tl = $("timeline");
+  tl.innerHTML = "";
+  renderMusicCard();
+  plan.clips.forEach((entry, i) => tl.appendChild(clipCard(entry, i)));
+  const target = plan.intent.target_duration;
+  const total = totalDuration();
+  const el = $("total");
+  el.innerHTML = `合計 <b>${fmt(total)}s</b> / 目標 ${fmt(target)}s`;
+  el.classList.toggle("over", total > target*1.15);
+}
+
+function clipCard(entry, i){
+  const c = entry.clip, s = entry.segment || {};
+  const div = document.createElement("div");
+  div.className = "clip";
+
+  const img = document.createElement("img");
+  img.src = s.thumb || ""; img.alt = "";
+
+  const mid = document.createElement("div");
+  const cap = c.caption;
+  mid.innerHTML = `
+    <div class="head">
+      <span class="beat b${beatColors[c.story_beat]??2}">${c.story_beat||"clip"}</span>
+      <span class="fname mono">${s.asset_name||c.segment_id}</span>
+      ${ (s.quality_flags||[]).length ? `<span class="flag">${s.quality_flags.join(", ")}</span>` : "" }
+    </div>
+    <div class="desc">${s.description||""}</div>
+    <div class="strip" data-k="strip" title="ドラッグでIN/OUTを調整、選択範囲をドラッグで移動"></div>
+    <div class="row">
+      <label>IN</label><input type="number" step="0.1" class="mono" data-k="in" value="${c.source_in}"
+        min="${s.seg_start??0}" max="${s.seg_end??""}">
+      <label>OUT</label><input type="number" step="0.1" class="mono" data-k="out" value="${c.source_out}"
+        min="${s.seg_start??0}" max="${s.seg_end??""}">
+      <span class="dur mono" data-k="dur">${fmt(c.source_out-c.source_in)}s</span>
+      <span class="fname mono">(素材 ${fmt(s.seg_start??0)}–${fmt(s.seg_end??0)})</span>
+    </div>
+    <div class="row" data-k="subsrow" style="flex-direction:column; align-items:stretch; gap:4px;"></div>
+    <div class="row" data-k="caprow">
+      ${ cap
+        ? `<label>キャプション</label>
+           <input type="text" class="cap" data-k="capText" value="${escapeAttr(cap.text)}" placeholder="場所">
+           <input type="text" class="cap" data-k="capSub" value="${escapeAttr(cap.secondary)}" placeholder="サブ行">
+           <button class="small" data-k="capDel">✕</button>`
+        : `<button class="small" data-k="capAdd">+ キャプション</button>` }
+    </div>`;
+
+  const ops = document.createElement("div");
+  ops.className = "ops";
+  ops.innerHTML = `
+    <button class="small" data-k="play" title="この動画をプレビュー再生">▶</button>
+    <button class="small" data-k="info" title="メタデータ(タグ)を表示">ⓘ</button>
+    <button class="small" data-k="up" title="上へ" ${i===0?"disabled":""}>↑</button>
+    <button class="small" data-k="down" title="下へ" ${i===plan.clips.length-1?"disabled":""}>↓</button>
+    <button class="small" data-k="del" title="除外">✕</button>`;
+
+  // events
+  buildStrip(mid.querySelector('[data-k=strip]'), entry, i, img);
+  const subsRow = mid.querySelector('[data-k=subsrow]');
+  (c.subtitles || []).forEach((line, j) => {
+    const row = document.createElement("div");
+    row.className = "subline";
+    row.innerHTML =
+      `<span class="tc2 mono">字幕 ${fmt(line.start)}–${fmt(line.end)}</span>` +
+      `<input type="text" value="${escapeAttr(line.text)}">` +
+      `<button class="small">✕</button>`;
+    row.querySelector("input").onchange = e => {
+      line.text = e.target.value; markFeedback("trim", i, "subtitle edited");
+    };
+    row.querySelector("button").onclick = () => {
+      c.subtitles.splice(j, 1); markFeedback("reject", i, "subtitle removed");
+      renderTimeline();
+    };
+    subsRow.appendChild(row);
+  });
+  mid.querySelector('[data-k=in]').onchange = e => trim(i, "source_in", parseFloat(e.target.value));
+  mid.querySelector('[data-k=out]').onchange = e => trim(i, "source_out", parseFloat(e.target.value));
+  const capText = mid.querySelector('[data-k=capText]');
+  if(capText){
+    capText.onchange = e => { c.caption.text = e.target.value; markFeedback("trim", i, "caption edited"); };
+    mid.querySelector('[data-k=capSub]').onchange = e => { c.caption.secondary = e.target.value; markFeedback("trim", i, "caption edited"); };
+    mid.querySelector('[data-k=capDel]').onclick = () => { c.caption = null; markFeedback("reject", i, "caption removed"); renderTimeline(); };
+  } else {
+    mid.querySelector('[data-k=capAdd]').onclick = () => {
+      c.caption = {text:"", secondary:"", duration:3.0};
+      markFeedback("replace", i, "caption added"); renderTimeline();
+    };
+  }
+  ops.querySelector('[data-k=play]').onclick = () =>
+    openVideoPreview({...s, segment_id: c.segment_id}, c.source_in);
+  ops.querySelector('[data-k=info]').onclick = () => {
+    if(s.asset_id) openMediaInfo(s.asset_id, c.segment_id);
+  };
+  ops.querySelector('[data-k=up]').onclick = () => move(i, -1);
+  ops.querySelector('[data-k=down]').onclick = () => move(i, +1);
+  ops.querySelector('[data-k=del]').onclick = () => {
+    plan.clips.splice(i,1); markFeedback("reject", i); renderTimeline();
+  };
+
+  div.append(img, mid, ops);
+  return div;
+}
+
+function escapeAttr(s){ return (s||"").replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;"); }
+
+// --- graphical trim editor (filmstrip + drag handles) -----------------
+
+const MIN_CLIP = 0.5;
+const STRIP_TILES = 6;
+
+function buildStrip(el, entry, i, thumbImg){
+  const c = entry.clip, s = entry.segment;
+  if(!el || !s || !(s.seg_end > s.seg_start)) { if(el) el.style.display="none"; return; }
+  const lo = s.seg_start, hi = s.seg_end, span = hi - lo;
+
+  // filmstrip background: evenly sampled frames across the whole segment
+  const tiles = document.createElement("div");
+  tiles.className = "tiles";
+  for(let k = 0; k < STRIP_TILES; k++){
+    const t = lo + span * (k + 0.5) / STRIP_TILES;
+    const d = document.createElement("div");
+    d.style.backgroundImage =
+      `url(/api/segments/${s.segment_id}/frame.jpg?t=${t.toFixed(2)})`;
+    tiles.appendChild(d);
+  }
+  const shadeL = document.createElement("div"); shadeL.className = "shade";
+  const shadeR = document.createElement("div"); shadeR.className = "shade";
+  const win = document.createElement("div"); win.className = "win";
+  const hL = document.createElement("div"); hL.className = "handle l";
+  const hR = document.createElement("div"); hR.className = "handle r";
+  const tip = document.createElement("div"); tip.className = "tip";
+  win.append(hL, hR);
+  el.append(tiles, shadeL, shadeR, win, tip);
+
+  const numIn  = el.parentElement.querySelector('[data-k=in]');
+  const numOut = el.parentElement.querySelector('[data-k=out]');
+  const durEl  = el.parentElement.querySelector('[data-k=dur]');
+
+  const pct = t => (t - lo) / span * 100;
+  function layout(){
+    win.style.left  = pct(c.source_in) + "%";
+    win.style.width = Math.max(0.5, pct(c.source_out) - pct(c.source_in)) + "%";
+    shadeL.style.left = "0"; shadeL.style.width = pct(c.source_in) + "%";
+    shadeR.style.left = pct(c.source_out) + "%"; shadeR.style.right = "0";
+    numIn.value = c.source_in; numOut.value = c.source_out;
+    durEl.textContent = fmt(c.source_out - c.source_in) + "s";
+  }
+  layout();
+
+  let lastScrub = 0;
+  function scrubThumb(t){
+    const now = Date.now();
+    if(now - lastScrub < 150) return;
+    lastScrub = now;
+    thumbImg.src = `/api/segments/${s.segment_id}/frame.jpg?t=${t.toFixed(2)}`;
+  }
+  function showTip(t){
+    tip.style.display = "block";
+    tip.style.left = pct(t) + "%";
+    tip.textContent = fmt(t) + "s";
+  }
+
+  function drag(mode, e0){
+    e0.preventDefault();
+    const rect = el.getBoundingClientRect();
+    const t0 = { in: c.source_in, out: c.source_out, x: e0.clientX };
+    const beforeDur = c.source_out - c.source_in;
+
+    function onMove(e){
+      const dt = (e.clientX - t0.x) / rect.width * span;
+      if(mode === "in"){
+        c.source_in = clamp(t0.in + dt, lo, c.source_out - MIN_CLIP);
+        showTip(c.source_in); scrubThumb(c.source_in);
+      } else if(mode === "out"){
+        c.source_out = clamp(t0.out + dt, c.source_in + MIN_CLIP, hi);
+        showTip(c.source_out); scrubThumb(c.source_out);
+      } else { // slide the whole window, duration kept
+        const dur = t0.out - t0.in;
+        let nin = clamp(t0.in + dt, lo, hi - dur);
+        c.source_in = nin; c.source_out = nin + dur;
+        showTip(c.source_in); scrubThumb(c.source_in);
+      }
+      layout(); updateTotal();
+    }
+    function onUp(){
+      window.removeEventListener("pointermove", onMove);
+      window.removeEventListener("pointerup", onUp);
+      tip.style.display = "none";
+      c.source_in  = Math.round(c.source_in  * 20) / 20;  // 0.05s grid
+      c.source_out = Math.round(c.source_out * 20) / 20;
+      layout();
+      const afterDur = c.source_out - c.source_in;
+      const action = Math.abs(afterDur - beforeDur) < 0.01 ? "trim"
+                   : (afterDur < beforeDur ? "shorten" : "extend");
+      markFeedback(action, i);
+      updateTotal();
+    }
+    window.addEventListener("pointermove", onMove);
+    window.addEventListener("pointerup", onUp);
+  }
+
+  hL.onpointerdown = e => { e.stopPropagation(); drag("in", e); };
+  hR.onpointerdown = e => { e.stopPropagation(); drag("out", e); };
+  win.onpointerdown = e => drag("slide", e);
+}
+
+function clamp(v, lo, hi){ return Math.min(Math.max(v, lo), hi); }
+
+function updateTotal(){
+  const target = plan.intent.target_duration;
+  const total = totalDuration();
+  const el = $("total");
+  el.innerHTML = `合計 <b>${fmt(total)}s</b> / 目標 ${fmt(target)}s`;
+  el.classList.toggle("over", total > target*1.15);
+}
+
+function trim(i, key, value){
+  const entry = plan.clips[i], c = entry.clip, s = entry.segment || {};
+  if(Number.isFinite(value)){
+    const lo = s.seg_start ?? 0, hi = s.seg_end ?? Infinity;
+    value = Math.min(Math.max(value, lo), hi);
+    const before = c.source_out - c.source_in;
+    c[key] = Math.round(value*1000)/1000;
+    if(c.source_in >= c.source_out){
+      // keep at least 0.5s
+      if(key === "source_in") c.source_in = Math.max(lo, c.source_out - 0.5);
+      else c.source_out = Math.min(hi, c.source_in + 0.5);
+    }
+    const after = c.source_out - c.source_in;
+    markFeedback(after < before ? "shorten" : "extend", i);
+  }
+  renderTimeline();
+}
+
+function move(i, delta){
+  const j = i + delta;
+  if(j < 0 || j >= plan.clips.length) return;
+  const [item] = plan.clips.splice(i,1);
+  plan.clips.splice(j,0,item);
+  markFeedback("reorder", j);
+  renderTimeline();
+}
+
+function addFromMemory(seg){
+  const lastBeat = plan.clips.length ? plan.clips[plan.clips.length-1].clip.story_beat : "added";
+  const end = Math.min(seg.seg_end, seg.seg_start + 5.0);
+  plan.clips.push({
+    clip: {
+      segment_id: seg.segment_id, source_in: seg.seg_start, source_out: end,
+      story_beat: lastBeat, audio:{mode:"original",gain_db:0},
+      transition:{type:"cut",duration:0}, caption:null,
+      reason: "(手動追加)",
+    },
+    segment: seg,
+  });
+  markFeedback("replace", plan.clips.length-1, "segment added from memory");
+  renderTimeline();
+}
+
+function markFeedback(action, idx, reason){
+  feedback.push({action, decision_idx: idx, reason: reason || null});
+  setDirty(true);
+}
+
+async function loadMemory(){
+  const { segments } = await api(`/api/projects/${projectId}/segments`);
+  const grid = $("memory");
+  grid.innerHTML = "";
+  for(const seg of segments){
+    const d = document.createElement("div");
+    d.className = "mem";
+    d.innerHTML = `<img loading="lazy" src="${seg.thumb}" alt="">
+      <button class="playbtn" type="button" title="この動画をプレビュー再生">▶</button>
+      <button class="infobtn" type="button" title="メタデータ(タグ)を表示">ⓘ</button>
+      <div class="m mono">${fmt(seg.seg_end-seg.seg_start)}s ・ ${seg.asset_name}</div>
+      <div class="t">${seg.description||"(解析なし)"}</div>`;
+    d.onclick = () => addFromMemory(seg);
+    d.querySelector(".playbtn").onclick = e => {
+      e.stopPropagation();
+      openVideoPreview(seg);
+    };
+    d.querySelector(".infobtn").onclick = e => {
+      e.stopPropagation();
+      openMediaInfo(seg.asset_id, seg.segment_id);
+    };
+    grid.appendChild(d);
+  }
+}
+
+// --- save / render ---------------------------------------------------
+
+$("saveBtn").onclick = async () => {
+  try{
+    note("保存中…");
+    const body = { clips: plan.clips.map(c=>c.clip), music: plan.music, feedback };
+    const res = await api(`/api/plans/${planId}/save`, {
+      method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify(body),
+    });
+    note(`保存しました: ${res.plan_id} (v${res.version})`);
+    await loadProject();
+    await loadPlan(res.plan_id);
+  }catch(e){ note(""); alert("保存できません:\n" + e.message); }
+};
+
+// --- rename ------------------------------------------------------------
+
+$("reanalyzeBtn").onclick = async () => {
+  if(!projectId) return;
+  const count = $("memory").childElementCount;
+  if(!confirm(
+    `この素材全体(${count}セグメント)を現在の映像理解モデルで解析し直します。\n` +
+    `説明文と検索インデックスが作り直されます(文字起こしは保持)。\n` +
+    `大型VLMでは1セグメントあたり30秒前後かかります。実行しますか?`)) return;
+  try{
+    await api(`/api/projects/${projectId}/reanalyze`, {method:"POST"});
+  }catch(e){ alert(e.message); return; }
+  showProgress();
+  pollCreate();
+};
+
+$("projRename").onclick = async () => {
+  if(!projectId) return;
+  const current = projectsCache.find(p => p.id === projectId);
+  const name = prompt("プロジェクト名", current ? current.name : "");
+  if(!name || !name.trim()) return;
+  try{
+    await api(`/api/projects/${projectId}`, {
+      method:"PATCH", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({name: name.trim()}),
+    });
+    await refreshProjects();
+    note("プロジェクト名を変更しました");
+  }catch(e){ alert(e.message); }
+};
+
+$("planRename").onclick = async () => {
+  if(!planId) return;
+  const currentLabel = $("planSel").selectedOptions[0]?.textContent || "";
+  const name = prompt("編集案の名前", (plan && plan.name) || currentLabel.replace(/ \(v\d+\)$/, ""));
+  if(!name || !name.trim()) return;
+  try{
+    await api(`/api/plans/${planId}`, {
+      method:"PATCH", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({name: name.trim()}),
+    });
+    const keep = planId;
+    await loadProject();
+    $("planSel").value = keep; planId = keep;
+    note("編集案の名前を変更しました");
+  }catch(e){ alert(e.message); }
+};
+
+// --- directory browser ---------------------------------------------------
+
+let browsePath = null;
+
+async function loadDir(path){
+  try{
+    const res = await api(`/api/browse?path=${encodeURIComponent(path || "")}`);
+    browsePath = res.path;
+    $("dirPath").textContent = res.path;
+    const counts = [];
+    if(res.video_count) counts.push(`動画 ${res.video_count} 本`);
+    if(res.audio_count) counts.push(`音声 ${res.audio_count} 本`);
+    $("dirInfo").textContent = counts.length ? `このフォルダに ${counts.join("、")}` : "";
+    const list = $("dirList");
+    list.innerHTML = "";
+    if(res.parent){
+      const up = document.createElement("div");
+      up.className = "diritem";
+      up.innerHTML = `<span class="ico">↩</span>..(上へ)`;
+      up.onclick = () => loadDir(res.parent);
+      list.appendChild(up);
+    }
+    for(const d of res.dirs){
+      const item = document.createElement("div");
+      item.className = "diritem";
+      item.innerHTML = `<span class="ico">📁</span>${d.name}`;
+      item.onclick = () => loadDir(d.path);
+      list.appendChild(item);
+    }
+    if(!res.dirs.length && !res.parent){
+      list.innerHTML = '<div class="diritem">(サブフォルダなし)</div>';
+    }
+  }catch(e){
+    $("dirInfo").textContent = e.message;
+  }
+}
+
+let browseTarget = "cfPath";  // which input the modal fills
+
+$("browseBtn").onclick = () => {
+  browseTarget = "cfPath";
+  $("dirModal").hidden = false;
+  loadDir($("cfPath").value.trim());
+};
+$("musicBrowseBtn").onclick = () => {
+  browseTarget = "cfMusic";
+  $("dirModal").hidden = false;
+  loadDir($("cfMusic").value.trim());
+};
+$("dirCancel").onclick = () => { $("dirModal").hidden = true; };
+$("dirModal").onclick = e => { if(e.target === $("dirModal")) $("dirModal").hidden = true; };
+$("dirSelect").onclick = () => {
+  if(browsePath){
+    $(browseTarget).value = browsePath;
+    if(browseTarget === "cfPath") validatePath();
+  }
+  $("dirModal").hidden = true;
+};
+
+// --- BGM library modal ---------------------------------------------------
+
+let musicPollTimer = null;
+
+function openMusicLibrary(){
+  const prefill = (plan && plan.music && plan.music.path)
+    ? plan.music.path.replace(/[/\\][^/\\]+$/, "")
+    : (localStorage.getItem("aid_music_dir") || "");
+  $("mlPath").value = prefill;
+  $("mlInfo").textContent = "";
+  $("mlList").innerHTML = "";
+  $("musicModal").hidden = false;
+  if(prefill) loadMusicLib();
+  // An analyze job may still be running (reload / modal reopened).
+  api("/api/music/analyze/status").then(st => {
+    if(st.status === "running") pollMusicAnalyze();
+  }).catch(()=>{});
+}
+
+async function loadMusicLib(){
+  const path = $("mlPath").value.trim();
+  if(!path) return;
+  $("mlInfo").textContent = "読み込み中…";
+  try{
+    const res = await api(`/api/music/tracks?path=${encodeURIComponent(path)}`);
+    localStorage.setItem("aid_music_dir", res.path);
+    const list = $("mlList");
+    list.innerHTML = "";
+    if(!res.tracks.length){
+      list.innerHTML = '<div class="diritem">音楽ファイル(.mp3/.wav/.m4a)がありません</div>';
+    }
+    for(const t of res.tracks){
+      const row = document.createElement("div");
+      row.className = "mustrack";
+      const facts = t.analyzed ? musicFactsLine(t) : "";
+      row.innerHTML = `
+        <button class="small" data-k="pick">選択</button>
+        <div style="flex:1; min-width:0;">
+          <div>
+            <span class="mono">${escapeAttr(t.file_name)}</span>
+            ${ t.duration ? `<span class="fname mono"> ${fmt(t.duration)}s</span>` : "" }
+            <span class="mubadge ${t.analyzed ? "ok" : ""}">${t.analyzed ? "解析済み" : "未解析"}</span>
+          </div>
+          ${ facts ? `<div class="facts">${escapeAttr(facts)}</div>` : "" }
+          ${ t.description ? `<div class="desc2">${escapeAttr(t.description.slice(0,160))}</div>` : "" }
+        </div>`;
+      row.querySelector('[data-k="pick"]').onclick = () => pickLibraryTrack(t);
+      list.appendChild(row);
+    }
+    $("mlInfo").textContent =
+      `${res.tracks.length} 曲(解析済み ${res.analyzed_count})`;
+  }catch(e){
+    $("mlInfo").textContent = e.message;
+  }
+}
+
+function pickLibraryTrack(t){
+  if(!plan) return;
+  const prev = plan.music;
+  plan.music = {
+    path: t.path,
+    file_name: t.file_name,
+    duration: t.duration || null,
+    enabled: true,
+    gain_db: prev ? prev.gain_db : -18.0,
+    fade_in: prev ? prev.fade_in : 1.5,
+    fade_out: prev ? prev.fade_out : 3.0,
+    ducking: prev ? prev.ducking : true,
+    reason: "手動選択",
+    confidence: 1.0,
+  };
+  setDirty(true);
+  renderMusicCard();
+  $("musicModal").hidden = true;
+  note(`BGMを ${t.file_name} に変更しました(保存で確定)`);
+}
+
+async function startMusicAnalyze(){
+  const path = $("mlPath").value.trim();
+  if(!path) return;
+  try{
+    await api("/api/music/analyze", {
+      method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({path}),
+    });
+  }catch(e){ $("mlInfo").textContent = e.message; return; }
+  pollMusicAnalyze();
+}
+
+function pollMusicAnalyze(){
+  clearTimeout(musicPollTimer);
+  $("mlAnalyze").disabled = true;
+  const poll = async () => {
+    try{
+      const st = await api("/api/music/analyze/status");
+      if(st.status === "running"){
+        const pr = st.progress;
+        $("mlInfo").textContent = pr && pr.item
+          ? `解析中… ${pr.total != null ? `${(pr.done||0)+1}/${pr.total} ` : ""}${pr.item}`
+          : "解析中… " + (st.log.length ? st.log[st.log.length-1] : "");
+        musicPollTimer = setTimeout(poll, 2000);
+        return;
+      }
+      $("mlAnalyze").disabled = false;
+      if(st.status === "failed"){
+        $("mlInfo").textContent = "解析失敗: " + (st.error || "");
+      }else if(st.status === "done"){
+        $("mlInfo").textContent = "解析完了";
+        await loadMusicLib();
+        if(plan && plan.music) renderMusicCard();  // refresh facts line
+      }
+    }catch(e){
+      $("mlAnalyze").disabled = false;
+      $("mlInfo").textContent = e.message;
+    }
+  };
+  poll();
+}
+
+$("mlLoad").onclick = loadMusicLib;
+$("mlPath").onkeydown = e => { if(e.key === "Enter") loadMusicLib(); };
+$("mlAnalyze").onclick = startMusicAnalyze;
+$("mlClose").onclick = () => {
+  $("musicModal").hidden = true;
+  if(musicPollTimer) clearTimeout(musicPollTimer);
+};
+$("musicModal").onclick = e => {
+  if(e.target === $("musicModal")) $("mlClose").onclick();
+};
+
+// --- per-video preview modal ------------------------------------------
+
+function openVideoPreview(seg, startAt){
+  const v = $("vmPlayer");
+  $("vmTitle").textContent = seg.asset_name || seg.segment_id || "";
+  $("vmRange").textContent =
+    `セグメント ${fmt(seg.seg_start ?? 0)}–${fmt(seg.seg_end ?? 0)}s から再生` +
+    "(動画全体をシークできます)";
+  $("videoModal").hidden = false;
+  const t = startAt ?? seg.seg_start ?? 0;
+  v.onloadedmetadata = () => {
+    try{ v.currentTime = Math.min(t, Math.max(0, v.duration - 0.1)); }catch(_){}
+    v.play().catch(()=>{});
+  };
+  v.src = seg.video || `/api/segments/${seg.segment_id}/video.mp4`;
+}
+// --- media metadata (tags) modal --------------------------------------
+
+const META_LABELS = [
+  ["file_name", "ファイル名"], ["path", "パス"], ["duration", "長さ (秒)"],
+  ["size", "サイズ (bytes)"], ["status", "解析状態"],
+];
+const MD_LABELS = [
+  ["video_codec", "映像コーデック"], ["width", "幅"], ["height", "高さ"],
+  ["fps", "フレームレート"], ["bit_depth", "ビット深度"], ["pix_fmt", "ピクセル形式"],
+  ["color_primaries", "色域"], ["color_transfer", "ガンマ/転送特性"],
+  ["color_space", "色空間"], ["rotation", "回転"],
+  ["audio_codec", "音声コーデック"], ["audio_channels", "音声ch"],
+  ["audio_sample_rate", "サンプルレート"],
+  ["creation_time", "creation_time (記録値)"], ["timecode", "タイムコード"],
+  ["camera_make", "カメラメーカー"], ["camera_model", "カメラ機種"], ["gps", "GPS"],
+];
+
+function metaRow(label, value){
+  if(value === null || value === undefined || value === "") return "";
+  return `<tr><td>${escapeAttr(String(label))}</td><td class="mono">${escapeAttr(String(value))}</td></tr>`;
+}
+
+const AI_LABELS = [
+  ["description", "説明 (VLM)"], ["subjects", "被写体"], ["actions", "動作"],
+  ["mood", "ムード"], ["camera_motion", "カメラの動き"],
+  ["notable_events", "注目イベント"], ["story_roles", "ストーリー上の役割"],
+  ["narrative_values", "物語的価値"], ["transcript", "文字起こし (この区間)"],
+  ["quality_flags", "品質フラグ"], ["sharpness", "シャープネス"],
+  ["loudness_lufs", "ラウドネス (LUFS)"], ["silence_ratio", "無音率"],
+];
+
+async function openMediaInfo(assetId, segmentId){
+  let info;
+  try{ info = await api(`/api/assets/${assetId}/metadata`); }
+  catch(e){ alert(e.message); return; }
+  $("mmTitle").textContent = info.file_name;
+  let rows = "";
+  if(segmentId){
+    try{
+      const ai = await api(`/api/segments/${segmentId}/understanding`);
+      const u = ai.understanding;
+      rows += `<tr class="metasep"><td colspan="2">AIが検出した情報(セグメント ${fmt(u.start)}–${fmt(u.end)}s)</td></tr>`;
+      for(const [key, label] of AI_LABELS){
+        const value = u[key];
+        rows += metaRow(label, Array.isArray(value) ? value.join(", ") : value);
+      }
+      if(ai.vision_provenance)
+        rows += metaRow("映像理解モデル",
+          `${ai.vision_provenance.model || ""}` +
+          (ai.vision_provenance.prompt_version ? ` (prompt ${ai.vision_provenance.prompt_version})` : ""));
+      if(ai.embedding_models && ai.embedding_models.length)
+        rows += metaRow("検索用embedding", ai.embedding_models.join(", "));
+      rows += `<tr class="metasep"><td colspan="2">メディア情報(ファイル全体)</td></tr>`;
+    }catch(e){ /* segment info is best-effort */ }
+  }
+  for(const [key, label] of META_LABELS) rows += metaRow(label, info[key]);
+  rows += metaRow("撮影開始 (ローカル時刻)", info.recording_start_local);
+  if(info.metadata.timecode)
+    rows += metaRow("タイムコードの扱い", info.timecode_trusted
+      ? "時計と整合 — 開始時刻の高精度化に使用"
+      : "時計と不整合 — 参考値として保存のみ(時刻には未使用)");
+  for(const [key, label] of MD_LABELS) rows += metaRow(label, info.metadata[key]);
+  const raw = info.metadata.raw_tags || {};
+  const rawKeys = Object.keys(raw).sort();
+  if(rawKeys.length){
+    rows += `<tr class="metasep"><td colspan="2">生タグ (ffprobe, ${rawKeys.length}件)</td></tr>`;
+    for(const key of rawKeys) rows += metaRow(key, raw[key]);
+  }
+  $("mmBody").innerHTML = `<table class="metatable">${rows}</table>`;
+  $("metaModal").hidden = false;
+}
+$("mmClose").onclick = () => { $("metaModal").hidden = true; };
+$("metaModal").onclick = e => { if(e.target === $("metaModal")) $("metaModal").hidden = true; };
+
+function closeVideoPreview(){
+  const v = $("vmPlayer");
+  v.pause();
+  v.removeAttribute("src");
+  v.load();
+  $("videoModal").hidden = true;
+}
+$("vmClose").onclick = closeVideoPreview;
+$("videoModal").onclick = e => {
+  if(e.target === $("videoModal")) closeVideoPreview();
+};
+document.addEventListener("keydown", e => {
+  if(e.key === "Escape" && !$("videoModal").hidden) closeVideoPreview();
+});
+
+$("exportSel").onchange = () => {
+  const format = $("exportSel").value;
+  $("exportSel").value = "";
+  if(!format || !planId) return;
+  if(dirty && !confirm("未保存の変更は書き出しに含まれません。保存済みの内容で書き出しますか?")) return;
+  const a = document.createElement("a");
+  a.href = `/api/plans/${planId}/export/${format}`;
+  a.download = "";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  note(`${format.toUpperCase()} を書き出しました`);
+};
+
+$("renderBtn").onclick = async () => {
+  if(dirty && !confirm("未保存の変更はレンダリングに反映されません。現在の保存済みプランでレンダリングしますか?")) return;
+  await api(`/api/plans/${planId}/render`, {method:"POST"});
+  pollRender();
+};
+
+function pollRender(){
+  clearTimeout(pollTimer);
+  $("renderState").textContent = "レンダリング中…";
+  const tick = async () => {
+    const st = await api(`/api/plans/${planId}/render/status`);
+    if(st.status === "running"){ pollTimer = setTimeout(tick, 2000); return; }
+    if(st.status === "failed"){ $("renderState").textContent = "失敗: " + st.error; return; }
+    if(st.status === "done"){ updatePreviewLink(true); }
+  };
+  tick();
+}
+
+function updatePreviewLink(fresh){
+  fetch(`/api/plans/${planId}/preview.mp4`, {method:"HEAD"}).then(r => {
+    if(r.ok){
+      $("player").src = `/api/plans/${planId}/preview.mp4?t=${fresh?Date.now():0}`;
+      $("renderState").textContent = "レンダリング済み";
+    } else {
+      $("player").removeAttribute("src");
+      $("renderState").textContent = "未レンダリング";
+    }
+  });
+}
+
+// --- creation flow ----------------------------------------------------
+
+const PHASES = [
+  ["ingest", "取り込み"], ["segments", "分割/CV"], ["speech", "音声認識"],
+  ["vision", "映像理解"], ["embedding", "検索索引"], ["music", "BGM解析"],
+  ["director", "編集立案"], ["render", "レンダリング"],
+];
+let createPolling = null;
+
+function initCreate(projects){
+  const history = $("pathHistory");
+  history.innerHTML = "";
+  for(const p of projects){
+    const o = document.createElement("option");
+    o.value = p.root_dir;
+    history.appendChild(o);
+  }
+  api("/api/profiles").then(({profiles, default: def}) => {
+    const sel = $("cfProfile");
+    sel.innerHTML = "";
+    for(const pr of profiles){
+      const o = document.createElement("option");
+      o.value = pr.name; o.textContent = pr.name; o.title = pr.description;
+      sel.appendChild(o);
+    }
+    if(def) sel.value = def;
+  });
+
+  $("createToggle").onclick = () => {
+    const opened = $("createPanel").classList.toggle("open");
+    // Creating again from an open project inherits its latest settings.
+    if(opened && projectId) prefillFromProject(projectId);
+  };
+  $("cfCaptions").onchange = e =>
+    $("cfCapFmt").style.display = e.target.value === "none" ? "none" : "inline-block";
+
+  let debounce = null;
+  $("cfPath").oninput = () => {
+    clearTimeout(debounce);
+    debounce = setTimeout(validatePath, 350);
+  };
+  $("createBtn").onclick = startCreate;
+  $("jobCloseBtn").onclick = () => {
+    $("progressView").classList.remove("open");
+    $("createForm").style.display = "";
+    $("jobCloseBtn").style.display = "none";
+    $("jobError").textContent = "";
+  };
+
+  // A job may already be running (page reload) — or have finished while
+  // the page was away: surface the result once instead of saying nothing.
+  api("/api/create/status").then(async st => {
+    if(st.status === "running"){ showProgress(); pollCreate(); return; }
+    if(st.status === "done" && st.plan_id && jobUnseen(st)){
+      markJobSeen(st);
+      // A deep link takes precedence over jumping to the finished plan.
+      if(location.hash.includes("plan=")) return;
+      note("作成が完了しました — 編集案を開きます");
+      await openPlanById(st.plan_id);
+    }else if(st.status === "failed" && jobUnseen(st)){
+      markJobSeen(st);
+      $("createPanel").classList.add("open");
+      $("jobError").textContent = "前回の作成が失敗しています:\n" + (st.error || "不明なエラー");
+    }
+  }).catch(()=>{});
+}
+
+async function prefillFromProject(pid){
+  try{
+    const proj = projectsCache.find(p => p.id === pid);
+    const { plans } = await api(`/api/projects/${pid}/plans`);
+    if(proj){
+      $("cfPath").value = proj.root_dir || $("cfPath").value;
+      $("cfProject").value = proj.name || "";
+    }
+    if(!plans.length){ validatePath(); return; }
+    const it = plans[0].intent || {};   // newest plan first
+    if(it.user_prompt != null) $("cfPrompt").value = it.user_prompt;
+    $("cfFlow").value = (it.outline && it.outline.length) ? it.outline.join(" → ") : "";
+    if(it.target_duration) $("cfDuration").value = it.target_duration;
+    if(it.profile) $("cfProfile").value = it.profile;
+    if(it.canvas) $("cfCanvas").value = it.canvas;
+    if(it.captions != null){
+      $("cfCaptions").value = it.captions;
+      $("cfCaptions").onchange({target: $("cfCaptions")});
+    }
+    if(it.caption_format) $("cfCapFmt").value = it.caption_format;
+    if(it.subtitles != null) $("cfSubtitles").checked = !!it.subtitles;
+    $("cfMusic").value = it.music_dir || "";
+    validatePath();
+    note("前回の作成設定を引き継ぎました(自由に変更できます)");
+  }catch(e){ /* prefill is best-effort */ }
+}
+
+async function validatePath(){
+  const path = $("cfPath").value.trim();
+  const info = $("pathInfo");
+  if(!path){ info.textContent = ""; return; }
+  try{
+    const res = await api(`/api/footage/validate?path=${encodeURIComponent(path)}`);
+    if(!res.exists){
+      info.className = "pathinfo bad"; info.textContent = "ディレクトリが見つかりません";
+    } else if(res.video_count === 0){
+      info.className = "pathinfo bad"; info.textContent = "動画ファイルがありません";
+    } else {
+      info.className = "pathinfo ok";
+      info.textContent = `動画 ${res.video_count} 本を検出` +
+        (res.known_project ? "(解析済みプロジェクト — 2回目以降は高速)" : "") +
+        ": " + res.files.slice(0,4).join(", ") + (res.video_count > 4 ? " …" : "");
+    }
+  }catch(e){ info.className = "pathinfo bad"; info.textContent = e.message; }
+}
+
+async function startCreate(){
+  const body = {
+    footage_path: $("cfPath").value.trim(),
+    project_name: $("cfProject").value.trim() || null,
+    prompt: $("cfPrompt").value.trim(),
+    duration: parseFloat($("cfDuration").value) || 60,
+    profile: $("cfProfile").value || null,
+    captions: $("cfCaptions").value,
+    caption_format: $("cfCaptions").value === "none" ? null : $("cfCapFmt").value,
+    subtitles: $("cfSubtitles").checked,
+    music_path: $("cfMusic").value.trim() || null,
+    flow: $("cfFlow").value.trim() || null,
+    canvas: $("cfCanvas").value,
+  };
+  if(!body.footage_path){ alert("素材パスを入力してください"); return; }
+  try{
+    await api("/api/create", {
+      method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify(body),
+    });
+  }catch(e){ alert(e.message); return; }
+  showProgress();
+  pollCreate();
+}
+
+function showProgress(){
+  $("createPanel").classList.add("open");
+  $("createForm").style.display = "none";
+  $("progressView").classList.add("open");
+  $("createBtn").disabled = true;
+}
+
+function renderPhases(current){
+  const chips = $("phaseChips");
+  chips.innerHTML = "";
+  const idx = PHASES.findIndex(([k]) => k === current);
+  PHASES.forEach(([key, label], i) => {
+    const s = document.createElement("span");
+    s.className = "phase" + (key === current ? " active" : (idx >= 0 && i < idx ? " done2" : ""));
+    s.textContent = label;
+    chips.appendChild(s);
+  });
+}
+
+function pollCreate(){
+  clearTimeout(createPolling);
+  const tick = async () => {
+    const st = await api("/api/create/status");
+    renderPhases(st.phase);
+    const pr = st.progress;
+    const box = $("phaseProgress");
+    if(st.status === "running" && pr && (pr.total || pr.item)){
+      box.style.display = "block";
+      const pct = pr.total ? Math.round(100 * (pr.done || 0) / pr.total) : 0;
+      $("pbarFill").style.width = pct + "%";
+      $("phaseDetail").textContent =
+        (pr.total != null ? `${(pr.done || 0) + 1}/${pr.total} ` : "") + (pr.item || "");
+    } else {
+      box.style.display = "none";
+    }
+    const logEl = $("joblog");
+    logEl.textContent = (st.log || []).join("\n");
+    logEl.scrollTop = logEl.scrollHeight;
+    const badge = $("runBadge");
+    if(st.status === "running"){
+      badge.textContent = "作成中: " + (PHASES.find(([k])=>k===st.phase)?.[1] || st.phase || "…");
+      badge.classList.add("on");
+      createPolling = setTimeout(tick, 2000);
+      return;
+    }
+    badge.classList.remove("on");
+    $("createBtn").disabled = false;
+    $("jobCloseBtn").style.display = "inline-block";
+    if(st.status === "failed"){
+      badge.textContent = "";
+      $("jobError").textContent = "作成に失敗しました:\n" + (st.error || "不明なエラー");
+      return;
+    }
+    if(st.status === "done" && st.plan_id){
+      badge.textContent = "作成完了";
+      markJobSeen(st);
+      await openPlanById(st.plan_id);
+      $("jobCloseBtn").click();
+    } else if(st.status === "done"){
+      // Analysis-only job (VLM再解析): no plan to open.
+      badge.textContent = "再解析完了";
+      markJobSeen(st);
+      $("jobCloseBtn").click();
+      if(projectId){ loadMemory(); if(planId) loadPlan(planId); }
+    }
+  };
+  tick();
+}
+
+// The new plan's project is whichever contains it — open it there.
+async function openPlanById(pid){
+  const projects = await refreshProjects();
+  for(const p of projects){
+    const { plans } = await api(`/api/projects/${p.id}/plans`);
+    if(plans.some(x => x.id === pid)){
+      await openProject(p.id);
+      await loadPlan(pid);
+      return true;
+    }
+  }
+  return false;
+}
+
+// One-time acknowledgement of a finished job across reloads.
+function jobFingerprint(st){ return JSON.stringify([st.status, st.plan_id, st.error]); }
+function markJobSeen(st){ localStorage.setItem("aid_job_seen", jobFingerprint(st)); }
+function jobUnseen(st){ return localStorage.getItem("aid_job_seen") !== jobFingerprint(st); }
+
+init().catch(e => note("初期化エラー: " + e.message));
+</script>
+</body>
+</html>

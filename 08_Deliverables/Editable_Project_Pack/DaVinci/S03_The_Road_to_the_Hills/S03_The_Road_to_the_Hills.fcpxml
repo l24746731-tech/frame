@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+<resources>
+<format id="r1" frameDuration="1/30s" width="1080" height="1920"/>
+<format id="r2" frameDuration="1/30s" width="1920" height="1080"/>
+<asset id="r3" name="IMG_3406" start="0s" duration="13s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3406.MOV"/></asset>
+<asset id="r4" name="IMG_3407" start="0s" duration="127/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3407.MOV"/></asset>
+<asset id="r5" name="IMG_3063" start="0s" duration="181s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3063.MOV"/></asset>
+<asset id="r6" name="IMG_3329" start="0s" duration="5833/30s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3329.MOV"/></asset>
+<asset id="r7" name="IMG_E3069" start="0s" duration="5503/30s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_E3069.MOV"/></asset>
+<asset id="r8" name="IMG_3315" start="0s" duration="84/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3315.MOV"/></asset>
+<format id="r9" frameDuration="1/25s" width="4032" height="3024"/>
+<asset id="r10" name="IMG_3408" start="0s" duration="6s" hasVideo="1" format="r9" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3408.jpg"/></asset>
+<effect id="r11" name="Basic Title" uid=".../Titles.localized/Bumper:Opener.localized/Basic Title.localized/Basic Title.moti"/>
+<effect id="r12" name="Cross Dissolve" uid="FxPlug:4731E73A-8DAC-4113-9A30-AE85B1761265"/>
+<effect id="r13" name="Audio Crossfade" uid="FFAudioTransition"/>
+</resources>
+<library><event name="MakeMyClip"><project name="S03_The_Road_to_the_Hills"><sequence format="r1" duration="442/15s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k"><spine>
+<title ref="r11" offset="0s" duration="71/30s" name="THE ROAD TO THE HILLS" start="3600s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 0"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts1">THE ROAD TO THE HILLS</text-style></text><text-style-def id="ts1"><text-style font="Helvetica" fontSize="58" fontColor="1 1 1 1" alignment="center"/></text-style-def></title>
+<transition name="Cross Dissolve" offset="67/30s" duration="4/15s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<asset-clip ref="r3" offset="71/30s" name="IMG_3406" start="8/15s" duration="103/30s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="17/3s" duration="4/15s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<asset-clip ref="r4" offset="29/5s" name="IMG_3407" start="8/15s" duration="56/15s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="47/5s" duration="4/15s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<asset-clip ref="r5" offset="143/15s" name="IMG_3063" start="722/15s" duration="56/15s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="197/15s" duration="4/15s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<asset-clip ref="r6" offset="199/15s" name="IMG_3329" start="842/15s" duration="56/15s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="253/15s" duration="4/15s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<asset-clip ref="r7" offset="17s" name="IMG_E3069" start="1352/15s" duration="56/15s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="103/5s" duration="4/15s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<asset-clip ref="r8" offset="311/15s" name="IMG_3315" start="92/15s" duration="56/15s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="73/3s" duration="4/15s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<asset-clip ref="r10" offset="367/15s" name="IMG_3408" start="2/15s" duration="41/15s" format="r9"></asset-clip>
+<transition name="Cross Dissolve" offset="406/15s" duration="4/15s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<title ref="r11" offset="136/5s" duration="34/15s" name="TAKE THE SCENIC ROUTE" start="3600s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 0"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts2">TAKE THE SCENIC ROUTE</text-style></text><text-style-def id="ts2"><text-style font="Helvetica" fontSize="30" fontColor="1 1 1 1" alignment="center"/></text-style-def></title>
+</spine></sequence></project></event></library>
+</fcpxml>

@@ -1,0 +1,173 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+.next/
+dist/
+build/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+*token*.json
+
+# AI models
+*.safetensors
+*.ckpt
+*.gguf
+*.pth
+*.pt
+*.onnx
+*.tflite
+*.litertlm
+*.engine
+
+# Model and checkpoint directories
+**/ComfyUI/models/
+**/models/checkpoints/
+**/models/diffusion_models/
+**/models/vae/
+**/models/loras/
+**/models/text_encoders/
+
+# Video and audio assets
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.aac
+
+# Generated files
+**/render_cache/
+**/renders/
+**/proxies/
+**/CacheClip/
+**/temp/
+**/tmp/
+**/.cache/
+**/__pycache__/
+
+# Archives and installers
+*.zip
+*.rar
+*.7z
+*.iso
+*.dmg
+*.exe
+
+# System
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Git temporary
+*.log
+*.tmp
+*.bak
+
+# FRAME STUDIO DEVELOPMENT ENVIRONMENTS
+**/studio_venv/
+**/.venv/
+**/venv/
+**/env/
+**/site-packages/
+**/__pycache__/
+**/*.pyc
+
+# BUNDLED APPLICATION RUNTIMES
+_StudioEngine/tools/Blender/runtime/
+_StudioEngine/tools/Video2X/runtime/
+
+# COMFYUI MODEL WEIGHTS
+_StudioEngine/ComfyUI/models/
+
+# GENERATED AI DIRECTOR DATA
+_StudioEngine/workspace/AI_Director/cache/
+_StudioEngine/workspace/AI_Director/temp/
+
+# APPLICATION LOGS
+**/logs/
+**/*.log
+
+# DEBUG SYMBOLS
+**/*.pdb
+
+# GENERATED TEST AND BUILD DATA
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+
+# CLOUD-STORED CREATIVE ASSETS
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.exr
+*.hdr
+*.psd
+*.blend
+*.fbx
+*.obj
+*.stl
+
+# PROJECT GENERATED DATA
+**/source_media/
+**/imports/videos/
+**/patch_backups/
+
+# FRAME Studio safe GitHub upload exclusions
+.env
+.env.*
+!.env.example
+!.env.template
+**/*.pem
+**/*.p12
+**/*.pfx
+**/*.key
+**/node_modules/
+**/.venv/
+**/venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/*.safetensors
+**/*.ckpt
+**/*.pth
+**/*.pt
+**/*.onnx
+**/*.engine
+**/*.gguf
+**/*.mp4
+**/*.mov
+**/*.mkv
+**/*.avi
+**/*.wav
+**/*.mp3
+**/*.flac
+**/*.zip
+**/*.rar
+**/*.7z
+**/*.iso
+**/*.log

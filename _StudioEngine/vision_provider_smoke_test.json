@@ -1,0 +1,40 @@
+{
+  "valid": true,
+  "elapsed": 162.2,
+  "analysis": {
+    "description": "A brick building with an archway and Bengali signage is surrounded by lush greenery. Two people are visible: one standing near a gate and another bending over in the garden. The scene depicts a quiet outdoor area with vegetation and structures.",
+    "subjects": [
+      "brick building with archway and Bengali signage",
+      "two people",
+      "trees",
+      "plants",
+      "gate",
+      "tarp",
+      "red umbrella"
+    ],
+    "actions": [
+      "one person stands near a gate",
+      "another person bends over in the garden"
+    ],
+    "mood": [
+      "calm",
+      "natural",
+      "serene"
+    ],
+    "camera_motion": "static",
+    "notable_events": [
+      "Bengali signage on building",
+      "person standing near gate",
+      "person bending in garden"
+    ],
+    "story_roles": [
+      "establishing",
+      "b-roll"
+    ],
+    "narrative_values": [
+      "Establishes a location (likely a community garden or similar space) and provides context for the area's environment and daily life in a travel/vlog narrative."
+    ]
+  },
+  "model": "qwen3-vl:8b",
+  "endpoint": "http://127.0.0.1:11434/v1"
+}

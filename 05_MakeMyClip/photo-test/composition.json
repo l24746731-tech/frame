@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "rev": 2,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "media",
+          "id": "clip_6a2746fe",
+          "startSec": 0,
+          "effects": [],
+          "mediaId": "m_2693efd1a76d",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        }
+      ],
+      "transitions": [],
+      "muted": false
+    }
+  ]
+}

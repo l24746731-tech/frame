@@ -1,0 +1,197 @@
+[
+  {
+    "id": "05_The_Quieter_Side",
+    "ok": false,
+    "segments_added": 26,
+    "segments_dropped": [],
+    "durationSec": 136,
+    "canvas": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 24
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\05_The_Quieter_Side"
+  },
+  {
+    "id": "S01_Meghalaya_in_Motion",
+    "ok": false,
+    "segments_added": 8,
+    "segments_dropped": [],
+    "durationSec": 33.4,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S01_Meghalaya_in_Motion"
+  },
+  {
+    "id": "S02_Shillong_After_Dark",
+    "ok": false,
+    "segments_added": 8,
+    "segments_dropped": [],
+    "durationSec": 32.2,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S02_Shillong_After_Dark"
+  },
+  {
+    "id": "S03_The_Road_to_the_Hills",
+    "ok": false,
+    "segments_added": 7,
+    "segments_dropped": [],
+    "durationSec": 31.599999999999998,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S03_The_Road_to_the_Hills"
+  },
+  {
+    "id": "S04_Golden_Hour",
+    "ok": false,
+    "segments_added": 9,
+    "segments_dropped": [],
+    "durationSec": 36.4,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S04_Golden_Hour"
+  },
+  {
+    "id": "S05_Friends_on_the_Road",
+    "ok": false,
+    "segments_added": 9,
+    "segments_dropped": [],
+    "durationSec": 32.9,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S05_Friends_on_the_Road"
+  },
+  {
+    "id": "S06_Guwahati_City_Pulse",
+    "ok": false,
+    "segments_added": 8,
+    "segments_dropped": [],
+    "durationSec": 34.5,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S06_Guwahati_City_Pulse"
+  },
+  {
+    "id": "S07_Monsoon_Mood",
+    "ok": false,
+    "segments_added": 8,
+    "segments_dropped": [],
+    "durationSec": 35.9,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S07_Monsoon_Mood"
+  },
+  {
+    "id": "S08_Culture_in_Colour",
+    "ok": false,
+    "segments_added": 9,
+    "segments_dropped": [],
+    "durationSec": 32.9,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S08_Culture_in_Colour"
+  },
+  {
+    "id": "S09_River_Reset",
+    "ok": false,
+    "segments_added": 8,
+    "segments_dropped": [],
+    "durationSec": 34.4,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S09_River_Reset"
+  },
+  {
+    "id": "S10_The_Journey_Home",
+    "ok": false,
+    "segments_added": 9,
+    "segments_dropped": [],
+    "durationSec": 36.9,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S10_The_Journey_Home"
+  },
+  {
+    "id": "S11_Memories_in_Monochrome",
+    "ok": false,
+    "segments_added": 9,
+    "segments_dropped": [],
+    "durationSec": 35.5,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S11_Memories_in_Monochrome"
+  },
+  {
+    "id": "S12_The_Trip_in_Frames",
+    "ok": false,
+    "segments_added": 14,
+    "segments_dropped": [],
+    "durationSec": 35.699999999999996,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S12_The_Trip_in_Frames"
+  }
+]

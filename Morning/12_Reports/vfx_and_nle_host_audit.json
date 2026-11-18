@@ -1,0 +1,173 @@
+﻿{
+    "comfyPortOwners":  [
+                            {
+                                "pid":  25244,
+                                "name":  "python.exe",
+                                "commandLine":  "\"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" \"C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\main.py\" --listen 127.0.0.1 --port 8188 --enable-manager --lowvram --preview-method auto"
+                            }
+                        ],
+    "comfyProcesses":  [
+                           {
+                               "ProcessId":  45140,
+                               "Name":  "powershell.exe",
+                               "CommandLine":  "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -Command \"\u0026 \u0027C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\.venv\\Scripts\\python.exe\u0027 \u0027C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\main.py\u0027 --listen 127.0.0.1 --port 8188 --enable-manager --lowvram --preview-method auto\""
+                           },
+                           {
+                               "ProcessId":  46140,
+                               "Name":  "python.exe",
+                               "CommandLine":  "\"C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\.venv\\Scripts\\python.exe\" \"C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\main.py\" --listen 127.0.0.1 --port 8188 --enable-manager --lowvram --preview-method auto"
+                           },
+                           {
+                               "ProcessId":  25244,
+                               "Name":  "python.exe",
+                               "CommandLine":  "\"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" \"C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\main.py\" --listen 127.0.0.1 --port 8188 --enable-manager --lowvram --preview-method auto"
+                           }
+                       ],
+    "loadedVfxNodes":  [
+
+                       ],
+    "loadedVhsNodes":  [
+                           "VHS_VideoCombine",
+                           "VHS_LoadVideo",
+                           "VHS_LoadVideoPath",
+                           "VHS_LoadVideoFFmpeg",
+                           "VHS_LoadVideoFFmpegPath",
+                           "VHS_LoadImagePath",
+                           "VHS_LoadImages",
+                           "VHS_LoadImagesPath",
+                           "VHS_LoadAudio",
+                           "VHS_LoadAudioUpload",
+                           "VHS_AudioToVHSAudio",
+                           "VHS_VHSAudioToAudio",
+                           "VHS_PruneOutputs",
+                           "VHS_BatchManager",
+                           "VHS_VideoInfo",
+                           "VHS_VideoInfoSource",
+                           "VHS_VideoInfoLoaded",
+                           "VHS_SelectFilename",
+                           "VHS_VAEEncodeBatched",
+                           "VHS_VAEDecodeBatched",
+                           "VHS_SplitLatents",
+                           "VHS_SplitImages",
+                           "VHS_SplitMasks",
+                           "VHS_MergeLatents",
+                           "VHS_MergeImages",
+                           "VHS_MergeMasks",
+                           "VHS_GetLatentCount",
+                           "VHS_GetImageCount",
+                           "VHS_GetMaskCount",
+                           "VHS_DuplicateLatents",
+                           "VHS_DuplicateImages",
+                           "VHS_DuplicateMasks",
+                           "VHS_SelectEveryNthLatent",
+                           "VHS_SelectEveryNthImage",
+                           "VHS_SelectEveryNthMask",
+                           "VHS_SelectLatents",
+                           "VHS_SelectImages",
+                           "VHS_SelectMasks",
+                           "VHS_Unbatch",
+                           "VHS_SelectLatest"
+                       ],
+    "comfyQueue":  {
+                       "pending":  0,
+                       "running":  0
+                   },
+    "comfyPluginFiles":  [
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\.gitignore",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\icon.png",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\LICENSE",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\pyproject.toml",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\README.md",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\requirements.txt",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\__init__.py",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\.github\\workflows\\publish_node.yml",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\example_workflows\\rtx_image_upscale.jpg",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\example_workflows\\rtx_image_upscale.json",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\example_workflows\\rtx_long_video_hdr.jpg",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\example_workflows\\rtx_long_video_hdr.json",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\example_workflows\\rtx_video_frame_generation.jpg",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\example_workflows\\rtx_video_frame_generation.json",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\example_workflows\\rtx_video_full_workflow.jpg",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\example_workflows\\rtx_video_full_workflow.json",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\example_workflows\\rtx_video_hdr.jpg",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\example_workflows\\rtx_video_hdr.json",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\example_workflows\\rtx_video_upscale.jpg",
+                             "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\custom_nodes\\ComfyUI_Nvidia_VFX_Nodes\\example_workflows\\rtx_video_upscale.json"
+                         ],
+    "nvvfxImport":  "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\.venv\\Lib\\site-packages\\nvvfx\\__init__.py",
+    "mcpConfigFiles":  [
+                           "comfyui-mcp.local.json",
+                           "video-production-mcp.json",
+                           "video-production-studio.local.json",
+                           "video-production-studio.local.json.bak_20261117"
+                       ],
+    "premiereConfigs":  [
+
+                        ],
+    "coworkConnectors":  [
+
+                         ],
+    "relatedProcesses":  [
+                             {
+                                 "ProcessId":  22444,
+                                 "Name":  "python.exe",
+                                 "CommandLine":  "\"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\venv\\Scripts\\python.exe\" \"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\src\\server.py\""
+                             },
+                             {
+                                 "ProcessId":  15848,
+                                 "Name":  "node.exe",
+                                 "CommandLine":  "\"C:\\Program Files\\nodejs\\node.exe\" \"C:\\Users\\AMITH REDDY YANALA\\AppData\\Roaming\\npm\\node_modules\\premiere-pro-mcp\\dist\\index.js\""
+                             },
+                             {
+                                 "ProcessId":  8120,
+                                 "Name":  "python.exe",
+                                 "CommandLine":  "\"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" \"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\src\\server.py\""
+                             },
+                             {
+                                 "ProcessId":  13616,
+                                 "Name":  "node.exe",
+                                 "CommandLine":  "\"C:\\Program Files\\nodejs\\node.exe\"  \"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\bin\\davinci-resolve-advanced-mcp.mjs\""
+                             },
+                             {
+                                 "ProcessId":  48120,
+                                 "Name":  "powershell.exe",
+                                 "CommandLine":  "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -Command \"$ErrorActionPreference=\u0027Continue\u0027\nWrite-Output \u0027=== Editor install inventory ===\u0027\n$apps=@(\n\u0027C:\\Program Files\\Blackmagic Design\\DaVinci Resolve\\Resolve.exe\u0027,\n\u0027C:\\Program Files\\Adobe\\Adobe Premiere Pro 2020\\Adobe Premiere Pro.exe\u0027,\n\u0027C:\\Program Files\\Adobe\\Adobe Premiere Pro 2024\\Adobe Premiere Pro.exe\u0027,\n\u0027C:\\Program Files\\Adobe\\Adobe Premiere Pro 2025\\Adobe Premiere Pro.exe\u0027,\n\u0027C:\\Program Files\\Adobe\\Adobe Premiere Pro 2026\\Adobe Premiere Pro.exe\u0027,\n\u0027C:\\Program Files\\Adobe\\Adobe Media Encoder 2020\\Adobe Media Encoder.exe\u0027,\n\u0027C:\\Program Files\\Adobe\\Adobe Media Encoder 2024\\Adobe Media Encoder.exe\u0027\n)\nforeach($p in $apps){if(Test-Path $p){$f=Get-Item $p;Write-Output \\\"$($f.FullName) | $($f.VersionInfo.FileVersion)\\\"}}\nWrite-Output \u0027=== Editor processes ===\u0027\nGet-CimInstance Win32_Process|Where-Object {$_.Name -match \u0027Resolve|Premiere|Adobe Media Encoder\u0027}|Select-Object ProcessId,Name,ExecutablePath,CommandLine\nWrite-Output \u0027=== Community Resolve MCP ===\u0027\n$repo=\u0027C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\u0027\nif(Test-Path (Join-Path $repo \u0027package.json\u0027)){Get-Content (Join-Path $repo \u0027package.json\u0027) -Raw}\nWrite-Output \u0027=== ComfyUI status ===\u0027\ntry{Invoke-RestMethod \u0027http://127.0.0.1:8188/system_stats\u0027 -TimeoutSec 5|ConvertTo-Json -Depth 4}catch{$_.Exception.Message}\nWrite-Output \u0027=== ComfyUI model file sizes ===\u0027\n$paths=@(\n\u0027C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\models\\diffusion_models\\wan2.2_ti2v_5B_fp16.safetensors\u0027,\n\u0027C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\models\\vae\\wan2.2_vae.safetensors\u0027,\n\u0027C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\models\\text_encoders\\umt5_xxl_fp8_e4m3fn_scaled.safetensors\u0027\n)\nforeach($p in $paths){if(Test-Path $p){$f=Get-Item $p;Write-Output (\\\"{0} | {1:N2} GB\\\" -f $f.Name,($f.Length/1GB))}else{Write-Output \\\"MISSING $p\\\"}}\nWrite-Output \u0027=== Available disk ===\u0027\nGet-PSDrive C|Select-Object Name,@{N=\u0027FreeGB\u0027;E={[math]::Round($_.Free/1GB,1)}}\nWrite-Output \u0027=== AI Director UI ===\u0027\ntry{$x=Invoke-WebRequest \u0027http://127.0.0.1:8484/\u0027 -TimeoutSec 4;Write-Output \\\"HTTP=$($x.StatusCode) bytes=$($x.RawContentLength)\\\"}catch{Write-Output $_.Exception.Message}\nWrite-Output \u0027=== Existing MP4 inventory ===\u0027\nforeach($dir in @(\u0027C:\\davinci ai\\_VideoProductionStudio\\06_Exports\u0027,\u0027C:\\davinci ai\\_VideoProductionStudio\\08_Deliverables\u0027)){\n if(Test-Path $dir){$files=Get-ChildItem $dir -Recurse -File -Filter \u0027*.mp4\u0027;Write-Output \\\"$dir : $($files.Count) MP4\\\";$files|Select-Object -First 5 Name,Length}\n}\n\""
+                             },
+                             {
+                                 "ProcessId":  49060,
+                                 "Name":  "powershell.exe",
+                                 "CommandLine":  "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -Command \"$repo=\u0027C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\u0027\n$py=Join-Path $repo \u0027venv\\Scripts\\python.exe\u0027\nWrite-Output \\\"Doctor Python=$py\\\"\n\u0026 $py (Join-Path $repo \u0027scripts\\doctor.py\u0027)\nWrite-Output \\\"DOCTOR_EXIT=$LASTEXITCODE\\\"\nWrite-Output \u0027=== Resolve process/window ===\u0027\nGet-Process Resolve -ErrorAction SilentlyContinue|Select-Object Id,Responding,MainWindowTitle,MainWindowHandle,StartTime\nWrite-Output \u0027=== MCP server help ===\u0027\n\u0026 $py (Join-Path $repo \u0027src\\server.py\u0027) --help\n\""
+                             },
+                             {
+                                 "ProcessId":  48764,
+                                 "Name":  "python.exe",
+                                 "CommandLine":  "\"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\venv\\Scripts\\python.exe\" \"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\src\\server.py\" --help"
+                             },
+                             {
+                                 "ProcessId":  2456,
+                                 "Name":  "python.exe",
+                                 "CommandLine":  "\"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" \"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\src\\server.py\" --help"
+                             },
+                             {
+                                 "ProcessId":  55980,
+                                 "Name":  "python.exe",
+                                 "CommandLine":  "\"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\venv\\Scripts\\python.exe\" \"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\src\\server.py\""
+                             },
+                             {
+                                 "ProcessId":  45768,
+                                 "Name":  "node.exe",
+                                 "CommandLine":  "\"C:\\Program Files\\nodejs\\node.exe\" \"C:\\Users\\AMITH REDDY YANALA\\AppData\\Roaming\\npm\\node_modules\\premiere-pro-mcp\\dist\\index.js\""
+                             },
+                             {
+                                 "ProcessId":  27336,
+                                 "Name":  "python.exe",
+                                 "CommandLine":  "\"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" \"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\src\\server.py\""
+                             },
+                             {
+                                 "ProcessId":  55560,
+                                 "Name":  "node.exe",
+                                 "CommandLine":  "\"C:\\Program Files\\nodejs\\node.exe\"  \"C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\davinci-resolve-mcp\\bin\\davinci-resolve-advanced-mcp.mjs\""
+                             }
+                         ],
+    "auditTime":  "2026-11-17T00:31:56.2124114+05:30"
+}

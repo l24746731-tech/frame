@@ -1,0 +1,4 @@
+﻿Mixkit Stock Music Free License
+Permits free commercial/non-commercial projects, YouTube videos, social-media video posts, web/VOD, podcasts and online ads.
+Not permitted: CDs/DVDs, TV/radio broadcast, video games; do not distribute as standalone music-only asset, claim ownership, remix standalone, or register in rights management.
+Track catalog URLs/IDs are recorded in mixkit_music_catalog.json. Confirm current license before any paid campaign/advertising use; YouTube Content ID may still occasionally raise a claim even where music is licensed.

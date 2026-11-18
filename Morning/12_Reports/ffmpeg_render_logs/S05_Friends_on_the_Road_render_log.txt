@@ -1,0 +1,18 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\09_Exports\FFmpeg_StudioEngine\Shorts_9x16\S05_Friends_on_the_Road.mp4
+Segments: 9
+Duration: 26.900s
+Style: warm
+Music: Tears_of_Joy.mp3
+
+[in#9/mp3 @ 00000293e84c4c40] Estimating duration from bitrate, this may be inaccurate
+[hevc @ 00000293ea7ce240] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 00000293ea7cd380] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 00000293ea7cffc0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 0000029381020c40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000029388b9f200] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002938ab76480] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002938d4ca180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002938ff36040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000029390ab2540] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000293941f5b40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000029396e51dc0] deprecated pixel format used, make sure you did set range correctly

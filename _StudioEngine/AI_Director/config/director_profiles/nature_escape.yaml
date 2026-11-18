@@ -1,0 +1,19 @@
+name: nature_escape
+description: Nature-focused cinematic travel film built around landscapes, weather and atmosphere.
+goals:
+  - reveal the scale and character of each landscape
+  - combine establishing views with close natural details
+  - let weather, water, wind and environmental sound shape rhythm
+  - create a quiet, immersive progression
+  - close with a distinctive landscape image
+preferences:
+  chronology: flexible
+  visual_variety: high
+  natural_audio: essential
+  duplicate_shots: avoid
+  pace: slow
+avoid:
+  - repeated wide shots of the same view
+  - artificial zooms and speed ramps
+  - overuse of music where natural sound carries the scene
+  - inventing environmental details

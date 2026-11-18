@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+
+# Runtime state (media memory, proxies, renders)
+.aidirector/
+cache/
+
+# Local demo output and docker mounts
+demo/
+data/
+footage/
+
+# Installer build outputs and download cache
+dist/
+installer/cache/
+desktop/bin/
+desktop/tauri/src-tauri/target/
+
+# User-supplied vendor LUTs (licensed, not distributed)
+assets/luts/*.cube
+config/local.yaml

@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "rev": 9,
+  "entries": [
+    {
+      "id": "op_4e9b4bcd",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\videos\\IMG_3287.MOV"
+      },
+      "result": {
+        "mediaId": "m_3ff8e4959117",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\videos\\IMG_3287.MOV",
+          "durationSec": 4.23,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:47:28.048Z"
+    },
+    {
+      "id": "op_b2cf984d",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\videos\\IMG_3432.MOV"
+      },
+      "result": {
+        "mediaId": "m_db31bc35d3d5",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\videos\\IMG_3432.MOV",
+          "durationSec": 9.93,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:47:29.120Z"
+    },
+    {
+      "id": "op_821c1fc0",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3439.mp4"
+      },
+      "result": {
+        "mediaId": "m_2546ee7e8e1d",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3439.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:47:29.331Z"
+    },
+    {
+      "id": "op_96091d50",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3445.mp4"
+      },
+      "result": {
+        "mediaId": "m_f13cafc218a6",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3445.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:47:29.542Z"
+    },
+    {
+      "id": "op_aae0b003",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3446.mp4"
+      },
+      "result": {
+        "mediaId": "m_6872b859d22f",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3446.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:47:29.786Z"
+    },
+    {
+      "id": "op_c1a9a86f",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3455.mp4"
+      },
+      "result": {
+        "mediaId": "m_d8d9ab19689a",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3455.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:47:30.038Z"
+    },
+    {
+      "id": "op_fe3a506e",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3461.mp4"
+      },
+      "result": {
+        "mediaId": "m_8dece35f3fb1",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3461.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:47:30.248Z"
+    },
+    {
+      "id": "op_68fca370",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3481.mp4"
+      },
+      "result": {
+        "mediaId": "m_3b0c937a57e4",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3481.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:47:30.455Z"
+    },
+    {
+      "id": "op_1a2c8ed7",
+      "timestamp": "2026-11-15T17:47:30.654Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3501.mp4"
+      },
+      "result": {
+        "mediaId": "m_0c542545e6a9",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S04_Golden_Hour\\imports\\photos_portrait\\IMG_3501.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      }
+    }
+  ]
+}

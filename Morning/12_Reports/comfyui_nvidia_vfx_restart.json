@@ -1,0 +1,62 @@
+﻿{
+    "stderrLog":  "C:\\davinci ai\\_VideoProductionStudio\\Morning\\12_Reports\\comfyui_nvidia_vfx_stderr.log",
+    "loadedNvidiaVfxNodes":  [
+                                 "RTXVideoSuperResolution",
+                                 "RTXTrueHDR",
+                                 "RTXVideoFrameGeneration"
+                             ],
+    "newServerPid":  52076,
+    "python":  "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\.venv\\Scripts\\python.exe",
+    "stoppedProcessIds":  [
+                              25244
+                          ],
+    "queueBeforeRestart":  {
+                               "pending":  0,
+                               "running":  0
+                           },
+    "checkedAt":  "2026-11-17T00:33:04.7745211+05:30",
+    "apiReady":  true,
+    "stdoutLog":  "C:\\davinci ai\\_VideoProductionStudio\\Morning\\12_Reports\\comfyui_nvidia_vfx_stdout.log",
+    "vhsNodes":  [
+                     "VHS_VideoCombine",
+                     "VHS_LoadVideo",
+                     "VHS_LoadVideoPath",
+                     "VHS_LoadVideoFFmpeg",
+                     "VHS_LoadVideoFFmpegPath",
+                     "VHS_LoadImagePath",
+                     "VHS_LoadImages",
+                     "VHS_LoadImagesPath",
+                     "VHS_LoadAudio",
+                     "VHS_LoadAudioUpload",
+                     "VHS_AudioToVHSAudio",
+                     "VHS_VHSAudioToAudio",
+                     "VHS_PruneOutputs",
+                     "VHS_BatchManager",
+                     "VHS_VideoInfo",
+                     "VHS_VideoInfoSource",
+                     "VHS_VideoInfoLoaded",
+                     "VHS_SelectFilename",
+                     "VHS_VAEEncodeBatched",
+                     "VHS_VAEDecodeBatched",
+                     "VHS_SplitLatents",
+                     "VHS_SplitImages",
+                     "VHS_SplitMasks",
+                     "VHS_MergeLatents",
+                     "VHS_MergeImages",
+                     "VHS_MergeMasks",
+                     "VHS_GetLatentCount",
+                     "VHS_GetImageCount",
+                     "VHS_GetMaskCount",
+                     "VHS_DuplicateLatents",
+                     "VHS_DuplicateImages",
+                     "VHS_DuplicateMasks",
+                     "VHS_SelectEveryNthLatent",
+                     "VHS_SelectEveryNthImage",
+                     "VHS_SelectEveryNthMask",
+                     "VHS_SelectLatents",
+                     "VHS_SelectImages",
+                     "VHS_SelectMasks",
+                     "VHS_Unbatch",
+                     "VHS_SelectLatest"
+                 ]
+}

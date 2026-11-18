@@ -1,0 +1,19 @@
+name: documentary
+description: Narrative travel documentary with contextual pacing and naturalistic storytelling.
+goals:
+  - establish the journey and sense of place
+  - make every scene advance the story or emotional arc
+  - balance scale, detail, human moments and travel progression
+  - use natural sound as a narrative layer
+  - build a deliberate opening, middle and closing
+preferences:
+  chronology: preferred
+  visual_variety: high
+  natural_audio: essential
+  duplicate_shots: avoid
+  pace: medium
+avoid:
+  - arbitrary montage structure
+  - repeated visual information
+  - unsupported location or activity assumptions
+  - excessive transitions

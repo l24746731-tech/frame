@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01_The_Way_to_the_Clouds",
+    "ok": false,
+    "segments_added": 20,
+    "segments_dropped": [],
+    "durationSec": 103,
+    "canvas": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 24
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip\\01_The_Way_to_the_Clouds"
+  },
+  {
+    "id": "S01_Meghalaya_in_Motion",
+    "ok": false,
+    "segments_added": 8,
+    "segments_dropped": [],
+    "durationSec": 33.4,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip\\S01_Meghalaya_in_Motion"
+  }
+]

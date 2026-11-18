@@ -1,0 +1,172 @@
+﻿[
+    {
+        "id":  "LONG-01",
+        "profile":  "cinematic_travel",
+        "title":  "The Way to the Clouds",
+        "format":  "landscape",
+        "prompt":  "Create a premium cinematic travel documentary. Build atmosphere before information. Use the strongest establishing imagery, journey progression, meaningful discoveries, intimate details, natural sound and a quiet emotional closing image. Let exceptional shots breathe. Avoid generic montage and repeated compositions.",
+        "duration_seconds":  300,
+        "description":  "Signature slow-burn cinematic travel documentary",
+        "flow":  "strongest opening image -\u003e establishing the journey -\u003e movement and transitions -\u003e discoveries and memorable moments -\u003e detail and atmosphere -\u003e emotional breather -\u003e strongest closing image"
+    },
+    {
+        "id":  "LONG-02",
+        "profile":  "adventure_fast",
+        "title":  "Roads, Rain and Valleys",
+        "format":  "landscape",
+        "prompt":  "Create an energetic but coherent adventure travel film. Lead with an immediate visual hook, use movement and travel progression, build momentum in waves, let action resolve, then release into a strong landscape payoff. Never use unrelated clips just to cut faster.",
+        "duration_seconds":  240,
+        "description":  "Energetic adventure/travel treatment",
+        "flow":  "immediate hook -\u003e journey and movement -\u003e rising action -\u003e discoveries -\u003e peak visual sequence -\u003e breather -\u003e final payoff"
+    },
+    {
+        "id":  "LONG-03",
+        "profile":  "luxury_mood",
+        "title":  "A Quiet Escape",
+        "format":  "landscape",
+        "prompt":  "Create a refined premium travel film. Prioritise elegant compositions, exceptional light, texture, restrained transitions, natural sound and measured pacing. Use detail shots to support the landscape story. Avoid busy graphics, oversaturation and flashy transitions.",
+        "duration_seconds":  240,
+        "description":  "Premium refined travel mood film",
+        "flow":  "elegant opening -\u003e sense of place -\u003e broad landscape -\u003e intimate details -\u003e memorable experiences -\u003e quiet pause -\u003e elegant closing image"
+    },
+    {
+        "id":  "LONG-04",
+        "profile":  "nostalgic_memory",
+        "title":  "A Journey to Remember",
+        "format":  "landscape",
+        "prompt":  "Create an intimate emotional memory film. Find candid and meaningful moments, travel movement, atmospheric landscapes and details that make the trip feel personal. Build gentle emotional continuity and end reflectively. Do not invent people, conversations or events.",
+        "duration_seconds":  270,
+        "description":  "Intimate nostalgic memory film",
+        "flow":  "evocative opening -\u003e beginning of the journey -\u003e memorable shared moments -\u003e discoveries and details -\u003e reflective pause -\u003e closing memory"
+    },
+    {
+        "id":  "LONG-05",
+        "profile":  "documentary",
+        "title":  "The Complete Journey",
+        "format":  "landscape",
+        "prompt":  "Create a narrative documentary that explains the actual trip progression using only facts visible or present in source metadata. Prioritise clear sequence, varied shots, natural audio and purposeful chapters. Do not fabricate place names, dates or activity details.",
+        "duration_seconds":  300,
+        "description":  "Chronological narrative travel documentary",
+        "flow":  "beginning and context -\u003e journey -\u003e arrival and exploration -\u003e discoveries -\u003e people and details -\u003e return or final transition -\u003e ending"
+    },
+    {
+        "id":  "SHORT-01",
+        "profile":  "social_vertical",
+        "title":  "The First Look",
+        "format":  "portrait",
+        "prompt":  "Create a vertical short built around the single strongest visually clear establishing moment. Hook immediately, keep one coherent idea, preserve subject placement in the crop and end on the best visual beat.",
+        "duration_seconds":  30,
+        "description":  "Immediate visual hook / strongest establishing shot",
+        "flow":  "visual hook -\u003e reveal and build -\u003e payoff"
+    },
+    {
+        "id":  "SHORT-02",
+        "profile":  "adventure_fast",
+        "title":  "The Road Ahead",
+        "format":  "portrait",
+        "prompt":  "Create an energetic vertical travel short using coherent movement, roads, vehicle journeys or walking shots if present. Start with the strongest motion hook and end with a clear arrival or visual payoff.",
+        "duration_seconds":  25,
+        "description":  "Journey and motion short",
+        "flow":  "motion hook -\u003e journey build -\u003e arrival or payoff"
+    },
+    {
+        "id":  "SHORT-03",
+        "profile":  "nature_escape",
+        "title":  "Above the Clouds",
+        "format":  "portrait",
+        "prompt":  "Create an immersive vertical nature short centred on clouds, mist, fog, weather or atmosphere only where those scenes actually exist. Use slow intentional pacing and natural ambience. Skip this concept if the source lacks matching footage.",
+        "duration_seconds":  30,
+        "description":  "Clouds, mist and atmosphere if present",
+        "flow":  "atmospheric hook -\u003e reveal -\u003e lingering final image"
+    },
+    {
+        "id":  "SHORT-04",
+        "profile":  "nature_escape",
+        "title":  "Water and Wonder",
+        "format":  "portrait",
+        "prompt":  "Create a vertical short about water, waterfalls, rivers or streams only if these subjects are present. Use clear subject framing, natural sound and one coherent visual progression. Skip if no matching footage exists.",
+        "duration_seconds":  30,
+        "description":  "Waterfalls, rivers or water movement if present",
+        "flow":  "water hook -\u003e movement detail -\u003e strongest water payoff"
+    },
+    {
+        "id":  "SHORT-05",
+        "profile":  "luxury_mood",
+        "title":  "Little Details",
+        "format":  "portrait",
+        "prompt":  "Create a refined vertical detail short using the strongest close-ups, textures, food, signs, architecture or objects that are actually visible. Keep transitions clean and pacing deliberate. Skip unsupported themes.",
+        "duration_seconds":  20,
+        "description":  "Texture, food, architecture or detail moments",
+        "flow":  "detail hook -\u003e visual details -\u003e elegant closing detail"
+    },
+    {
+        "id":  "SHORT-06",
+        "profile":  "nostalgic_memory",
+        "title":  "The People Along the Way",
+        "format":  "portrait",
+        "prompt":  "Create an intimate vertical short centred on real human and candid travel moments if present. Respect context, use no invented names or dialogue, and preserve genuine moments rather than forcing posed imagery. Skip if footage contains no suitable people.",
+        "duration_seconds":  30,
+        "description":  "Candid people / human travel moments if present",
+        "flow":  "human moment hook -\u003e meaningful interaction -\u003e warm closing image"
+    },
+    {
+        "id":  "SHORT-07",
+        "profile":  "adventure_fast",
+        "title":  "Chasing the View",
+        "format":  "portrait",
+        "prompt":  "Create a fast, rhythmic vertical travel short using a coherent build toward the strongest scenic reveal. Use shot changes motivated by motion or composition, not random speed. Preserve a clear beginning and ending.",
+        "duration_seconds":  25,
+        "description":  "Fast energetic scenic reveal",
+        "flow":  "hook -\u003e movement -\u003e reveal"
+    },
+    {
+        "id":  "SHORT-08",
+        "profile":  "luxury_mood",
+        "title":  "Slow Moments",
+        "format":  "portrait",
+        "prompt":  "Create a restrained aesthetic vertical short from the best calm, beautiful moments. Use stable framing, elegant pacing and natural ambience. Keep the short visually consistent.",
+        "duration_seconds":  30,
+        "description":  "Slow aesthetic moments",
+        "flow":  "calm opening -\u003e visual breathing room -\u003e memorable final image"
+    },
+    {
+        "id":  "SHORT-09",
+        "profile":  "documentary",
+        "title":  "A Day in the Journey",
+        "format":  "portrait",
+        "prompt":  "Create a vertical chronological micro-story showing a real progression from beginning to payoff. Use metadata and visible content to keep the order accurate. Do not fabricate events.",
+        "duration_seconds":  35,
+        "description":  "Chronological micro-story",
+        "flow":  "beginning -\u003e movement -\u003e discovery -\u003e ending"
+    },
+    {
+        "id":  "SHORT-10",
+        "profile":  "adventure_fast",
+        "title":  "The Energy Cut",
+        "format":  "portrait",
+        "prompt":  "Create a punchy vertical short with a strong first-second hook, concise cuts and one central idea. Keep subject continuity and avoid overusing speed ramps or repetitive scenery.",
+        "duration_seconds":  20,
+        "description":  "Punchy fast-paced social edit",
+        "flow":  "hard hook -\u003e quick escalation -\u003e crisp payoff"
+    },
+    {
+        "id":  "SHORT-11",
+        "profile":  "nature_escape",
+        "title":  "Nature Breathes",
+        "format":  "portrait",
+        "prompt":  "Create a quiet vertical nature short from the best landscape and environmental details. Allow natural sound and selected shots to breathe. Avoid generic effects and unsupported subject matter.",
+        "duration_seconds":  35,
+        "description":  "Quiet nature film",
+        "flow":  "quiet hook -\u003e landscape reveal -\u003e lingering close"
+    },
+    {
+        "id":  "SHORT-12",
+        "profile":  "nostalgic_memory",
+        "title":  "The Last Frame",
+        "format":  "portrait",
+        "prompt":  "Create a short reflective travel outro using the most emotionally resonant closing imagery in the source footage. Keep it sincere, quiet and visually memorable, without inventing a farewell or personal event.",
+        "duration_seconds":  25,
+        "description":  "Emotional travel outro",
+        "flow":  "reflective opening -\u003e final memory -\u003e lingering closing frame"
+    }
+]

@@ -1,0 +1,86 @@
+{
+  "project_loaded": true,
+  "timeline_count": 4,
+  "timelines": [
+    {
+      "index": 1,
+      "name": "FINAL_V3_01_Between_Clouds_Directors_Cut",
+      "duration_frames": 1,
+      "video_track_count": 1,
+      "video_tracks": [
+        [
+          {
+            "name": "V3_Title_Cloud_Country.mp4",
+            "start": 0,
+            "end": 1,
+            "duration": 1
+          }
+        ]
+      ],
+      "audio_track_count": 1,
+      "audio_tracks": [
+        []
+      ]
+    },
+    {
+      "index": 2,
+      "name": "FINAL_V3_02_Monsoon_Miles_Adventure_Cut",
+      "duration_frames": 1,
+      "video_track_count": 1,
+      "video_tracks": [
+        [
+          {
+            "name": "V3_Title_Monsoon_Miles.mp4",
+            "start": 0,
+            "end": 1,
+            "duration": 1
+          }
+        ]
+      ],
+      "audio_track_count": 1,
+      "audio_tracks": [
+        []
+      ]
+    },
+    {
+      "index": 3,
+      "name": "FINAL_V3_S01_Cloud_Country_Short",
+      "duration_frames": 1,
+      "video_track_count": 1,
+      "video_tracks": [
+        [
+          {
+            "name": "V3_Title_Cloud_Country.mp4",
+            "start": 0,
+            "end": 1,
+            "duration": 1
+          }
+        ]
+      ],
+      "audio_track_count": 1,
+      "audio_tracks": [
+        []
+      ]
+    },
+    {
+      "index": 4,
+      "name": "FINAL_V3_S02_Monsoon_In_Motion_Short",
+      "duration_frames": 1,
+      "video_track_count": 1,
+      "video_tracks": [
+        [
+          {
+            "name": "V3_Title_Monsoon_Miles.mp4",
+            "start": 0,
+            "end": 1,
+            "duration": 1
+          }
+        ]
+      ],
+      "audio_track_count": 1,
+      "audio_tracks": [
+        []
+      ]
+    }
+  ]
+}

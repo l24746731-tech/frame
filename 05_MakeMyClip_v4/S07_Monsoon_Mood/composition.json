@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "rev": 40,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "text",
+          "id": "clip_39b87fc4",
+          "startSec": 0,
+          "effects": [],
+          "text": "MONSOON MOOD",
+          "durationSec": 2.5,
+          "style": {
+            "fontSize": 58,
+            "color": "#ffffff",
+            "background": "#0b1119",
+            "anchor": "center"
+          }
+        },
+        {
+          "kind": "media",
+          "id": "clip_7de418de",
+          "startSec": 2.5,
+          "effects": [],
+          "mediaId": "m_046839110e68",
+          "sourceInSec": 52,
+          "sourceOutSec": 56
+        },
+        {
+          "kind": "media",
+          "id": "clip_ba43b4b5",
+          "startSec": 6.5,
+          "effects": [],
+          "mediaId": "m_c40b30258a66",
+          "sourceInSec": 110,
+          "sourceOutSec": 114
+        },
+        {
+          "kind": "media",
+          "id": "clip_7b9ea89c",
+          "startSec": 10.5,
+          "effects": [],
+          "mediaId": "m_927092f3444a",
+          "sourceInSec": 36,
+          "sourceOutSec": 40
+        },
+        {
+          "kind": "media",
+          "id": "clip_af82b69d",
+          "startSec": 14.5,
+          "effects": [],
+          "mediaId": "m_c10e92152fe7",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_6d18b8a9",
+          "startSec": 18.5,
+          "effects": [],
+          "mediaId": "m_be5e7664e216",
+          "sourceInSec": 4,
+          "sourceOutSec": 8
+        },
+        {
+          "kind": "media",
+          "id": "clip_f647c137",
+          "startSec": 22.5,
+          "effects": [],
+          "mediaId": "m_901af5b4fd39",
+          "sourceInSec": 8,
+          "sourceOutSec": 12
+        },
+        {
+          "kind": "media",
+          "id": "clip_1bb26860",
+          "startSec": 26.5,
+          "effects": [],
+          "mediaId": "m_59a369c7a1b6",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_4f6437e2",
+          "startSec": 30,
+          "effects": [],
+          "mediaId": "m_3e645881397e",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.5
+        },
+        {
+          "kind": "text",
+          "id": "clip_9cb0822f",
+          "startSec": 33.5,
+          "effects": [],
+          "text": "LET THE CLOUDS ROLL IN",
+          "durationSec": 2.4,
+          "style": {
+            "fontSize": 30,
+            "color": "#ffffff",
+            "background": "#0b1119",
+            "anchor": "center"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_1bb26860",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_39b87fc4",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4f6437e2",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_6d18b8a9",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_7b9ea89c",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_7de418de",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_af82b69d",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_ba43b4b5",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f647c137",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ],
+      "muted": false
+    }
+  ]
+}

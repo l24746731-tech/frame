@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+<resources>
+<format id="r1" frameDuration="1/30s" width="1080" height="1920"/>
+<format id="r2" frameDuration="1/30s" width="1920" height="1080"/>
+<asset id="r3" name="IMG_3406" start="0s" duration="13s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S03_The_Road_to_the_Hills/imports/videos/IMG_3406.MOV"/></asset>
+<asset id="r4" name="IMG_3407" start="0s" duration="127/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S03_The_Road_to_the_Hills/imports/videos/IMG_3407.MOV"/></asset>
+<asset id="r5" name="IMG_3063" start="0s" duration="181s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S03_The_Road_to_the_Hills/imports/videos/IMG_3063.MOV"/></asset>
+<asset id="r6" name="IMG_3329" start="0s" duration="5833/30s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S03_The_Road_to_the_Hills/imports/videos/IMG_3329.MOV"/></asset>
+<asset id="r7" name="IMG_E3069" start="0s" duration="5503/30s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S03_The_Road_to_the_Hills/imports/videos/IMG_E3069.MOV"/></asset>
+<asset id="r8" name="IMG_3315" start="0s" duration="84/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S03_The_Road_to_the_Hills/imports/videos/IMG_3315.MOV"/></asset>
+<format id="r9" frameDuration="1/30s" width="1080" height="1920"/>
+<asset id="r10" name="IMG_3408" start="0s" duration="6s" hasVideo="1" format="r9" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S03_The_Road_to_the_Hills/imports/photos_portrait/IMG_3408.mp4"/></asset>
+<effect id="r11" name="Basic Title" uid=".../Titles.localized/Bumper:Opener.localized/Basic Title.localized/Basic Title.moti"/>
+<effect id="r12" name="Cross Dissolve" uid="FxPlug:4731E73A-8DAC-4113-9A30-AE85B1761265"/>
+<effect id="r13" name="Audio Crossfade" uid="FFAudioTransition"/>
+</resources>
+<library><event name="MakeMyClip"><project name="S03_The_Road_to_the_Hills"><sequence format="r1" duration="257/10s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k"><spine>
+<asset-clip ref="r3" offset="0s" name="IMG_3406" start="2/5s" duration="109/30s" format="r2"><title ref="r11" lane="1" offset="1s" name="THE ROAD TO THE HILLS" start="3600s" duration="31/10s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 893"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts1">THE ROAD TO THE HILLS</text-style></text><text-style-def id="ts1"><text-style font="Helvetica" fontSize="54" fontColor="1 1 1 1" alignment="center"/></text-style-def><adjust-blend><param name="amount"><fadeOut type="linear" duration="1/6s"/></param></adjust-blend></title></asset-clip>
+<transition name="Cross Dissolve" offset="53/15s" duration="1/6s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<asset-clip ref="r4" offset="109/30s" name="IMG_3407" start="1/2s" duration="23/6s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="221/30s" duration="1/6s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<asset-clip ref="r5" offset="112/15s" name="IMG_3063" start="481/10s" duration="23/6s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="56/5s" duration="1/6s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<asset-clip ref="r6" offset="113/10s" name="IMG_3329" start="561/10s" duration="23/6s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="451/30s" duration="1/6s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<asset-clip ref="r7" offset="227/15s" name="IMG_E3069" start="901/10s" duration="23/6s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="283/15s" duration="1/6s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<asset-clip ref="r8" offset="569/30s" name="IMG_3315" start="61/10s" duration="23/6s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="227/10s" duration="1/6s"><filter-video ref="r12" name="Cross Dissolve"/><filter-audio ref="r13" name="Audio Crossfade"/></transition>
+<asset-clip ref="r10" offset="114/5s" name="IMG_3408" start="1/10s" duration="29/10s" format="r9"><title ref="r11" lane="1" offset="1/5s" name="TAKE THE SCENIC ROUTE" start="3600s" duration="12/5s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 -906"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts2">TAKE THE SCENIC ROUTE</text-style></text><text-style-def id="ts2"><text-style font="Helvetica" fontSize="28" fontColor="1 1 1 1" alignment="center"/></text-style-def></title></asset-clip>
+</spine></sequence></project></event></library>
+</fcpxml>

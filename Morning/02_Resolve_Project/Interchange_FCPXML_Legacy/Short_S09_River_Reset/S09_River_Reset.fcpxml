@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+<resources>
+<format id="r1" frameDuration="1/30s" width="1080" height="1920"/>
+<format id="r2" frameDuration="1/30s" width="1920" height="1080"/>
+<asset id="r3" name="IMG_3287" start="0s" duration="127/30s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S09_River_Reset/imports/videos/IMG_3287.MOV"/></asset>
+<asset id="r4" name="IMG_2983" start="0s" duration="73/2s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S09_River_Reset/imports/videos/IMG_2983.MOV"/></asset>
+<asset id="r5" name="IMG_3044" start="0s" duration="423/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S09_River_Reset/imports/videos/IMG_3044.MOV"/></asset>
+<format id="r6" frameDuration="1/30s" width="1080" height="1920"/>
+<asset id="r7" name="IMG_3207" start="0s" duration="6s" hasVideo="1" format="r6" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S09_River_Reset/imports/photos_portrait/IMG_3207.mp4"/></asset>
+<asset id="r8" name="IMG_3414" start="0s" duration="6s" hasVideo="1" format="r6" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S09_River_Reset/imports/photos_portrait/IMG_3414.mp4"/></asset>
+<asset id="r9" name="IMG_3421" start="0s" duration="6s" hasVideo="1" format="r6" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S09_River_Reset/imports/photos_portrait/IMG_3421.mp4"/></asset>
+<asset id="r10" name="IMG_3433" start="0s" duration="6s" hasVideo="1" format="r6" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S09_River_Reset/imports/photos_portrait/IMG_3433.mp4"/></asset>
+<asset id="r11" name="IMG_3501" start="0s" duration="6s" hasVideo="1" format="r6" hasAudio="0"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/Short_S09_River_Reset/imports/photos_portrait/IMG_3501.mp4"/></asset>
+<effect id="r12" name="Basic Title" uid=".../Titles.localized/Bumper:Opener.localized/Basic Title.localized/Basic Title.moti"/>
+<effect id="r13" name="Cross Dissolve" uid="FxPlug:4731E73A-8DAC-4113-9A30-AE85B1761265"/>
+<effect id="r14" name="Audio Crossfade" uid="FFAudioTransition"/>
+</resources>
+<library><event name="MakeMyClip"><project name="S09_River_Reset"><sequence format="r1" duration="137/5s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k"><spine>
+<asset-clip ref="r3" offset="0s" name="IMG_3287" start="0s" duration="58/15s" format="r2"><title ref="r12" lane="1" offset="3/5s" name="RIVER RESET" start="3600s" duration="16/5s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 888"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts1">RIVER RESET</text-style></text><text-style-def id="ts1"><text-style font="Helvetica" fontSize="64" fontColor="1 1 1 1" alignment="center"/></text-style-def><adjust-blend><param name="amount"><fadeOut type="linear" duration="1/10s"/></param></adjust-blend></title></asset-clip>
+<transition name="Cross Dissolve" offset="37/10s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r4" offset="58/15s" name="IMG_2983" start="61/6s" duration="37/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="37/5s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r5" offset="227/30s" name="IMG_3044" start="7/6s" duration="37/10s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="111/10s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r7" offset="169/15s" name="IMG_3207" start="1/6s" duration="16/5s" format="r6"></asset-clip>
+<transition name="Cross Dissolve" offset="143/10s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r8" offset="217/15s" name="IMG_3414" start="1/6s" duration="16/5s" format="r6"></asset-clip>
+<transition name="Cross Dissolve" offset="35/2s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r9" offset="53/3s" name="IMG_3421" start="1/6s" duration="16/5s" format="r6"></asset-clip>
+<transition name="Cross Dissolve" offset="207/10s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r10" offset="313/15s" name="IMG_3433" start="1/6s" duration="16/5s" format="r6"></asset-clip>
+<transition name="Cross Dissolve" offset="239/10s" duration="3/10s"><filter-video ref="r13" name="Cross Dissolve"/><filter-audio ref="r14" name="Audio Crossfade"/></transition>
+<asset-clip ref="r11" offset="361/15s" name="IMG_3501" start="1/6s" duration="10/3s" format="r6"><title ref="r12" lane="1" offset="7/10s" name="BREATHE IT IN" start="3600s" duration="12/5s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 -906"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts2">BREATHE IT IN</text-style></text><text-style-def id="ts2"><text-style font="Helvetica" fontSize="28" fontColor="1 1 1 1" alignment="center"/></text-style-def></title></asset-clip>
+</spine></sequence></project></event></library>
+</fcpxml>

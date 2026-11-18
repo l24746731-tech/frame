@@ -1,0 +1,17 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\09_Exports\FFmpeg_StudioEngine\Shorts_9x16\S08_Culture_in_Colour.mp4
+Segments: 9
+Duration: 26.900s
+Style: warm
+Music: Discover.mp3
+
+[hevc @ 0000024209bec1c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000024209bec580] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000024209beccc0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 000002421066f0c0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002422cd5c180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002422f02ae40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000242315b7040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000024233c34040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000242347a7740] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000024237fba1c0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002423a7e1180] deprecated pixel format used, make sure you did set range correctly

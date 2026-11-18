@@ -1,0 +1,257 @@
+[
+  {
+    "id": "01_The_Way_to_the_Clouds",
+    "status": "imported",
+    "timeline": "01_The_Way_to_the_Clouds",
+    "duration_sec": 96.875,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1920",
+      "1080"
+    ],
+    "fps": 24.0,
+    "music": "Vastness",
+    "music_clip": "A2"
+  },
+  {
+    "id": "02_Shillong_After_Dark",
+    "status": "imported",
+    "timeline": "02_Shillong_After_Dark",
+    "duration_sec": 100.333,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1920",
+      "1080"
+    ],
+    "fps": 24.0,
+    "music": "Fallen__Asper_",
+    "music_clip": "A2"
+  },
+  {
+    "id": "03_Monsoon_Miles",
+    "status": "imported",
+    "timeline": "03_Monsoon_Miles",
+    "duration_sec": 105.083,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1920",
+      "1080"
+    ],
+    "fps": 24.0,
+    "music": "Forest_Walk",
+    "music_clip": "A2"
+  },
+  {
+    "id": "04_People_Places_Memories",
+    "status": "imported",
+    "timeline": "04_People_Places_Memories",
+    "duration_sec": 119.625,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1920",
+      "1080"
+    ],
+    "fps": 24.0,
+    "music": "Tears_of_Joy",
+    "music_clip": "A2"
+  },
+  {
+    "id": "05_The_Quieter_Side",
+    "status": "imported",
+    "timeline": "05_The_Quieter_Side",
+    "duration_sec": 128.125,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1920",
+      "1080"
+    ],
+    "fps": 24.0,
+    "music": "Serene_View",
+    "music_clip": "A2"
+  },
+  {
+    "id": "S01_Meghalaya_in_Motion",
+    "status": "imported",
+    "timeline": "S01_Meghalaya_in_Motion",
+    "duration_sec": 31.0,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "music": "The_Duel",
+    "music_clip": "A2"
+  },
+  {
+    "id": "S02_Shillong_After_Dark",
+    "status": "imported",
+    "timeline": "S02_Shillong_After_Dark",
+    "duration_sec": 29.8,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "music": "Cyberpunk_City",
+    "music_clip": "A2"
+  },
+  {
+    "id": "S03_The_Road_to_the_Hills",
+    "status": "imported",
+    "timeline": "S03_The_Road_to_the_Hills",
+    "duration_sec": 29.467,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "music": "Epical_Drums_01",
+    "music_clip": "A2"
+  },
+  {
+    "id": "S04_Golden_Hour",
+    "status": "imported",
+    "timeline": "S04_Golden_Hour",
+    "duration_sec": 33.733,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "music": "Valley_Sunset",
+    "music_clip": "A2"
+  },
+  {
+    "id": "S05_Friends_on_the_Road",
+    "status": "imported",
+    "timeline": "S05_Friends_on_the_Road",
+    "duration_sec": 30.233,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "music": "Tears_of_Joy",
+    "music_clip": "A2"
+  },
+  {
+    "id": "S06_Guwahati_City_Pulse",
+    "status": "imported",
+    "timeline": "S06_Guwahati_City_Pulse",
+    "duration_sec": 32.1,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "music": "C_B_P_D",
+    "music_clip": "A2"
+  },
+  {
+    "id": "S07_Monsoon_Mood",
+    "status": "imported",
+    "timeline": "S07_Monsoon_Mood",
+    "duration_sec": 33.5,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "music": "Forest_Mist_Whispers",
+    "music_clip": "A2"
+  },
+  {
+    "id": "S08_Culture_in_Colour",
+    "status": "imported",
+    "timeline": "S08_Culture_in_Colour",
+    "duration_sec": 30.233,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "music": "Discover",
+    "music_clip": "A2"
+  },
+  {
+    "id": "S09_River_Reset",
+    "status": "imported",
+    "timeline": "S09_River_Reset",
+    "duration_sec": 32.0,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "music": "Serene_View",
+    "music_clip": "A2"
+  },
+  {
+    "id": "S10_The_Journey_Home",
+    "status": "imported",
+    "timeline": "S10_The_Journey_Home",
+    "duration_sec": 34.233,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "music": "Feedback_Dreams",
+    "music_clip": "A2"
+  },
+  {
+    "id": "S11_Memories_in_Monochrome",
+    "status": "imported",
+    "timeline": "S11_Memories_in_Monochrome",
+    "duration_sec": 32.833,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "music": "Silent_Descent",
+    "music_clip": "A2"
+  },
+  {
+    "id": "S12_The_Trip_in_Frames",
+    "status": "imported",
+    "timeline": "S12_The_Trip_in_Frames",
+    "duration_sec": 31.7,
+    "video_tracks": 1,
+    "audio_tracks": 2,
+    "resolution": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "music": "Just_Keep_Walking",
+    "music_clip": "A2"
+  }
+]

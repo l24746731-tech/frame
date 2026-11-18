@@ -1,0 +1,134 @@
+{
+  "rev": 36,
+  "durationSec": 31.599999999999998,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_56c10dab",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "THE ROAD TO THE HILLS"
+        },
+        {
+          "id": "clip_9bc668d2",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 6.199999999999999,
+          "durationSec": 3.6999999999999997,
+          "label": "m_c10e92152fe7"
+        },
+        {
+          "id": "clip_edea03d7",
+          "kind": "media",
+          "startSec": 6.2,
+          "endSec": 10.2,
+          "durationSec": 4,
+          "label": "m_be5e7664e216"
+        },
+        {
+          "id": "clip_eb5d1a13",
+          "kind": "media",
+          "startSec": 10.2,
+          "endSec": 14.2,
+          "durationSec": 4,
+          "label": "m_046839110e68"
+        },
+        {
+          "id": "clip_61a11d54",
+          "kind": "media",
+          "startSec": 14.2,
+          "endSec": 18.2,
+          "durationSec": 4,
+          "label": "m_c40b30258a66"
+        },
+        {
+          "id": "clip_60f2dfb2",
+          "kind": "media",
+          "startSec": 18.2,
+          "endSec": 22.2,
+          "durationSec": 4,
+          "label": "m_db864d95e171"
+        },
+        {
+          "id": "clip_3bd836d5",
+          "kind": "media",
+          "startSec": 22.2,
+          "endSec": 26.2,
+          "durationSec": 4,
+          "label": "m_901af5b4fd39"
+        },
+        {
+          "id": "clip_f2b57340",
+          "kind": "media",
+          "startSec": 26.2,
+          "endSec": 29.2,
+          "durationSec": 3,
+          "label": "m_ee0c13442eec"
+        },
+        {
+          "id": "clip_d330f6f4",
+          "kind": "text",
+          "startSec": 29.2,
+          "endSec": 31.599999999999998,
+          "durationSec": 2.4,
+          "label": "TAKE THE SCENIC ROUTE"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_3bd836d5",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_56c10dab",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_60f2dfb2",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_61a11d54",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_9bc668d2",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_eb5d1a13",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_edea03d7",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f2b57340",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}

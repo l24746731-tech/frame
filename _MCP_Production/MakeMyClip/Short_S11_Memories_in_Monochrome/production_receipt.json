@@ -1,0 +1,224 @@
+{
+  "id": "S11_Memories_in_Monochrome",
+  "workspace": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome",
+  "links": 9,
+  "missing": [],
+  "segments_requested": 9,
+  "segments_added": 9,
+  "durationSec": 30.6,
+  "formats": {
+    "fcpxml": {
+      "exported": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\S11_Memories_in_Monochrome.fcpxml",
+      "format": "fcpxml",
+      "files": [
+        "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\S11_Memories_in_Monochrome.fcpxml"
+      ],
+      "durationSec": 28.2,
+      "notes": [
+        "Text background boxes aren't carried: Basic Title has no box, so captions and titles show without theirs. Add one in the editor."
+      ],
+      "exists": true,
+      "bytes": 6731
+    },
+    "xmeml": {
+      "exported": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\S11_Memories_in_Monochrome.xml",
+      "format": "xmeml",
+      "files": [
+        "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\S11_Memories_in_Monochrome.xml",
+        "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S11_Memories_in_Monochrome\\S11_Memories_in_Monochrome.srt"
+      ],
+      "durationSec": 28.2,
+      "notes": [
+        "Text is written as SRT captions next to the XML (words and timing only — not color, size, position or background). Import the .srt into the editor and put it on a caption or subtitle track."
+      ],
+      "exists": true,
+      "bytes": 13192
+    }
+  },
+  "edit_response": {
+    "applied": 21,
+    "document": {
+      "rev": 2,
+      "durationSec": 30.599999999999998,
+      "canvas": {
+        "width": 1080,
+        "height": 1920,
+        "fps": 30
+      },
+      "tracks": [
+        {
+          "id": "v0",
+          "kind": "video",
+          "clips": [
+            {
+              "id": "clip_001",
+              "kind": "media",
+              "startSec": 0,
+              "endSec": 3.4
+            },
+            {
+              "id": "clip_002",
+              "kind": "media",
+              "startSec": 3.4,
+              "endSec": 6.8
+            },
+            {
+              "id": "clip_003",
+              "kind": "media",
+              "startSec": 6.8,
+              "endSec": 10.2
+            },
+            {
+              "id": "clip_004",
+              "kind": "media",
+              "startSec": 10.2,
+              "endSec": 13.6
+            },
+            {
+              "id": "clip_005",
+              "kind": "media",
+              "startSec": 13.6,
+              "endSec": 17
+            },
+            {
+              "id": "clip_006",
+              "kind": "media",
+              "startSec": 17,
+              "endSec": 20.4
+            },
+            {
+              "id": "clip_007",
+              "kind": "media",
+              "startSec": 20.4,
+              "endSec": 23.799999999999997
+            },
+            {
+              "id": "clip_008",
+              "kind": "media",
+              "startSec": 23.8,
+              "endSec": 27.2
+            },
+            {
+              "id": "clip_009",
+              "kind": "media",
+              "startSec": 27.2,
+              "endSec": 30.599999999999998
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "video",
+          "clips": [
+            {
+              "id": "opening_title",
+              "kind": "text",
+              "startSec": 0.6,
+              "endSec": 3.8000000000000003
+            },
+            {
+              "id": "closing_tagline",
+              "kind": "text",
+              "startSec": 27.799999999999994,
+              "endSec": 30.199999999999992
+            }
+          ]
+        }
+      ],
+      "exportable": true,
+      "blockers": []
+    }
+  },
+  "state": {
+    "rev": 2,
+    "durationSec": 30.599999999999998,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "tracks": [
+      {
+        "id": "v0",
+        "kind": "video",
+        "clips": [
+          {
+            "id": "clip_001",
+            "kind": "media",
+            "startSec": 0,
+            "endSec": 3.4
+          },
+          {
+            "id": "clip_002",
+            "kind": "media",
+            "startSec": 3.4,
+            "endSec": 6.8
+          },
+          {
+            "id": "clip_003",
+            "kind": "media",
+            "startSec": 6.8,
+            "endSec": 10.2
+          },
+          {
+            "id": "clip_004",
+            "kind": "media",
+            "startSec": 10.2,
+            "endSec": 13.6
+          },
+          {
+            "id": "clip_005",
+            "kind": "media",
+            "startSec": 13.6,
+            "endSec": 17
+          },
+          {
+            "id": "clip_006",
+            "kind": "media",
+            "startSec": 17,
+            "endSec": 20.4
+          },
+          {
+            "id": "clip_007",
+            "kind": "media",
+            "startSec": 20.4,
+            "endSec": 23.799999999999997
+          },
+          {
+            "id": "clip_008",
+            "kind": "media",
+            "startSec": 23.8,
+            "endSec": 27.2
+          },
+          {
+            "id": "clip_009",
+            "kind": "media",
+            "startSec": 27.2,
+            "endSec": 30.599999999999998
+          }
+        ]
+      },
+      {
+        "id": "t1",
+        "kind": "video",
+        "clips": [
+          {
+            "id": "opening_title",
+            "kind": "text",
+            "startSec": 0.6,
+            "endSec": 3.8000000000000003
+          },
+          {
+            "id": "closing_tagline",
+            "kind": "text",
+            "startSec": 27.799999999999994,
+            "endSec": 30.199999999999992
+          }
+        ]
+      }
+    ],
+    "exportable": true,
+    "blockers": []
+  },
+  "ok": true
+}

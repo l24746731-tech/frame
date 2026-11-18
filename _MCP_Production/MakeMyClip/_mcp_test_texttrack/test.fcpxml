@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+<resources>
+<format id="r1" frameDuration="1/24s" width="1920" height="1080"/>
+<format id="r2" frameDuration="1/30s" width="1920" height="1080"/>
+<asset id="r3" name="a" start="0s" duration="1513/15s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/_mcp_test_texttrack/imports/videos/a.mp4"/></asset>
+<format id="r4" frameDuration="1/30s" width="3840" height="2160"/>
+<asset id="r5" name="b" start="0s" duration="817/30s" hasVideo="1" format="r4" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_MCP_Production/MakeMyClip/_mcp_test_texttrack/imports/videos/b.mp4"/></asset>
+<effect id="r6" name="Basic Title" uid=".../Titles.localized/Bumper:Opener.localized/Basic Title.localized/Basic Title.moti"/>
+<effect id="r7" name="Cross Dissolve" uid="FxPlug:4731E73A-8DAC-4113-9A30-AE85B1761265"/>
+<effect id="r8" name="Audio Crossfade" uid="FFAudioTransition"/>
+</resources>
+<library><event name="MakeMyClip"><project name="test"><sequence format="r1" duration="39/4s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k"><spine>
+<asset-clip ref="r3" offset="0s" name="a" start="2s" duration="39/8s" format="r2"><title ref="r6" lane="1" offset="5/2s" name="TEST TITLE" start="3600s" duration="3s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 0"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts1">TEST TITLE</text-style></text><text-style-def id="ts1"><text-style font="Helvetica" fontSize="48" fontColor="1 1 1 1" alignment="center"/></text-style-def></title></asset-clip>
+<transition name="Cross Dissolve" offset="19/4s" duration="1/4s"><filter-video ref="r7" name="Cross Dissolve"/><filter-audio ref="r8" name="Audio Crossfade"/></transition>
+<asset-clip ref="r5" offset="39/8s" name="b" start="17/8s" duration="39/8s" format="r4"></asset-clip>
+</spine></sequence></project></event></library>
+</fcpxml>

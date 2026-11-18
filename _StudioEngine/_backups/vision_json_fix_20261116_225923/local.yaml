@@ -1,0 +1,42 @@
+paths:
+  data_dir: C:/davinci ai/_VideoProductionStudio/_StudioEngine/workspace/AI_Director
+# Local machine-specific model routing for AMITH-REDDY.
+# The production director and vision model are 8B-class, not Qwen3.5-4B.
+# Ollama uses local quantized weights and swaps models as RAM/VRAM pressure requires.
+models:
+  vision:
+    provider: openai-compatible
+    model: qwen3-vl:8b
+    base_url: http://127.0.0.1:11435/v1
+    device: auto
+    extra:
+      request_timeout: 900
+  director:
+    provider: openai-compatible
+    model: qwen3:8b
+    base_url: http://127.0.0.1:11435/v1
+    context_length: 8192
+    extra:
+      request_timeout: 900
+      max_new_tokens: 2048
+  speech:
+    provider: faster-whisper
+    model: large-v3-turbo
+    device: cpu
+    compute_type: int8
+  embedding:
+    provider: sentence-transformers
+    model: Qwen/Qwen3-VL-Embedding-2B
+    device: cpu
+  music_embedding:
+    provider: transformers
+    model: laion/clap-htsat-unfused
+    device: cpu
+  music_understanding:
+    provider: none
+    model: ""
+
+director:
+  default_profile: cinematic_travel
+  max_revision_loops: 2
+  candidates_per_beat: 10

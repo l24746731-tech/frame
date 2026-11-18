@@ -1,0 +1,51 @@
+{
+  "model": "qwen3.5:4b",
+  "created_at": "2026-11-16T17:14:54",
+  "count": 1,
+  "descriptions": [
+    {
+      "scene_id": "A0001_S001",
+      "source": "C:\\davinci ai\\_FRAME_TEST\\IMG_2828 - Copy.MOV",
+      "start_s": 0.0,
+      "end_s": 4.8,
+      "representative_frame": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\workspace\\scans\\20261116_161410\\keyframes\\0001_s001.jpg",
+      "model": "qwen3.5:4b",
+      "description": {
+        "subjects": [
+          "cars",
+          "motorcycles",
+          "trees",
+          "street lamp",
+          "traffic signals",
+          "road markings"
+        ],
+        "action": [
+          "driving",
+          "waiting at intersection",
+          "moving through traffic"
+        ],
+        "setting": "urban road with tree-lined right side, overcast sky",
+        "camera_or_composition": "wide shot from vehicle, eye-level, road perspective leading forward",
+        "lighting": "diffused natural light, overcast daylight",
+        "color": [
+          "greens",
+          "greys",
+          "whites",
+          "muted tones"
+        ],
+        "mood": "calm, routine commute",
+        "technical_quality": "clear, standard video quality",
+        "story_role": "establishing the road environment",
+        "suggested_use": "background for travel vlog or driving footage",
+        "tags": [
+          "road",
+          "traffic",
+          "trees",
+          "overcast",
+          "driving",
+          "commute"
+        ]
+      }
+    }
+  ]
+}

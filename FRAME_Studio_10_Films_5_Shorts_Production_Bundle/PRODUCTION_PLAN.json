@@ -1,0 +1,32 @@
+{
+  "title": "FRAME Studio — Five Feature Films and Five Shorts",
+  "source_project": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\workspace\\AI_Director\\source_media",
+  "source_inventory_at_last_inspection": {
+    "videos": 58,
+    "photos": 84,
+    "video_duration_minutes": 44.3,
+    "segments": 230
+  },
+  "deliverables": [
+    {"slug":"01_the_long_way_home","title":"THE LONG WAY HOME","type":"feature","duration_seconds":300,"profile":"cinematic_travel","grade":"cinematic","resolution":"1920x1080"},
+    {"slug":"02_monsoon_miles","title":"MONSOON MILES","type":"feature","duration_seconds":270,"profile":"adventure_fast","grade":"adventure","resolution":"1920x1080"},
+    {"slug":"03_between_the_moments","title":"BETWEEN THE MOMENTS","type":"feature","duration_seconds":300,"profile":"documentary","grade":"natural","resolution":"1920x1080"},
+    {"slug":"04_into_the_green","title":"INTO THE GREEN","type":"feature","duration_seconds":240,"profile":"nature_escape","grade":"warm","resolution":"1920x1080"},
+    {"slug":"05_postcards_to_myself","title":"POSTCARDS TO MYSELF","type":"feature","duration_seconds":240,"profile":"nostalgic_memory","grade":"cinematic","resolution":"1920x1080"},
+    {"slug":"06_one_more_turn","title":"ONE MORE TURN","type":"short","duration_seconds":35,"profile":"social_vertical","grade":"social","resolution":"1080x1920"},
+    {"slug":"07_the_quiet_side","title":"THE QUIET SIDE","type":"short","duration_seconds":35,"profile":"social_vertical","grade":"natural","resolution":"1080x1920"},
+    {"slug":"08_rain_on_the_road","title":"RAIN ON THE ROAD","type":"short","duration_seconds":35,"profile":"social_vertical","grade":"adventure","resolution":"1080x1920"},
+    {"slug":"09_small_moments_big_world","title":"SMALL MOMENTS, BIG WORLD","type":"short","duration_seconds":35,"profile":"social_vertical","grade":"warm","resolution":"1080x1920"},
+    {"slug":"10_the_way_it_felt","title":"THE WAY IT FELT","type":"short","duration_seconds":35,"profile":"social_vertical","grade":"cinematic","resolution":"1080x1920"}
+  ],
+  "editorial_rules": [
+    "Use actual source timecodes and the existing local scene analysis.",
+    "Do not invent people, locations, events, dialogue, or documentary facts.",
+    "Differentiate the five long-form cuts rather than repeating one montage template.",
+    "Use a clear cold open, orientation, development, emotional centre, payoff, and ending.",
+    "Retain meaningful natural sound; normalize and duck music rather than masking source ambience.",
+    "Use Wan-generated imagery only as a clearly labelled abstract opener, never as documentary footage.",
+    "Use SDXL outputs as poster artwork only, never as factual source scenes.",
+    "Preserve all originals and previous exports; write only to a new timestamped folder."
+  ]
+}

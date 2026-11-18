@@ -1,0 +1,17 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\09_Exports\FFmpeg_StudioEngine\Shorts_9x16\S09_River_Reset.mp4
+Segments: 8
+Duration: 28.533s
+Style: scenic
+Music: Serene_View.mp3
+
+[hevc @ 0000026d46718a80] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000026d46718e40] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000026d46719200] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000026d468b4f00] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000026d468b47c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000026d468b6c80] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 0000026d6cb8a040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000026d6ee42180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000026d71567040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000026d73db2040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000026d74947140] deprecated pixel format used, make sure you did set range correctly

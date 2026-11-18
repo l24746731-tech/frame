@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "rev": 3,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "media",
+          "id": "clip_cf4b1c17",
+          "startSec": 0,
+          "effects": [],
+          "mediaId": "m_ecb0bc0d42a1",
+          "sourceInSec": 1,
+          "sourceOutSec": 5
+        }
+      ],
+      "transitions": [],
+      "muted": false
+    },
+    {
+      "id": "a1",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "media",
+          "id": "clip_3c637ee3",
+          "startSec": 0,
+          "effects": [],
+          "mediaId": "m_4140dffb16b1",
+          "sourceInSec": 0,
+          "sourceOutSec": 5
+        }
+      ],
+      "transitions": [],
+      "muted": false
+    }
+  ]
+}

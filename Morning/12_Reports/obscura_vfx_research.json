@@ -1,0 +1,93 @@
+{
+  "server": {
+    "name": "obscura-mcp",
+    "version": "0.2.7"
+  },
+  "results": [
+    {
+      "title": "Video2X repository and supported RIFE/upscaling engines",
+      "url": "https://github.com/k4yt3x/video2x",
+      "navigate": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Navigated to https://github.com/k4yt3x/video2x — \"GitHub - k4yt3x/video2x: A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018. · GitHub\""
+            }
+          ]
+        }
+      },
+      "snapshot": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "URL: https://github.com/k4yt3x/video2x\nTitle: GitHub - k4yt3x/video2x: A machine learning-based video super resolution and frame interpolation framework. Est. Hack the Valley II, 2018. · GitHub\n\nref=e1-1 a \"Skip to content\" role=link\nref=e1-4 a \"Homepage\" role=link\nref=e1-6 button \"Products\" role=button type=\"button\" expanded=false\nref=e1-15 button \"Developers\" role=button type=\"button\" expanded=false\nref=e1-26 button \"Businesses\" role=button type=\"button\" expanded=false\nref=e1-43 button \"Resources\" role=button type=\"button\" expanded=false\nref=e1-58 a \"Pricing\" role=link\nref=e1-59 button \"Search or jump to, type / to search\" role=button type=\"button\" expanded=false\nref=e1-60 a \"Sign in\" role=link\nref=e1-61 a \"Sign up\" role=link\nref=e1-62 button \"Appearance settings\" role=button type=\"button\"\nref=e1-67 a \"k4yt3x\" role=link\nref=e1-68 a \"video2x\" role=link\nref=e1-69 a \"Code\" role=link\nref=e1-70 a \"Issues (135)\" role=link\nref=e1-71 a \"Pull requests (13)\" role=link\nref=e1-72 a \"Actions\" role=link\nref=e1-73 a \"Projects\" role=link\nref=e1-74 a \"Wiki\" role=link\nref=e1-75 a \"Security and quality\" role=link\nref=e1-76 a \"Insights\" role=link\nref=e1-79 div \"video2x\\nPublic\\n\\n\\n\\n\\n\\nSponsor\\n\\nNotifications\\n\\nFork\\u{a0}(2k)\\n\\nStar\\u{a0}(22.8k)\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\\n\" role=generic\nref=e1-80 a \"video2x\" role=link\nref=e1-81 button \"Sponsor k4yt3x/video2x\" role=button type=\"button\" disabled=true\nref=e1-82 a \"You must be signed in to change notification settings\" role=link type=\"button\"\nref=e1-83 a \"You must be signed in to fork a repository\" role=link type=\"button\"\nref=e1-84 a \"Star (22.8k)\" role=link type=\"button\"\nref=e1-105 button \"master branch\" role=button type=\"button\" expanded=false\nref=e1-106 a \"Branches\" role=link type=\"button\"\nref=e1-107 a \"Tags\" role=link type=\"button\"\nref=e1-110 input \"Go to file\" role=combobox type=\"text\" value=\"\" expanded=false\nref=e1-112 button \"Code\" role=button type=\"button\" expanded=false\nref=e1-114 a \"1,025 Commits\" role=link\nref=e1-117 a \".github, (Directory)\" role=link\nref=e1-119 a \"cmake, (Directory)\" role=link\nref=e1-121 a \"docs/book, (Directory)\" role=link\nref=e1-123 a \"include/libvideo2x, (Directory)\" role=link\nref=e1-125 a \"models, (Directory)\" role=link\nref=e1-127 a \"packaging, (Directory)\" role=link\nref=e1-129 a \"scripts, (Directory)\" role=link\nref=e1-131 a \"src, (Directory)\" role=link\nref=e1-133 a \"third_party, (Directory)\" role=link\nref=e1-135 a \"tools/video2x, (Directory)\" role=link\nref=e1-137 a \".clang-format, (File)\" role=link\nref=e1-139 a \".gitattributes, (File)\" role=link\nref=e1-141 a \".gitignore, (File)\" role=link\nref=e1-143 a \".gitmodules, (File)\" role=link\nref=e1-145 a \".justfile, (File)\" role=link\nref=e1-147 a \"CHANGELOG.md, (File)\" role=link\nref=e1-149 a \"CITATION.cff, (File)\" role=link\nref=e1-151 a \"CMakeLists.txt, (File)\" role=link\nref=e1-153 a \"CODE_OF_CONDUCT.md, (File)\" role=link\nref=e1-155 a \"CONTRIBUTING.md, (File)\" role=link\nref=e1-157 a \"LICENSE, (File)\" role=link\nref=e1-159 a \"NOTICE, (File)\" role=link\nref=e1-161 a \"README.md, (File)\" role=link\nref=e1-163 a \"SECURITY.md, (File)\" role=link\nref=e1-165 a \"README\" role=link\nref=e1-166 a \"Code of conduct\" role=link\nref=e1-167 a \"Contributing\" role=link\nref=e1-168 a \"License\" role=link\nref=e1-169 a \"Security\" role=link\nref=e1-171 button \"Outline\" role=button type=\"button\" expanded=false\nref=e1-172 a \"Video2X: A machine learning-based video super resolution and frame interpolation\" role=link\nref=e1-173 a \"\" role=link\nref=e1-174 a \"\" role=link\nref=e1-175 a \"\" role=link\nref=e1-176 a \"\" role=link\nref=e1-177 a \"\" role=link\nref=e1-178 a \"Permalink: 🌟 Version 6.0.0\" role=link\nref=e1-179 a \"6.4.0-screenshot\" role=link\nref=e1-180 a \"Permalink: 🖥\\u{fe0f} Hardware Requirements\" role=link\nref=e1-181 a \"🪟 Install on Windows\" role=link\nref=e1-182 a \"Permalink: 🪟 Install on Windows\" role=link\nref=e1-183 a \"Download the Latest Windows Installer Executable (6.4.0)\" role=link\nref=e1-184 a \"releases page\" role=link\nref=e1-185 a \"documentation\" role=link\nref=e1-186 a \"mirror site\" role=link\nref=e1-187 a \"🐧 Install on Linux\" role=link\nref=e1-188 a \"Permalink: 🐧 Install on Linux\" role=link\nref=e1-189 a \"PKGBUILD\" role=link\nref=e1-190 a \"@K4YT3X\" role=link\nref=e1-191 a \"aur/video2x\" role=link\nref=e1-192 a \"aur/video2x-git\" role=link\nref=e1-193 a \"aur/video2x-qt6\" role=link\nref=e1-194 a \"aur/video2x-qt6-git\" role=link\nref=e1-195 a \"@Integral-Tech\" role=link\nref=e1-196 a \"archlinuxcn/video2x\" role=link\nref=e1-197 a \"archlinuxcn/video2x-git\" role=link\nref=e1-198 a \"archlinuxcn/video2x-qt6\" role=link\nref=e1-199 a \"archlinuxcn/video2x-qt6-git\" role=link\nref=e1-200 a \"releases page\" role=link\nref=e1-201 a \"📦 Container Image\" role=link\nref=e1-202 a \"Permalink: 📦 Container Image\" role=link\nref=e1-203 a \"container images\" role=link\nref=e1-204 a \"documentation\" role=link\nref=e1-205 a \"📔 Google Colab\" role=link\nref=e1-206 a \"Permalink: 📔 Google Colab\" role=link\nref=e1-207 a \"Google Colab\" role=link\nref=e1-208 a \"Colab Pro/Pro+\" role=link\nref=e1-209 a \"Colab Notebook\" role=link\nref=e1-210 a \"💬 Telegram Discussion Group\" role=link\nref=e1-211 a \"Permalink: 💬 Telegram Discussion Group\" role=link\nref=e1-212 a \"📖 Documentation\" role=link\nref=e1-213 a \"Permalink: 📖 Documentation\" role=link\nref=e1-214 a \"https://docs.video2x.org/\" role=link\nref=e1-215 a \"build\" role=link\nref=e1-216 a \"install\" role=link\nref=e1-217 a \"use\" role=link\nref=e1-218 a \"develop\" role=link\nref=e1-219 a \"Permalink: 📽\\u{fe0f} Video Demos (Outdated)\" role=link\nref=e1-220 a \"Spirited Away Demo\" role=link\nref=e1-221 a \"YouTube\" role=link\nref=e1-222 a \"Bilibili\" role=link\nref=e1-223 a \"original video\" role=link\nref=e1-224 a \"YouTube\" role=link\nref=e1-225 a \"Bilibili\" role=link\nref=e1-226 a \"original video\" role=link\nref=e1-227 a \"YouTube\" role=link\nref=e1-228 a \"Bilibili\" role=link\nref=e1-229 a \"Permalink: Standard Test Clip\" role=link\nref=e1-230 a \"Standard Test Clip (240P)\" role=link\nref=e1-231 a \"Real-CUGAN Upscaled Sample (1704P)\" role=link\nref=e1-232 a \"Real-ESRGAN Upscaled Sample (1704P)\" role=link\nref=e1-233 a \"waifu2x Upscaled Sample (1080P)\" role=link\nref=e1-234 a \"Ground Truth (1080P)\" role=link\nref=e1-235 a \"Permalink: ⚖\\u{fe0f} License\" role=link\nref=e1-236 a \"GNU AGPL version 3\" role=link\nref=e1-237 a \"contributors\" role=link\nref=e1-238 a \"AGPLv3\" role=link\nref=e1-239 a \"FFmpeg/FFmpeg\" role=link\nref=e1-240 a \"Tencent/ncnn\" role=link\nref=e1-241 a \"bloc97/Anime4K\" role=link\nref=e1-242 a \"nihui/realcugan-ncnn-vulkan\" role=link\nref=e1-243 a \"nihui/rife-ncnn-vulkan\" role=link\nref=e1-244 a \"xinntao/Real-ESRGAN-ncnn-vulkan\" role=link\nref=e1-245 a \"NOTICE\" role=link\nref=e1-246 a \"Permalink: 🌺 Special Thanks\" role=link\n...(37 controls omitted; use browser_interactive_elements)\nSkip to content\n\n\n\n\n\n\n...(truncated, 8092 more chars)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "Video2X Windows installation and desktop usage",
+      "url": "https://docs.video2x.org/installing/windows-qt6.html",
+      "navigate": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Navigated to https://docs.video2x.org/installing/windows-qt6.html — \"Windows (Qt6 GUI) - Video2X Documentation\""
+            }
+          ]
+        }
+      },
+      "snapshot": {
+        "jsonrpc": "2.0",
+        "id": 5,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "URL: https://docs.video2x.org/installing/windows-qt6.html\nTitle: Windows (Qt6 GUI) - Video2X Documentation\n\nref=e2-2 a \"Introduction\" role=link\nref=e2-3 a \"Building\" role=link\nref=e2-4 a \"Windows\" role=link\nref=e2-5 a \"Windows (Qt6)\" role=link\nref=e2-6 a \"Linux\" role=link\nref=e2-7 a \"Installing\" role=link\nref=e2-8 a \"Windows (Command Line)\" role=link\nref=e2-9 a \"Windows (Qt6 GUI)\" role=link\nref=e2-10 a \"Linux\" role=link\nref=e2-11 a \"Running\" role=link\nref=e2-12 a \"Desktop\" role=link\nref=e2-13 a \"Command Line\" role=link\nref=e2-14 a \"Container\" role=link\nref=e2-15 a \"Developing\" role=link\nref=e2-16 a \"Architecture\" role=link\nref=e2-17 a \"libvideo2x\" role=link\nref=e2-18 a \"Other\" role=link\nref=e2-19 a \"History\" role=link\nref=e2-20 button \"Change theme\" role=button type=\"button\" expanded=false\nref=e2-26 button \"Toggle Searchbar\" role=button type=\"button\" expanded=false\nref=e2-27 a \"Print this book\" role=link\nref=e2-28 a \"Git repository\" role=link\nref=e2-29 a \"Suggest an edit\" role=link\nref=e2-31 a \"Windows (Qt6)\" role=link\nref=e2-32 a \"releases page\" role=link\nref=e2-33 a \"Previous chapter\" role=link\nref=e2-34 a \"Next chapter\" role=link\nIntroduction\n\n\n\nBuilding\n\nBuilding\n\n\n\nWindows\n\nWindows (Qt6)\n\nLinux\n\n\n\n\n\nInstalling\n\nInstalling\n\n\n\nWindows (Command Line)\n\nWindows (Qt6 GUI)\n\nLinux\n\n\n\n\n\nRunning\n\nRunning\n\n\n\nDesktop\n\nCommand Line\n\nContainer\n\n\n\n\n\nDeveloping\n\nDeveloping\n\n\n\nArchitecture\n\nlibvideo2x\n\n\n\n\n\nOther\n\nOther\n\n\n\nHistory\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nVideo2X Documentation\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nWindows (Qt6)\n\nYou can download the installer for Video2X Qt6 from the releases page. The installer file's name is video2x-qt6-windows-amd64-installer.exe.\n\nDownload then double-click the installer to start the installation process. The installer will guide you through the installation process. You can choose the installation directory and whether to create a desktop shortcut during the installation.\n\nAfter the installation is complete, you can start Video2X Qt6 by double-clicking the desktop shortcut."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "title": "ComfyUI official RIFE/FILM frame interpolation model pack",
+      "url": "https://huggingface.co/Comfy-Org/Frame-Interpolation",
+      "navigate": {
+        "jsonrpc": "2.0",
+        "id": 6,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Navigated to https://huggingface.co/Comfy-Org/Frame-Interpolation — \"Comfy-Org/Frame-Interpolation · Hugging Face\""
+            }
+          ]
+        }
+      },
+      "snapshot": {
+        "jsonrpc": "2.0",
+        "id": 7,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "URL: https://huggingface.co/Comfy-Org/Frame-Interpolation\nTitle: Comfy-Org/Frame-Interpolation · Hugging Face\n\nref=e3-1 a \"Hugging Face's logo Hugging Face\" role=link\nref=e3-2 button \"Search models, datasets, users...\" role=button type=\"button\"\nref=e3-4 a \"Models\" role=link\nref=e3-5 a \"Datasets\" role=link\nref=e3-6 a \"Spaces\" role=link\nref=e3-7 a \"Buckets\" role=link\nref=e3-8 a \"Docs\" role=link\nref=e3-10 a \"Pricing\" role=link\nref=e3-11 button \"\" role=button type=\"button\" expanded=false\nref=e3-12 a \"Tasks\" role=link\nref=e3-13 a \"HuggingChat\" role=link\nref=e3-14 a \"Collections\" role=link\nref=e3-15 a \"Languages\" role=link\nref=e3-16 a \"Organizations\" role=link\nref=e3-17 a \"Blog\" role=link\nref=e3-18 a \"Posts\" role=link\nref=e3-19 a \"Daily Papers\" role=link\nref=e3-20 a \"Hardware\" role=link\nref=e3-21 a \"Learn\" role=link\nref=e3-22 a \"Discord\" role=link\nref=e3-23 a \"Forum\" role=link\nref=e3-24 a \"GitHub\" role=link\nref=e3-25 a \"Team & Enterprise\" role=link\nref=e3-26 a \"Hugging Face PRO\" role=link\nref=e3-27 a \"Enterprise Support\" role=link\nref=e3-28 a \"Inference Providers\" role=link\nref=e3-29 a \"Inference Endpoints\" role=link\nref=e3-30 a \"Storage Buckets\" role=link\nref=e3-31 a \"Log In\" role=link\nref=e3-32 a \"Sign Up\" role=link\nref=e3-33 a \"\" role=link\nref=e3-34 a \"Comfy-Org\" role=link\nref=e3-35 a \"Frame-Interpolation\" role=link\nref=e3-36 button \"Copy model name to clipboard\" role=button type=\"button\"\nref=e3-37 button \"Like\" role=button\nref=e3-38 button \"63\" role=button\nref=e3-39 button \"Follow Comfy Org\" role=button type=\"button\"\nref=e3-40 button \"16.2k\" role=button type=\"button\"\nref=e3-41 a \"Video-to-Video\" role=link\nref=e3-42 a \"Diffusion Single File\" role=link\nref=e3-43 a \"comfyui\" role=link\nref=e3-44 a \"frame-interpolation\" role=link\nref=e3-45 a \"rife\" role=link\nref=e3-46 a \"film\" role=link\nref=e3-47 button \"License: mit-and-apache-2.0\" role=button type=\"button\" expanded=false\nref=e3-48 a \"Model card\" role=link\nref=e3-49 a \"Files and versions xet\" role=link\nref=e3-50 a \"Community 6\" role=link\nref=e3-51 button \"\" role=button type=\"button\" expanded=false\nref=e3-52 button \"Deploy\" role=button type=\"button\" expanded=false\nref=e3-53 button \"Copy to bucket\" role=button type=\"button\"\nref=e3-54 button \"Use this model\" role=button type=\"button\" expanded=false\nref=e3-55 a \"Diffusion Single File\" role=link\nref=e3-56 a \"Google Colab\" role=link\nref=e3-57 a \"Kaggle\" role=link\nref=e3-58 span \"\" role=generic\nref=e3-59 button \"\" role=button\nref=e3-62 a \"\" role=link\nref=e3-63 a \"https://github.com/hzwer/Practical-RIFE\" role=link\nref=e3-64 a \"https://github.com/google-research/frame-interpolation\" role=link\nref=e3-65 button \"\" role=button\nref=e3-66 a \"\" role=link\nref=e3-67 a \"Frame Interpolation: FILM or RIFE\" role=link\nref=e3-68 a \"Frame Interpolation: FILM or RIFE\" role=link\nref=e3-69 a \"Frame Interpolation: FILM or RIFE\" role=link\nref=e3-70 a \"NEW\" role=link\nref=e3-71 a \"Video-to-Video\" role=link\nref=e3-72 a \"🙋 Ask for provider support\" role=link\nref=e3-73 a \"🦊 Plaguekind/plaguekind-minimax-h3\" role=link\nref=e3-74 a \"🎭 dagloop5/TestingRef2va\" role=link\nref=e3-75 a \"💻 dagloop5/TestingStagedDenoisingH3\" role=link\nref=e3-76 a \"💻 dagloop5/TestingforH3\" role=link\nref=e3-77 a \"💻 dagloop5/TestingLorasH3\" role=link\nref=e3-78 a \"💻 dagloop5/TestingSchedulersH3\" role=link\nref=e3-80 button \"System theme\" role=button type=\"button\" expanded=false\nref=e3-81 a \"TOS\" role=link\nref=e3-82 a \"Privacy\" role=link\nref=e3-83 a \"About\" role=link\nref=e3-84 a \"Careers\" role=link\nref=e3-85 a \"Hugging Face\" role=link\nref=e3-86 a \"Models\" role=link\nref=e3-87 a \"Datasets\" role=link\nref=e3-88 a \"Spaces\" role=link\nref=e3-89 a \"Pricing\" role=link\nref=e3-90 a \"Docs\" role=link\nHugging Face\nSearch models, datasets, users...\n\n\n\n\n\n\n\n\nModels\n\nDatasets\n\nSpaces\n\nBuckets\n\nDocs\n\n\n\nPricing\n\n\n\n\n\n\nWebsite\n\n\nTasks\n\nHuggingChat\n\nCollections\n\nLanguages\n\nOrganizations\n\n\n\n\nCommunity\n\n\nBlog\n\nPosts\n\nDaily Papers\n\nHardware\n\nLearn\n\nDiscord\n\nForum\n\nGitHub\n\n\n\n\nSolutions\n\n\nTeam & Enterprise\n\nHugging Face PRO\n\nEnterprise Support\n\nInference Providers\n\nInference Endpoints\n\nStorage Buckets\n\n\n\n\n\n\n\n\n\n\n\nLog In\n\nSign Up\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nComfy-Org\n/\n\n\nFrame-Interpolation\n\nLike 63\n\n\n\n\n\nFollow\nComfy Org 16.2k\n\n\n\n\n\n\nVideo-to-Video\n\nDiffusion Single File\n\ncomfyui\n\nframe-interpolation\n\nrife\n\nfilm\n\n\n\nLicense: mit-and-apache-2.0\n\n\n\n\n\n\n\nModel card Files and versions\nxet\nCommunity\n6\n\n\n\n\n\n\n\n\n\n\nDeploy\n\n\n\n\n\n\n\n\n\n\n\nCopy to bucket\n\n\nUse this model\n\nInstructions to use Comfy-Org/Frame-Interpolation with libraries, inference providers, notebooks, and local apps. Follow these links to get started.\n\n\nLibraries\n\nDiffusion Single File\nHow to use Comfy-Org/Frame-Interpolation with Diffusion Single File:\n\n# No code snippets available yet for this library.\n\n# To use this model, check the repository files and the library's documentation.\n\n# Want to help? PRs adding snippets are welcome at:\n# https://github.com/huggingface/huggingface.js\n\n\nNotebooks\n\nGoogle Colab\n\nKaggle\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFrame Interpolation\n\nRepackaged model files for ComfyUI.\n\nOriginal model repository:\n\n\nhttps://github.com/hzwer/Practical-RIFE\n\nhttps://github.com/google-research/frame-interpolation\n\n\nPlace the files in the following folders:\n\n\n📂 ComfyUI/\n├── 📂 models/\n│   ├── 📂 frame_interpolation/\n│   │   ├── film_net_fp16.safetensors\n│   │   ├── rife_v4.25.safetensors\n│   │   ├── rife_v4.25_heavy.safetensors\n│   │   ├── rife_v4.25_lite.safetensors\n│   │   ├── rife_v4.26.safetensors\n│   │   └── rife_v4.26_heavy.safetensors\n\n\nWorkflows\n\n\nWorkflowThumb\n\nFrame Interpolation: FILM or RIFE\nBefore\n\nAfter\n\n\n\n\n\n\n\nDownloads last month 90,524\n\n\n\n\n\n\n\n\n\n\nInference Providers NEW\n\n\nVideo-to-Video\n\n\nThis model isn't deployed by any Inference Provider. 🙋 Ask for provider support\n\n\n\n\n\n\nSpaces using Comfy-Org/Frame-Interpolation 6\n\n\n\n🦊\n\nPlaguekind/plaguekind-minimax-h3\n\n🎭\n\ndagloop5/TestingRef2va\n\n💻\n\ndagloop5/TestingStagedDenoisingH3\n\n💻\n\ndagloop5/TestingforH3\n\n💻\n\ndagloop5/TestingLorasH3\n\n💻\n\ndagloop5/TestingSchedulersH3\n\n\n\n\n\n\n\n\n\n\n\n\n\nSystem theme\n\n\n\nTOS Privacy About Careers\n\nModels Datasets Spaces Pricing Docs"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "captured_at": "2026-11-17T01:18:44"
+}

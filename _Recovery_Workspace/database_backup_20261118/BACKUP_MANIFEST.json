@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-11-18",
+  "files": {
+    "media_memory.sqlite3": {
+      "size": 1941504,
+      "sha256": "69e21cb05bcfcd87dd14130e1361e8a4804782603f13c2658f7c8f97ea63613a"
+    },
+    "media_memory.sqlite3-wal": {
+      "size": 931152,
+      "sha256": "1299acf4835184a9088ff1ad1d54c494f4b227ad11da13b559652f3d4a4d16a8"
+    },
+    "media_memory.sqlite3-shm": {
+      "size": 32768,
+      "sha256": "d647146f8f35a5296289885ddcce80fcb949717069c59d6d19a720709b50c0cb"
+    },
+    "media_memory_consolidated.sqlite3": {
+      "size": 2043904,
+      "sha256": "65bfa8f13865d9960f5fe9ce85e3c5a0dec3f6f9e1435ef6f0b95f065984e3a1"
+    }
+  },
+  "integrity": {
+    "check_result": [
+      "ok"
+    ]
+  },
+  "table_counts": {
+    "projects": 1,
+    "assets": 142,
+    "segments": 230,
+    "frames": 690,
+    "transcripts": 58,
+    "technical_features": 230,
+    "semantic_annotations": 89,
+    "embeddings": 119
+  }
+}

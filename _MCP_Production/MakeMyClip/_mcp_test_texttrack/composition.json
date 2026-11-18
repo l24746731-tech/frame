@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "rev": 2,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "media",
+          "id": "a",
+          "startSec": 0,
+          "effects": [],
+          "mediaId": "m_fb40e34c6c1d",
+          "sourceInSec": 2,
+          "sourceOutSec": 7
+        },
+        {
+          "kind": "media",
+          "id": "b",
+          "startSec": 5,
+          "effects": [],
+          "mediaId": "m_2a96d6fe4d8a",
+          "sourceInSec": 2,
+          "sourceOutSec": 7
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "a",
+          "kind": "dissolve",
+          "durationSec": 0.25
+        }
+      ],
+      "muted": false
+    },
+    {
+      "id": "t1",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "text",
+          "id": "title",
+          "startSec": 0.5,
+          "effects": [],
+          "text": "TEST TITLE",
+          "durationSec": 3,
+          "style": {
+            "fontSize": 48,
+            "color": "white",
+            "background": null,
+            "anchor": "center"
+          }
+        }
+      ],
+      "transitions": [],
+      "muted": false
+    }
+  ]
+}

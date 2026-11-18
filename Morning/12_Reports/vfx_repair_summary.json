@@ -1,0 +1,38 @@
+{
+  "rife": {
+    "model": "rife_v4.26.safetensors",
+    "sha256": "151874592c877740e5db11522f4514df569eeafb0a0fcb2696f16e9e8d317c94",
+    "comfy_sample": "Morning_RIFE_SlowMotion_2x.mp4",
+    "decode_verified": true
+  },
+  "video2x": {
+    "version": "6.4.0",
+    "sha256": "0337b6dcae2bad2fd13e43fbdb73ef728d2f6289f37cc3617e87ac3a1a5cf793",
+    "vulkan_device": "NVIDIA GeForce RTX 5070 Laptop GPU (index 1)",
+    "sample": "Morning_Video2X_RIFE_Validation_2xSlowMotion_Video2X.mp4",
+    "sample_duration_s": 7.833333,
+    "sample_resolution": "1280x720",
+    "sample_fps": "30/1",
+    "audio": "AAC 48kHz stereo slowed 0.5x",
+    "full_decode_pass": true,
+    "process_exit_warning": "0xC0000005 after valid output produced",
+    "realesrgan_upscale": "failed/unverified; do not use"
+  },
+  "blender": {
+    "version": "5.2.4 LTS",
+    "archive_sha256": "bbd78f8931dc940444da4ff2983374930f9f5c092ae0e330588e9760bb9d967c",
+    "headless_test": "passed, cycles/compositor/ffmpeg/movie tracking supported",
+    "mcp_package": "mcp-for-blender 2.3.0 MIT",
+    "addon_protocol": 16,
+    "addon_socket": "127.0.0.1:9876 handshake verified, Blender 5.2.4 LTS",
+    "mcp_config": "CoWork local config blender-vfx registered, safe-mode on; user must reload CoWork OS",
+    "mcp_stdio_test": "passed",
+    "mcp_stdio_tool_count": 10
+  },
+  "runtime": {
+    "process_and_socket": "PID 62804 blender CPU=9 MEM=790MB\nPID 52464 powershell CPU=0.3 MEM=81MB\n{\n    \"LocalAddress\":  \"127.0.0.1\",\n    \"LocalPort\":  9876,\n    \"OwningProcess\":  62804\n}\n",
+    "stderr": "",
+    "exit": 0
+  },
+  "completed_at": "2026-11-17T01:28:46"
+}

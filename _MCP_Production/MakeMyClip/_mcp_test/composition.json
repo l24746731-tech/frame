@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "rev": 3,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "media",
+          "id": "video1",
+          "startSec": 0,
+          "effects": [],
+          "mediaId": "m_bedf24f20af3",
+          "sourceInSec": 2,
+          "sourceOutSec": 8
+        }
+      ],
+      "transitions": [],
+      "muted": false
+    },
+    {
+      "id": "A1",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "media",
+          "id": "music1",
+          "startSec": 0,
+          "effects": [],
+          "mediaId": "m_bdfd766db226",
+          "sourceInSec": 0,
+          "sourceOutSec": 6
+        }
+      ],
+      "transitions": [],
+      "muted": false
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "rev": 7,
+  "entries": [
+    {
+      "id": "op_f7d800c0",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_3406.MOV"
+      },
+      "result": {
+        "mediaId": "m_6a22fa4aace0",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_3406.MOV",
+          "durationSec": 13,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:46:44.518Z"
+    },
+    {
+      "id": "op_73ab4b94",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_3407.MOV"
+      },
+      "result": {
+        "mediaId": "m_1757b2e66d7f",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_3407.MOV",
+          "durationSec": 12.7,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:46:45.313Z"
+    },
+    {
+      "id": "op_518785e1",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_3063.MOV"
+      },
+      "result": {
+        "mediaId": "m_32e8ed99a289",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_3063.MOV",
+          "durationSec": 180.97,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:46:55.329Z"
+    },
+    {
+      "id": "op_f05d9c45",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_3329.MOV"
+      },
+      "result": {
+        "mediaId": "m_4328022f4cd3",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_3329.MOV",
+          "durationSec": 194.43,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:47:13.944Z"
+    },
+    {
+      "id": "op_739af759",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_E3069.MOV"
+      },
+      "result": {
+        "mediaId": "m_e5ecdd785aad",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_E3069.MOV",
+          "durationSec": 183.43,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 44100,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:47:24.395Z"
+    },
+    {
+      "id": "op_2fa148c1",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_3315.MOV"
+      },
+      "result": {
+        "mediaId": "m_2f4fb4636212",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_3315.MOV",
+          "durationSec": 16.77,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:47:26.015Z"
+    },
+    {
+      "id": "op_843ace78",
+      "timestamp": "2026-11-15T17:47:26.264Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\photos_portrait\\IMG_3408.mp4"
+      },
+      "result": {
+        "mediaId": "m_b6efa6523b0e",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\photos_portrait\\IMG_3408.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      }
+    }
+  ]
+}

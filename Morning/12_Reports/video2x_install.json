@@ -1,0 +1,111 @@
+﻿{
+    "release":  "6.4.0",
+    "source":  "https://github.com/k4yt3x/video2x/releases/download/6.4.0/video2x-windows-amd64.zip",
+    "asset_bytes":  196989277,
+    "sha256":  "0337b6dcae2bad2fd13e43fbdb73ef728d2f6289f37cc3617e87ac3a1a5cf793",
+    "extracted_to":  "C:\\Tools\\Obscura\\VideoProductionStudio\\tools\\video2x-6.4.0",
+    "exe":  "C:\\Tools\\Obscura\\VideoProductionStudio\\tools\\video2x-6.4.0\\video2x.exe",
+    "top_level":  [
+                      {
+                          "Name":  "cmake",
+                          "Mode":  "d-----"
+                      },
+                      {
+                          "Name":  "include",
+                          "Mode":  "d-----"
+                      },
+                      {
+                          "Name":  "models",
+                          "Mode":  "d-----"
+                      },
+                      {
+                          "Name":  "pkgconfig",
+                          "Mode":  "d-----"
+                      },
+                      {
+                          "Name":  "avcodec-61.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "avdevice-61.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "avfilter-10.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "avformat-61.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "avutil-59.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "boost_program_options-vc143-mt-x64-1_86.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "librealcugan-ncnn-vulkan.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "librealcugan-ncnn-vulkan.lib",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "librealesrgan-ncnn-vulkan.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "librealesrgan-ncnn-vulkan.lib",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "librife-ncnn-vulkan.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "librife-ncnn-vulkan.lib",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "libvideo2x.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "libvideo2x.lib",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "ncnn.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "postproc-58.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "spdlog.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "spdlog.lib",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "swresample-5.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "swscale-8.dll",
+                          "Mode":  "-a----"
+                      },
+                      {
+                          "Name":  "video2x.exe",
+                          "Mode":  "-a----"
+                      }
+                  ],
+    "installed":  true
+}

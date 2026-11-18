@@ -1,0 +1,25 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\09_Exports\FFmpeg_StudioEngine\Longform_16x9\02_Shillong_After_Dark.mp4
+Segments: 21
+Duration: 90.083s
+Style: dark
+Music: Fallen__Asper_.mp3
+
+[in#21/mp3 @ 000001cd741d00c0] Estimating duration from bitrate, this may be inaccurate
+[hevc @ 000001cd7a88f480] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001cd7a88f840] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001cd7a88bd40] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 000001cd4c58fd40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd526ff180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd54ad55c0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd557d8680] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd5816b780] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd5bffa180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd5e7dc040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd60a59880] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd61770f40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd6404ffc0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd67937180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd6a312e80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd6c973180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd6ef18180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001cd80397140] deprecated pixel format used, make sure you did set range correctly

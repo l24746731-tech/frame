@@ -1,0 +1,414 @@
+{
+  "version": 1,
+  "rev": 2,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "media",
+          "id": "clip_001",
+          "startSec": 0,
+          "effects": [],
+          "mediaId": "m_0813b8b8db77",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.1
+        },
+        {
+          "kind": "media",
+          "id": "clip_002",
+          "startSec": 4.1,
+          "effects": [],
+          "mediaId": "m_970c042ff390",
+          "sourceInSec": 9,
+          "sourceOutSec": 15
+        },
+        {
+          "kind": "media",
+          "id": "clip_003",
+          "startSec": 10.1,
+          "effects": [],
+          "mediaId": "m_08afdcfe2a32",
+          "sourceInSec": 12,
+          "sourceOutSec": 18
+        },
+        {
+          "kind": "media",
+          "id": "clip_004",
+          "startSec": 16.1,
+          "effects": [],
+          "mediaId": "m_3f2f65a0f4dd",
+          "sourceInSec": 0.8,
+          "sourceOutSec": 6.8
+        },
+        {
+          "kind": "media",
+          "id": "clip_005",
+          "startSec": 22.1,
+          "effects": [],
+          "mediaId": "m_902c4854895d",
+          "sourceInSec": 48,
+          "sourceOutSec": 55
+        },
+        {
+          "kind": "media",
+          "id": "clip_006",
+          "startSec": 29.1,
+          "effects": [],
+          "mediaId": "m_902c4854895d",
+          "sourceInSec": 95,
+          "sourceOutSec": 102
+        },
+        {
+          "kind": "media",
+          "id": "clip_007",
+          "startSec": 36.1,
+          "effects": [],
+          "mediaId": "m_6ead72e56969",
+          "sourceInSec": 7.5,
+          "sourceOutSec": 14.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_008",
+          "startSec": 43.1,
+          "effects": [],
+          "mediaId": "m_45259ecc5094",
+          "sourceInSec": 0.6,
+          "sourceOutSec": 7.6
+        },
+        {
+          "kind": "media",
+          "id": "clip_009",
+          "startSec": 50.1,
+          "effects": [],
+          "mediaId": "m_7de4c6886ca4",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_010",
+          "startSec": 54.6,
+          "effects": [],
+          "mediaId": "m_566df8969d12",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_011",
+          "startSec": 59.1,
+          "effects": [],
+          "mediaId": "m_d98c8d46c94a",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_012",
+          "startSec": 63.6,
+          "effects": [],
+          "mediaId": "m_b737617b5446",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_013",
+          "startSec": 68.1,
+          "effects": [],
+          "mediaId": "m_f35915a03188",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_014",
+          "startSec": 72.6,
+          "effects": [],
+          "mediaId": "m_5cedcebd3067",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_015",
+          "startSec": 77.1,
+          "effects": [],
+          "mediaId": "m_20d8668676f2",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_016",
+          "startSec": 81.6,
+          "effects": [],
+          "mediaId": "m_994dc2d01d1b",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_017",
+          "startSec": 86.1,
+          "effects": [],
+          "mediaId": "m_070c926977eb",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_018",
+          "startSec": 90.6,
+          "effects": [],
+          "mediaId": "m_89e19eff7404",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_019",
+          "startSec": 95.1,
+          "effects": [],
+          "mediaId": "m_df1556b92886",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_020",
+          "startSec": 99.6,
+          "effects": [],
+          "mediaId": "m_9fe5f5dd0a1c",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_021",
+          "startSec": 104.1,
+          "effects": [],
+          "mediaId": "m_bffc9457140f",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_022",
+          "startSec": 108.6,
+          "effects": [],
+          "mediaId": "m_4577363af2f5",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_023",
+          "startSec": 113.1,
+          "effects": [],
+          "mediaId": "m_9c424c75006b",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_024",
+          "startSec": 117.6,
+          "effects": [],
+          "mediaId": "m_b668c0243bb2",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_025",
+          "startSec": 122.1,
+          "effects": [],
+          "mediaId": "m_54eed4ed5c8b",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_026",
+          "startSec": 126.6,
+          "effects": [],
+          "mediaId": "m_e92a25259144",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.5
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_001",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_002",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_003",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_004",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_005",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_006",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_007",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_008",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_009",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_010",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_011",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_012",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_013",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_014",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_015",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_016",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_017",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_018",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_019",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_020",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_021",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_022",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_023",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_024",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_025",
+          "kind": "fade",
+          "durationSec": 0.3
+        }
+      ],
+      "muted": false
+    },
+    {
+      "id": "t1",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "text",
+          "id": "opening_title",
+          "startSec": 0.6,
+          "effects": [],
+          "text": "THE QUIETER SIDE",
+          "durationSec": 3.2,
+          "style": {
+            "fontSize": 62,
+            "color": "#ffffff",
+            "background": "#000000@0.28",
+            "anchor": "top-center"
+          }
+        },
+        {
+          "kind": "text",
+          "id": "closing_tagline",
+          "startSec": 128.29999999999998,
+          "effects": [],
+          "text": "TAKE A BREATH",
+          "durationSec": 2.4,
+          "style": {
+            "fontSize": 30,
+            "color": "#ffffff",
+            "background": "#000000@0.25",
+            "anchor": "bottom-center"
+          }
+        }
+      ],
+      "transitions": [],
+      "muted": false
+    }
+  ]
+}

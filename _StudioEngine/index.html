@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FRAME Studio · Production OS</title>
+<style>
+:root{--bg:#080b10;--panel:#111923;--panel2:#172230;--line:#26374a;--text:#edf4fb;--muted:#93a3b6;--cyan:#71e0d1;--gold:#e9bf77;--red:#ff8585;--green:#89d5a7}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 82% -12%,#254050 0,transparent 38%),var(--bg);color:var(--text);font:14px/1.5 "Segoe UI",Arial,sans-serif}
+header{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 4vw;background:#0b1119ed;position:sticky;top:0;z-index:5;backdrop-filter:blur(18px)}
+.brand{font-size:19px;letter-spacing:4px;font-weight:850}.brand b{color:var(--cyan)}.tag{font-size:10px;color:var(--muted);letter-spacing:2px}
+.wrap{max-width:1500px;margin:auto;padding:28px 4vw 70px}.hero{display:flex;justify-content:space-between;align-items:end;gap:24px;margin:12px 0 26px}.eyebrow{font-size:11px;letter-spacing:3px;color:var(--cyan)}h1{font-size:clamp(33px,5vw,60px);line-height:1.02;letter-spacing:-2px;margin:10px 0 12px}.hero p{max-width:720px;margin:0;color:var(--muted)}
+.actions{display:flex;gap:9px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:11px 15px;border-radius:9px;cursor:pointer;font-weight:650}.btn.primary{background:var(--cyan);border-color:var(--cyan);color:#081311}.btn:disabled{opacity:.4;cursor:not-allowed}.btn:hover:not(:disabled){filter:brightness(1.12)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.card{background:linear-gradient(145deg,#172230,#101720);border:1px solid var(--line);border-radius:14px;padding:17px}.label{font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted)}.metric{font-size:27px;font-weight:750;margin:4px 0}.muted{color:var(--muted)}.status{display:inline-flex;align-items:center;gap:7px;font-size:11px;color:var(--green)}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}.dot.warn{background:var(--gold);box-shadow:0 0 12px var(--gold)}.dot.off{background:#667487;box-shadow:none}
+.section{margin-top:22px}.head{display:flex;justify-content:space-between;align-items:center;margin-bottom:11px}.head h2{font-size:17px;margin:0}.layout{display:grid;grid-template-columns:1.2fr .8fr;gap:13px}.row{display:flex;gap:9px}.field{width:100%;padding:12px;border:1px solid var(--line);background:#0a111a;color:var(--text);border-radius:9px}.pipeline{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.stage{padding:13px;border-radius:10px;border:1px solid var(--line);background:#0d151f}.stage strong{display:block;font-size:12px}.stage small{font-size:11px;color:var(--muted)}.pill{font-size:10px;color:var(--gold);border:1px solid #6a5636;border-radius:20px;padding:3px 8px}
+.bar{height:5px;background:#28384b;border-radius:9px;overflow:hidden;margin:12px 0}.bar i{display:block;width:0;height:100%;background:var(--cyan);transition:width .2s}.log{font:12px/1.75 Consolas,monospace;color:#b3c1d0;white-space:pre-wrap;max-height:230px;overflow:auto;background:#0a1018;border-radius:9px;padding:12px}
+.list{display:grid;gap:0}.item{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #213044}.item:last-child{border:0}.contact{min-height:160px;background:#090e15;border:1px dashed #425369;border-radius:10px;display:flex;justify-content:center;align-items:center;overflow:auto}.contact img{max-width:100%;height:auto;object-fit:contain}
+.foot{margin-top:24px;color:#63768b;font-size:11px}.note{font-size:12px;color:var(--muted);line-height:1.7}.two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.pipeline{grid-template-columns:repeat(2,1fr)}.hero{display:block}.actions{margin-top:16px}}
+@media(max-width:520px){.wrap{padding:20px 4vw}.grid{grid-template-columns:repeat(2,1fr)}.pipeline{grid-template-columns:1fr 1fr}.row{flex-direction:column}.card{padding:13px}}
+</style></head><body>
+<header><div><div class="brand">FRAME <b>/</b> STUDIO</div><div class="tag">LOCAL-FIRST CINEMATIC PRODUCTION OS</div></div><div class="status"><i class="dot"></i> THIS COMPUTER ONLY</div></header>
+<main class="wrap">
+<div class="hero"><div><div class="eyebrow">FRAME STUDIO / FINAL DELIVERY</div><h1>From raw footage<br>to finished films.</h1><p>AI Director builds explainable cinematic edits and editable timelines. ComfyUI handles approved generative shots; FFmpeg and QC services verify every deliverable. Source media stays untouched; every timeline write requires a project copy and approval.</p></div><div class="actions"><button class="btn primary" onclick="runAnalysis()">Deep media analysis</button><button class="btn" onclick="startComfy()">Start ComfyUI</button><button class="btn primary" onclick="window.open('http://127.0.0.1:8484/','_blank')">AI Director · Story Editor</button><a class="btn primary" href="/download/v3-package">Download V3 Deliverables ZIP</a><a class="btn" href="/download/v3-report">Download Completion Report</a><button class="btn" onclick="post('/api/open-v3-folder')">Open V3 Exports</button><button class="btn" onclick="post('/api/open-resolve')">Open DaVinci Resolve</button></div></div>
+<div class="grid">
+<div class="card"><div class="label">Free disk</div><div class="metric" id="free">—</div><div class="muted">C: available</div></div>
+<div class="card"><div class="label">Existing source analysis</div><div class="metric" id="assets">142</div><div class="muted">Previous inventory</div></div>
+<div class="card"><div class="label">Existing MP4 exports</div><div class="metric" id="exports">17</div><div class="muted">Preserved deliverables</div></div>
+<div class="card"><div class="label">GPU</div><div class="metric" style="font-size:20px">RTX 5070 · 8 GB</div><div class="muted">Sequential model scheduling</div></div>
+</div>
+<div class="section layout">
+<div class="card"><div class="head"><h2>Media intelligence pipeline</h2><span class="pill">NON-DESTRUCTIVE</span></div>
+<p class="note">Deep analysis scans only original media directly under C:\davinci ai. It probes technical metadata, detects scene boundaries, extracts representative keyframes and makes technical-quality estimates. It does not alter originals, proxies, edits or exports.</p>
+<input class="field" id="source" value="C:\davinci ai" aria-label="Source folder">
+<div class="actions" style="margin-top:10px"><button class="btn primary" onclick="runAnalysis()">1 · Analyse scenes & photos</button><button class="btn" onclick="runVision()" id="visionBtn">2 · AI describe scenes</button><button class="btn" onclick="buildEdl()">3 · Build story / EDL plans</button><button class="btn" onclick="upscalePhotos()">4 · Upscale 6 photos</button><button class="btn" onclick="transcribe()">5 · Transcribe audio</button></div>
+<div class="bar"><i id="progress"></i></div><div class="log" id="job">Ready. Start with deep media analysis.</div>
+</div>
+<div class="card"><div class="head"><h2>Engine health</h2><span class="status"><i class="dot"></i> Connected</span></div><div class="list" id="diag"><div class="item"><span>Loading diagnostics…</span></div></div></div>
+</div>
+<div class="section card"><div class="head"><h2>Creative production stages</h2><span class="pill">GUARDED AUTOMATION</span></div>
+<div class="pipeline">
+<div class="stage"><strong>01 · Ingest & inspect</strong><small>FFprobe · HEIC · contact sheets</small></div>
+<div class="stage"><strong>02 · Scene intelligence</strong><small>PySceneDetect · Qwen3.5 Vision</small></div>
+<div class="stage"><strong>03 · Story & EDL</strong><small>Documentary · adventure · emotional · luxury · fast cut</small></div>
+<div class="stage"><strong>04 · Generative studio</strong><small>ComfyUI · Wan 2.2 · photo inpaint/upscale</small></div>
+<div class="stage"><strong>05 · Resolve finishing lane (not connected)</strong><small>Resolve handoff (manual approval) · Fusion</small></div>
+<div class="stage"><strong>06 · Colour & sound</strong><small>Colour management · Fairlight · ambience</small></div>
+<div class="stage"><strong>07 · Photo finishing</strong><small>Development · retouch · restoration</small></div>
+<div class="stage"><strong>08 · Delivery QC</strong><small>FFprobe · black/silence · playback review</small></div>
+</div>
+</div>
+<div class="section two">
+<div class="card"><div class="head"><h2>Generative & vision engines</h2><span class="pill">LOCAL</span></div><div class="list" id="models"></div><p class="note">ComfyUI is an isolated Python 3.12 + PyTorch CUDA 13 environment. Wan and Qwen visual models must run sequentially on this 8 GB GPU.</p><div class="actions"><button class="btn" onclick="openComfy()">Open ComfyUI</button><button class="btn" onclick="post('/api/open-folder')">Open workspace</button></div></div>
+<div class="card"><div class="head"><h2>Scene contact sheet</h2><span class="muted">Latest analysis</span></div><div class="contact" id="preview"><span class="muted">Run deep media analysis to build a contact sheet.</span></div></div>
+</div>
+<div class="section card">
+<div class="head"><h2>AI Photo & Visual Studio</h2><span class="pill">SDXL · COMFYUI</span></div>
+<p class="note">Create synthetic visual assets or restyle a derived copy of an existing photo. Originals remain untouched. These controls activate only after the SDXL checkpoint passes its model-size check.</p>
+<div class="two">
+<div>
+<label class="label">Text-to-image prompt</label>
+<textarea class="field" id="imagePrompt" rows="4">Photorealistic cinematic travel photograph of mist rolling over lush Meghalaya hills at golden hour, natural atmosphere, nuanced film colour, realistic light and texture, documentary photography</textarea>
+<div class="actions" style="margin-top:8px"><button class="btn primary" onclick="generateImage()">Generate image</button></div>
+</div>
+<div>
+<label class="label">Source photo path (inside C:\davinci ai)</label>
+<input class="field" id="photoPath" value="C:\davinci ai\IMG_2835 - Copy.HEIC">
+<label class="label" style="display:block;margin-top:8px">Restyle prompt</label>
+<textarea class="field" id="photoPrompt" rows="3">Preserve the original subject and composition. Apply subtle cinematic travel-documentary colour, natural skin tones, controlled highlights, realistic texture, and gentle contrast. Do not add objects or change identity.</textarea>
+<div class="actions" style="margin-top:8px"><button class="btn" onclick="restylePhoto()">Restyle derived photo copy</button></div>
+</div>
+</div>
+<label class="label" style="display:block;margin-top:12px">ComfyUI prompt ID</label>
+<div class="row"><input class="field" id="promptId" placeholder="Paste prompt_id returned by generation"><button class="btn" onclick="checkPrompt()">Check result</button></div>
+<div class="log" id="creativeLog" style="margin-top:10px">Waiting for a ComfyUI image workflow.</div>
+</div>
+<div class="section card">
+<div class="head"><h2>Footage Quality & Smart Reframing</h2><span class="pill">SOURCE-SAFE</span></div>
+<p class="note">Create a landscape master and a vertical master from the same camera clip. Vertical footage is kept upright and placed over a soft background fill for landscape; landscape footage is reframed to 9:16 with face-position guidance when faces are detected. Includes conservative denoise, cinematic colour treatment, optional stabilisation and Rec.709 delivery checks. Original media is never overwritten.</p>
+<div class="two">
+<div>
+<label class="label">Source file or folder (reuse Media Intelligence path above)</label>
+<div class="row"><input class="field" id="qualitySource" value="C:\\davinci ai" readonly><button class="btn" onclick="document.getElementById('qualitySource').value=source()">Use source path</button></div>
+<label class="label" style="display:block;margin-top:10px">Output aspect ratio</label>
+<select class="field" id="qualityTargets"><option value="both">Create landscape + vertical versions</option><option value="landscape">Landscape 16:9</option><option value="portrait">Portrait 9:16</option><option value="match">Keep source orientation</option></select>
+</div>
+<div>
+<label class="label">Colour treatment</label>
+<select class="field" id="qualityPreset">
+<option value="cinematic">Cinematic · restrained contrast</option><option value="natural">Natural · clean restoration</option><option value="adventure">Adventure · teal/warm</option><option value="warm">Warm memories</option><option value="social">Social vivid</option><option value="monochrome">Monochrome film</option>
+</select>
+<label class="label" style="display:block;margin-top:10px">Maximum clips per run</label>
+<select class="field" id="qualityLimit"><option>1</option><option>4</option><option selected>8</option><option>12</option><option>20</option><option>30</option></select>
+</div>
+</div>
+<div class="actions" style="margin-top:12px;align-items:center"><label class="note"><input type="checkbox" id="qualityStabilize"> Apply conservative deshake (may crop edges)</label><button class="btn primary" onclick="runQuality()">Enhance & create reframed masters</button></div>
+<div class="log" id="qualityLog" style="margin-top:10px">Ready. Select a source file or folder above.</div>
+</div>
+<div class="section card"><div class="head"><h2>Production safeguards</h2><span class="pill">ALWAYS ON</span></div><div class="note">Original media remains read-only. Edit plans are proposals, not executed timelines. Resolve has not been opened or connected in this build. No Resolve API calls, logins, project reads, settings changes or edits have been made. AI-generated assets are labelled. No automatic publishing, deletion, cloud upload, or overwrite. Music licensing and release permissions must be checked before distribution.</div></div>
+<div class="foot">FRAME STUDIO · http://127.0.0.1:8777 · local loopback only · workspace: C:\davinci ai\_VideoProductionStudio · ComfyUI: 127.0.0.1:8188</div>
+</main>
+<script>
+async function api(path){let r=await fetch(path);return r.json()}
+async function post(path,body={}){try{let r=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});let d=await r.json();log(JSON.stringify(d,null,2));refresh();}catch(e){log(String(e))}}
+function log(s){document.getElementById('job').textContent=s}
+function source(){return document.getElementById('source').value}
+function runAnalysis(){post('/api/analyze-media',{path:source()})}
+function runVision(){post('/api/run-vision',{model:'qwen3.5:4b',max_scenes:12})}
+function buildEdl(){post('/api/build-edl',{seconds:180})}
+function upscalePhotos(){post('/api/photo-upscale',{path:source(),limit:6,scale:2})}
+function transcribe(){post('/api/transcribe',{path:source(),model:'base',language:'auto'})}
+async function runQuality(){
+  const body={path:document.getElementById('qualitySource').value.trim()||source(),
+    targets:document.getElementById('qualityTargets').value,
+    preset:document.getElementById('qualityPreset').value,
+    limit:Number(document.getElementById('qualityLimit').value),
+    stabilize:document.getElementById('qualityStabilize').checked};
+  const box=document.getElementById('qualityLog');box.textContent='Submitting non-destructive quality / reframe job…';
+  try{const r=await fetch('/api/quality-render',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+    const d=await r.json();box.textContent=JSON.stringify(d,null,2);refresh();}
+  catch(e){box.textContent=String(e);}
+}
+async function generateImage(){await creativePost('/api/generate-image',{prompt:document.getElementById('imagePrompt').value,width:768,height:1024,steps:22,cfg:5.5})}
+async function restylePhoto(){await creativePost('/api/restyle-photo',{image:document.getElementById('photoPath').value,prompt:document.getElementById('photoPrompt').value,strength:0.28})}
+async function creativePost(url,body){try{let r=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});let d=await r.json();if(d.prompt_id)document.getElementById('promptId').value=d.prompt_id;document.getElementById('creativeLog').textContent=JSON.stringify(d,null,2)}catch(e){document.getElementById('creativeLog').textContent=String(e)}}
+async function checkPrompt(){let id=document.getElementById('promptId').value.trim();if(!id)return;try{let d=await api('/api/comfy-prompt/'+encodeURIComponent(id));document.getElementById('creativeLog').textContent=JSON.stringify(d,null,2)}catch(e){document.getElementById('creativeLog').textContent=String(e)}}
+function startComfy(){post('/api/start-comfy')}
+function openComfy(){post('/api/open-comfy')}
+async function refresh(){try{
+let d=await api('/api/status');
+document.getElementById('free').textContent=d.free_gb+' GB';
+document.getElementById('assets').textContent=d.existing_analysis?.asset_count??'—';
+document.getElementById('exports').textContent=d.existing_mp4_exports;
+let rows=[['DaVinci Resolve',d.resolve_version],['Resolve MCP',d.resolve_mcp_installed?'Installed v'+d.resolve_mcp_version:'Not detected'],['CoWork MCP registration',d.resolve_mcp_registered_in_cowork?'Registered':'Not registered yet'],['ComfyUI',d.comfyui_running?'Running · 8188':(d.comfyui_installed?'Installed · stopped':'Not installed')],['Ollama',d.ollama_online?'Online':'Offline'],['Qwen3.5 4B Vision',d.vision_model_ready?'Available':'Not installed'],['SDXL Base',d.sdxl_base_ready?'Ready':'Downloading / incomplete'],['Scene analysis env',d.analysis_packages_ready?'Installed':'Missing'],['Quality / reframe pipeline',d.quality_pipeline_ready?'Ready':'Missing'],['YuNet smart crop model',d.yunet_model_ready?'Ready':'Missing'],['Blender 5.2.4 CGI',d.blender_installed?'Installed':'Missing'],['Video2X 6.4.0 (optional)',d.video2x_installed?'Installed · optional':'Missing'],['Free storage',d.free_gb+' GB']];
+document.getElementById('diag').innerHTML=rows.map(x=>'<div class="item"><span class="muted">'+x[0]+'</span><span>'+x[1]+'</span></div>').join('');
+let mods=[['ComfyUI Core',d.comfyui_installed],['VideoHelperSuite',d.videosuite_ready],['KJ Nodes',d.kjnodes_ready],['Qwen3.5 4B Vision',d.vision_model_ready],['SDXL Base 1.0',d.sdxl_base_ready],['Wan 2.2 5B',d.wan_models_ready?'Ready':('Downloading · '+(d.wan_downloaded_gb||0).toFixed(2)+' / 18.15 GB')],['Real-ESRGAN','Installed · 2x GPU test passed'],['faster-whisper / PySceneDetect',d.analysis_packages_ready]];
+document.getElementById('models').innerHTML=mods.map(x=>'<div class="item"><span>'+x[0]+'</span><span class="'+(x[1]===true?'status':'muted')+'">'+(x[1]===true?'● Ready':(x[1]===false?'Not ready':x[1]))+'</span></div>').join('');
+let running=Object.values(d.jobs||{}).filter(j=>j.status==='running');
+if(running.length){log(running.map(j=>j.name+' · PID '+j.pid+'\nLog: '+j.log).join('\n\n'));document.getElementById('progress').style.width='55%'}
+else if(d.last_analysis){log('Last analysis: '+d.last_analysis.asset_count+' assets / '+d.last_analysis.scene_count+' scenes\nReport: '+d.last_analysis.manifest+'\nContact sheet: '+d.last_analysis.contact_sheet);document.getElementById('progress').style.width='100%'}
+if(d.last_analysis?.contact_sheet)document.getElementById('preview').innerHTML='<img src="/api/contact-sheet?t='+Date.now()+'">';
+}catch(e){log('Dashboard API unavailable: '+e)}}
+refresh();setInterval(refresh,3000);
+</script></body></html>

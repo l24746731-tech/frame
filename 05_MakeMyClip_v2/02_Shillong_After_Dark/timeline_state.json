@@ -1,0 +1,147 @@
+{
+  "rev": 20,
+  "durationSec": 56.949999999999996,
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_3f37a0af",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "SHILLONG AFTER DARK"
+        },
+        {
+          "id": "clip_9b9f3343",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 8.1,
+          "durationSec": 5.6,
+          "label": "m_15091afd7bf3"
+        },
+        {
+          "id": "clip_e72f5681",
+          "kind": "media",
+          "startSec": 8.1,
+          "endSec": 12.399999999999999,
+          "durationSec": 4.3,
+          "label": "m_3eacabfd326b"
+        },
+        {
+          "id": "clip_bb94cc78",
+          "kind": "media",
+          "startSec": 12.4,
+          "endSec": 14.65,
+          "durationSec": 2.25,
+          "label": "m_0eb564a37c9c"
+        },
+        {
+          "id": "clip_f3f1f7af",
+          "kind": "media",
+          "startSec": 14.65,
+          "endSec": 20.45,
+          "durationSec": 5.8,
+          "label": "m_bfe76f6f8a7f"
+        },
+        {
+          "id": "clip_0de0928d",
+          "kind": "media",
+          "startSec": 20.45,
+          "endSec": 27.65,
+          "durationSec": 7.199999999999999,
+          "label": "m_fc54e81c28ba"
+        },
+        {
+          "id": "clip_cd6518ab",
+          "kind": "media",
+          "startSec": 27.65,
+          "endSec": 37.65,
+          "durationSec": 10,
+          "label": "m_2784b7f24704"
+        },
+        {
+          "id": "clip_3fdb012c",
+          "kind": "media",
+          "startSec": 37.65,
+          "endSec": 47.15,
+          "durationSec": 9.5,
+          "label": "m_d76faf2f4356"
+        },
+        {
+          "id": "clip_dad64bbc",
+          "kind": "media",
+          "startSec": 47.15,
+          "endSec": 54.55,
+          "durationSec": 7.4,
+          "label": "m_370cacf51a99"
+        },
+        {
+          "id": "clip_56582548",
+          "kind": "text",
+          "startSec": 54.55,
+          "endSec": 56.949999999999996,
+          "durationSec": 2.4,
+          "label": "WHEN THE CITY COMES ALIVE"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_0de0928d",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_3f37a0af",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_3fdb012c",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_9b9f3343",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_bb94cc78",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_cd6518ab",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_dad64bbc",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_e72f5681",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f3f1f7af",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}

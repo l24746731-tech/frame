@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "rev": 2,
+  "entries": [
+    {
+      "id": "op_6f38da89",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\_mcp_test\\imports\\videos\\intro.mp4"
+      },
+      "result": {
+        "mediaId": "m_bedf24f20af3",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\_mcp_test\\imports\\videos\\intro.mp4",
+          "durationSec": 100.85,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 29.54
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:36:47.916Z"
+    },
+    {
+      "id": "op_a3ce05b4",
+      "timestamp": "2026-11-15T17:36:48.196Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\_mcp_test\\imports\\music\\Forest_Walk.mp3"
+      },
+      "result": {
+        "mediaId": "m_bdfd766db226",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\_mcp_test\\imports\\music\\Forest_Walk.mp3",
+          "durationSec": 174.26,
+          "video": null,
+          "audio": {
+            "codec": "mp3",
+            "sampleRate": 44100,
+            "channels": "stereo"
+          }
+        }
+      }
+    }
+  ]
+}

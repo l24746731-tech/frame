@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+<resources>
+<format id="r1" frameDuration="1/24s" width="1920" height="1080"/>
+<format id="r2" frameDuration="1/30s" width="1920" height="1080"/>
+<asset id="r3" name="IMG_2879 - Copy" start="0s" duration="61/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_2879%20-%20Copy.MOV"/></asset>
+<asset id="r4" name="IMG_2904 - Copy" start="0s" duration="23/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_2904%20-%20Copy.MOV"/></asset>
+<effect id="r5" name="Basic Title" uid=".../Titles.localized/Bumper:Opener.localized/Basic Title.localized/Basic Title.moti"/>
+</resources>
+<library><event name="MakeMyClip"><project name="smoke2"><sequence format="r1" duration="25/2s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k"><spine>
+<title ref="r5" offset="0s" duration="5/2s" name="GUWAHATI AFTER DARK" start="3600s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 0"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts1">GUWAHATI AFTER DARK</text-style></text><text-style-def id="ts1"><text-style font="Helvetica" fontSize="58" fontColor="1 1 1 1" alignment="center"/></text-style-def></title>
+<asset-clip ref="r3" offset="5/2s" name="IMG_2879 - Copy" start="0s" duration="139/24s" format="r2"></asset-clip>
+<asset-clip ref="r4" offset="199/24s" name="IMG_2904 - Copy" start="0s" duration="101/24s" format="r2"></asset-clip>
+</spine></sequence></project></event></library>
+</fcpxml>

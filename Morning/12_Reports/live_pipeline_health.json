@@ -1,0 +1,81 @@
+﻿{
+    "renderProcess":  {
+                          "memory":  85417984,
+                          "cpu":  0.375,
+                          "running":  true
+                      },
+    "ffmpegProcesses":  [
+                            {
+                                "Id":  58968,
+                                "CPU":  93.734375,
+                                "WorkingSet64":  2428166144
+                            }
+                        ],
+    "newOutputs":  [
+                       {
+                           "path":  "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\01_The_Way_to_the_Clouds.mp4",
+                           "bytes":  65118645,
+                           "modified":  "\/Date(1794855384700)\/"
+                       },
+                       {
+                           "path":  "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S01_Meghalaya_in_Motion.mp4",
+                           "bytes":  0,
+                           "modified":  "\/Date(1794855384991)\/"
+                       }
+                   ],
+    "node":  "C:\\Program Files\\nodejs\\node.exe",
+    "makeMyClipCliExists":  true,
+    "makeMyClipDoctor":  "{\r\n  \"ok\": true,\r\n  \"checks\": [\r\n    {\r\n      \"id\": \"node\",\r\n      \"label\": \"Node.js\",\r\n      \"status\": \"ok\",\r\n      \"detail\": \"24.19.0\"\r\n    },\r\n    {\r\n      \"id\": \"ffmpeg\",\r\n      \"label\": \"FFmpeg\",\r\n      \"status\": \"ok\",\r\n      \"detail\": \"6.1.1-essentials_build-www.gyan.dev (bundled ffmpeg-static) C:\\\\Users\\\\AMITH REDDY YANALA\\\\AppData\\\\Roaming\\\\npm\\\\node_modules\\\\@makemyclip\\\\editor\\\\node_modules\\\\ffmpeg-static\\\\ffmpeg.exe\"\r\n    },\r\n    {\r\n      \"id\": \"drawtext\",\r\n      \"label\": \"Text and captions\",\r\n      \"status\": \"ok\",\r\n      \"detail\": \"drawtext filter\"\r\n    },\r\n    {\r\n      \"id\": \"vidstab\",\r\n      \"label\": \"Stabilization\",\r\n      \"status\": \"ok\",\r\n      \"detail\": \"vidstab filters\"\r\n    },\r\n    {\r\n      \"id\": \"workspace\",\r\n      \"label\": \"Workspace\",\r\n      \"status\": \"ok\",\r\n      \"detail\": \"C:\\\\davinci ai\\\\_VideoProductionStudio\\\\Morning\\\\01_Source_References (MAKEMYCLIP_WORKSPACE)\"\r\n    },\r\n    {\r\n      \"id\": \"font\",\r\n      \"label\": \"Caption font\",\r\n      \"status\": \"ok\",\r\n      \"detail\": \"C:\\\\WINDOWS\\\\Fonts\\\\arial.ttf\"\r\n    },\r\n    {\r\n      \"id\": \"whisper\",\r\n      \"label\": \"whisper.cpp (optional)\",\r\n      \"status\": \"warn\",\r\n      \"detail\": \"whisper-cli (installed) doesn\u0027t run: Command failed with exit code 1: whisper-cli --help (\u0027whisper-cli\u0027 is not recognized as an internal or external command,). Optional: transcript cuts, retake removal and captions need it.\",\r\n      \"fix\": \"Install or reinstall whisper.cpp (build it from https://github.com/ggml-org/whisper.cpp). whisper-cli is found on PATH and in Homebrew\u0027s folder; or set MAKEMYCLIP_WHISPER_PATH to it.\"\r\n    },\r\n    {\r\n      \"id\": \"whisper-model\",\r\n      \"label\": \"Whisper model (optional)\",\r\n      \"status\": \"warn\",\r\n      \"detail\": \"MAKEMYCLIP_WHISPER_MODEL is not set. Optional: transcript cuts, retake removal and captions need it.\",\r\n      \"fix\": \"Download a model such as ggml-base.en.bin from https://huggingface.co/ggerganov/whisper.cpp and set MAKEMYCLIP_WHISPER_MODEL to its path.\"\r\n    }\r\n  ],\r\n  \"howToSet\": \"Set environment variables in your shell profile; for `clip mcp`, set them in the MCP client config for the server.\"\r\n}\r\n",
+    "comfyStats":  {
+                       "os":  "win32",
+                       "ram_total":  24752529408,
+                       "ram_free":  3607244800,
+                       "comfyui_version":  "0.45.0",
+                       "required_frontend_version":  "1.59.1",
+                       "installed_templates_version":  "0.11.109",
+                       "required_templates_version":  "0.11.109",
+                       "comfy_package_versions":  [
+                                                      {
+                                                          "name":  "comfyui-frontend-package",
+                                                          "installed":  "1.59.1",
+                                                          "required":  "1.59.1"
+                                                      },
+                                                      {
+                                                          "name":  "comfyui-workflow-templates",
+                                                          "installed":  "0.11.109",
+                                                          "required":  "0.11.109"
+                                                      },
+                                                      {
+                                                          "name":  "comfyui-embedded-docs",
+                                                          "installed":  "0.5.16",
+                                                          "required":  "0.5.16"
+                                                      },
+                                                      {
+                                                          "name":  "comfy-aimdo",
+                                                          "installed":  "0.6.0",
+                                                          "required":  "0.6.0"
+                                                      },
+                                                      {
+                                                          "name":  "comfy-kitchen",
+                                                          "installed":  "0.2.41",
+                                                          "required":  "0.2.41"
+                                                      }
+                                                  ],
+                       "python_version":  "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+                       "pytorch_version":  "2.14.1+cu130",
+                       "embedded_python":  false,
+                       "deploy_environment":  "local-git",
+                       "argv":  [
+                                    "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\main.py",
+                                    "--listen",
+                                    "127.0.0.1",
+                                    "--port",
+                                    "8188",
+                                    "--enable-manager",
+                                    "--lowvram",
+                                    "--preview-method",
+                                    "auto"
+                                ]
+                   },
+    "completedAt":  "2026-11-17T00:26:35.7237063+05:30"
+}

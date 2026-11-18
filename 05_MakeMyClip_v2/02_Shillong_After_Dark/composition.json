@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "rev": 20,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "text",
+          "id": "clip_3f37a0af",
+          "startSec": 0,
+          "effects": [],
+          "text": "SHILLONG AFTER DARK",
+          "durationSec": 2.5,
+          "style": {
+            "fontSize": 58,
+            "color": "#ffffff",
+            "background": "#0b1119",
+            "anchor": "center"
+          }
+        },
+        {
+          "kind": "media",
+          "id": "clip_9b9f3343",
+          "startSec": 2.5,
+          "effects": [],
+          "mediaId": "m_15091afd7bf3",
+          "sourceInSec": 0.2,
+          "sourceOutSec": 5.8
+        },
+        {
+          "kind": "media",
+          "id": "clip_e72f5681",
+          "startSec": 8.1,
+          "effects": [],
+          "mediaId": "m_3eacabfd326b",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.3
+        },
+        {
+          "kind": "media",
+          "id": "clip_bb94cc78",
+          "startSec": 12.4,
+          "effects": [],
+          "mediaId": "m_0eb564a37c9c",
+          "sourceInSec": 0,
+          "sourceOutSec": 2.25
+        },
+        {
+          "kind": "media",
+          "id": "clip_f3f1f7af",
+          "startSec": 14.65,
+          "effects": [],
+          "mediaId": "m_bfe76f6f8a7f",
+          "sourceInSec": 0.2,
+          "sourceOutSec": 6
+        },
+        {
+          "kind": "media",
+          "id": "clip_0de0928d",
+          "startSec": 20.45,
+          "effects": [],
+          "mediaId": "m_fc54e81c28ba",
+          "sourceInSec": 1,
+          "sourceOutSec": 8.2
+        },
+        {
+          "kind": "media",
+          "id": "clip_cd6518ab",
+          "startSec": 27.65,
+          "effects": [],
+          "mediaId": "m_2784b7f24704",
+          "sourceInSec": 1,
+          "sourceOutSec": 11
+        },
+        {
+          "kind": "media",
+          "id": "clip_3fdb012c",
+          "startSec": 37.65,
+          "effects": [],
+          "mediaId": "m_d76faf2f4356",
+          "sourceInSec": 0.2,
+          "sourceOutSec": 9.7
+        },
+        {
+          "kind": "media",
+          "id": "clip_dad64bbc",
+          "startSec": 47.15,
+          "effects": [],
+          "mediaId": "m_370cacf51a99",
+          "sourceInSec": 0.3,
+          "sourceOutSec": 7.7
+        },
+        {
+          "kind": "text",
+          "id": "clip_56582548",
+          "startSec": 54.55,
+          "effects": [],
+          "text": "WHEN THE CITY COMES ALIVE",
+          "durationSec": 2.4,
+          "style": {
+            "fontSize": 30,
+            "color": "#ffffff",
+            "background": "#0b1119",
+            "anchor": "center"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_0de0928d",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_3f37a0af",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_3fdb012c",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_9b9f3343",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_bb94cc78",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_cd6518ab",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_dad64bbc",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_e72f5681",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f3f1f7af",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ],
+      "muted": false
+    }
+  ]
+}

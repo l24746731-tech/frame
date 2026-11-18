@@ -1,0 +1,8 @@
+$ErrorActionPreference='Continue'
+$root='C:\davinci ai\_VideoProductionStudio'; $comfy=Join-Path $root '_StudioEngine\ComfyUI'; $src=Join-Path $root '_StudioEngine\workspace\AI_Director\source_media\IMG_3407.MOV'; $input=Join-Path $comfy 'input'; $out=Join-Path $input 'Morning_SlowMo_Source.mp4'; $report=Join-Path $root 'Morning\12_Reports\comfy_vfx_node_schemas.json'
+$ffmpeg=(Get-Command ffmpeg).Source; $ffprobe=(Get-Command ffprobe).Source; $python=(Join-Path $comfy '.venv\Scripts\python.exe')
+if(Test-Path $src){& $ffmpeg -hide_banner -loglevel error -ss 1.0 -i $src -t 4.0 -vf 'scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2' -r 30 -an -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -movflags +faststart -y $out 2>&1; Write-Output ('SAMPLE_CLIP '+$out+' '+(Test-Path $out))}else{Write-Output ('SOURCE_MISSING '+$src)}
+$schema=@{}; foreach($n in @('LoadVideo','GetVideoComponents','RTXVideoFrameGeneration','CreateVideo','SaveVideo')){try{$x=Invoke-RestMethod ('http://127.0.0.1:8188/object_info/'+$n) -TimeoutSec 5; $schema[$n]=$x.$n}catch{$schema[$n]=@{error=$_.Exception.Message}}}
+$schema|ConvertTo-Json -Depth 14|Set-Content $report -Encoding UTF8
+Copy-Item (Join-Path $comfy 'custom_nodes\ComfyUI_Nvidia_VFX_Nodes\example_workflows\rtx_video_frame_generation.json') (Join-Path $root 'Morning\05_VFX_and_Generative\RTXVideoFrameGeneration_Official_Workflow.json') -Force
+Write-Output (Get-Content $report -Raw)

@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-11-17T10:30:03+05:30",
+  "source_root": "C:\\davinci ai\\IMG_3517.MOV",
+  "output_root": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\Pilot_YuNet",
+  "original_media_modified": false,
+  "method": "Conservative FFmpeg denoise, colour treatment, optional deshake, face-guided crop for landscape-to-portrait, blurred background fill for portrait-to-landscape.",
+  "limits": [
+    "Enhancement cannot recover detail lost to motion blur, missed focus or clipping.",
+    "Haar face detection is a framing hint only; non-face scenes use centred crop.",
+    "No generative AI detail reconstruction was used; no subjects or objects are invented.",
+    "Human playback review is still required."
+  ],
+  "results": [
+    {
+      "source": "C:\\davinci ai\\IMG_3517.MOV",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\Pilot_YuNet\\Masters\\IMG_3517__PORTRAIT__social.mp4",
+      "source_metadata": {
+        "duration_s": 12.565,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "fps_value": 30.0,
+        "codec": "hevc",
+        "has_audio": true,
+        "audio_codec": "aac",
+        "pixel_format": "yuv420p10le",
+        "color_primaries": "bt2020",
+        "color_transfer": "arib-std-b67",
+        "color_space": "bt2020nc",
+        "rotation": 0.0,
+        "interlaced": 0
+      },
+      "output_metadata": {
+        "duration_s": 12.6,
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "fps_value": 30.0,
+        "codec": "h264",
+        "has_audio": true,
+        "audio_codec": "aac",
+        "pixel_format": "yuv420p",
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_space": "bt709",
+        "rotation": 0.0,
+        "interlaced": 0
+      },
+      "target": "portrait",
+      "preset": "social",
+      "focal_x": 0.5,
+      "focal_method": "centre_fallback_no_face",
+      "stabilization": false,
+      "lut": "",
+      "bytes": 27538940,
+      "sha256": "89e96e8cda20615547e288877244fb6149820e7648bc3756c049796fb61efbbd",
+      "full_decode_pass": true
+    }
+  ]
+}

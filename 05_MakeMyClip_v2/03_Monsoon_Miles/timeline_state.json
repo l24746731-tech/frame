@@ -1,0 +1,160 @@
+{
+  "rev": 22,
+  "durationSec": 67.4,
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_892bd739",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "MONSOON MILES"
+        },
+        {
+          "id": "clip_0ac2de76",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 10.5,
+          "durationSec": 8,
+          "label": "m_082ee791ac99"
+        },
+        {
+          "id": "clip_79e11efd",
+          "kind": "media",
+          "startSec": 10.5,
+          "endSec": 17.5,
+          "durationSec": 7,
+          "label": "m_046839110e68"
+        },
+        {
+          "id": "clip_d8a83463",
+          "kind": "media",
+          "startSec": 17.5,
+          "endSec": 24.5,
+          "durationSec": 7,
+          "label": "m_c40b30258a66"
+        },
+        {
+          "id": "clip_bafd051d",
+          "kind": "media",
+          "startSec": 24.5,
+          "endSec": 30.5,
+          "durationSec": 6,
+          "label": "m_927092f3444a"
+        },
+        {
+          "id": "clip_92a159a1",
+          "kind": "media",
+          "startSec": 30.5,
+          "endSec": 37.5,
+          "durationSec": 7,
+          "label": "m_db864d95e171"
+        },
+        {
+          "id": "clip_8eb6c037",
+          "kind": "media",
+          "startSec": 37.5,
+          "endSec": 44.5,
+          "durationSec": 7,
+          "label": "m_c10e92152fe7"
+        },
+        {
+          "id": "clip_ecd088e7",
+          "kind": "media",
+          "startSec": 44.5,
+          "endSec": 51.5,
+          "durationSec": 7,
+          "label": "m_be5e7664e216"
+        },
+        {
+          "id": "clip_ba47d1ad",
+          "kind": "media",
+          "startSec": 51.5,
+          "endSec": 58,
+          "durationSec": 6.5,
+          "label": "m_19bc934276db"
+        },
+        {
+          "id": "clip_fefdfae2",
+          "kind": "media",
+          "startSec": 58,
+          "endSec": 65,
+          "durationSec": 7,
+          "label": "m_901af5b4fd39"
+        },
+        {
+          "id": "clip_253ae60e",
+          "kind": "text",
+          "startSec": 65,
+          "endSec": 67.4,
+          "durationSec": 2.4,
+          "label": "TAKE THE LONG WAY"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_0ac2de76",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_79e11efd",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_892bd739",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_8eb6c037",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_92a159a1",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_ba47d1ad",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_bafd051d",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_d8a83463",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_ecd088e7",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_fefdfae2",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+[
+  {
+    "id": "01_The_Way_to_the_Clouds",
+    "ok": true,
+    "skipped": "output already exists",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\01_The_Way_to_the_Clouds.mp4"
+  },
+  {
+    "id": "02_Shillong_After_Dark",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\02_Shillong_After_Dark.mp4",
+    "duration_s": 90.08,
+    "width": 1920,
+    "height": 1080,
+    "bytes": 83067992,
+    "segments": 21,
+    "style": "dark",
+    "music": "Fallen__Asper_",
+    "dropped": [
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_2904 - Copy.MOV",
+          "start": 0.0,
+          "duration": 4.3,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 4.598333,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "30/1",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      },
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_3261.MOV",
+          "start": 0.6,
+          "duration": 3.7,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 41.065,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "246400/8213",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      }
+    ],
+    "runtime_s": 97.0
+  },
+  {
+    "id": "03_Monsoon_Miles",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\03_Monsoon_Miles.mp4",
+    "duration_s": 69.25,
+    "width": 1920,
+    "height": 1080,
+    "bytes": 83803257,
+    "segments": 15,
+    "style": "adventure",
+    "music": "Forest_Walk",
+    "dropped": [
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_3329.MOV",
+          "start": 55.0,
+          "duration": 7.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 194.428333,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "194400/6481",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      },
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_3330.MOV",
+          "start": 12.0,
+          "duration": 6.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 90.2667,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "1624800/54161",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      },
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_E3069.MOV",
+          "start": 90.0,
+          "duration": 7.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 183.433333,
+            "transfer": "bt709",
+            "primaries": "bt709",
+            "matrix": "bt709",
+            "audio": true,
+            "fps": "30/1",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      },
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_3406.MOV",
+          "start": 0.2,
+          "duration": 7.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 12.998333,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "30/1",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      },
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_3315.MOV",
+          "start": 6.5,
+          "duration": 7.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 16.7667,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "301800/10061",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      }
+    ],
+    "runtime_s": 80.2
+  },
+  {
+    "id": "04_People_Places_Memories",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\04_People_Places_Memories.mp4",
+    "duration_s": 117.21,
+    "width": 1920,
+    "height": 1080,
+    "bytes": 98565372,
+    "segments": 27,
+    "style": "warm",
+    "music": "Tears_of_Joy",
+    "dropped": [],
+    "runtime_s": 121.3
+  },
+  {
+    "id": "05_The_Quieter_Side",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\05_The_Quieter_Side.mp4",
+    "duration_s": 112.04,
+    "width": 1920,
+    "height": 1080,
+    "bytes": 99339030,
+    "segments": 24,
+    "style": "scenic",
+    "music": "Serene_View",
+    "dropped": [
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_3315.MOV",
+          "start": 7.5,
+          "duration": 7.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 16.7667,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "301800/10061",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      },
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_3432.MOV",
+          "start": 0.6,
+          "duration": 7.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 9.933333,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "30/1",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      }
+    ],
+    "runtime_s": 143.2
+  },
+  {
+    "id": "S01_Meghalaya_in_Motion",
+    "ok": true,
+    "skipped": "output already exists",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S01_Meghalaya_in_Motion.mp4"
+  },
+  {
+    "id": "S02_Shillong_After_Dark",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S02_Shillong_After_Dark.mp4",
+    "duration_s": 26.33,
+    "width": 1080,
+    "height": 1920,
+    "bytes": 28746001,
+    "segments": 8,
+    "style": "dark",
+    "music": "Cyberpunk_City",
+    "dropped": [],
+    "runtime_s": 47.6
+  },
+  {
+    "id": "S03_The_Road_to_the_Hills",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S03_The_Road_to_the_Hills.mp4",
+    "duration_s": 25.87,
+    "width": 1080,
+    "height": 1920,
+    "bytes": 49864800,
+    "segments": 7,
+    "style": "adventure",
+    "music": "Epical_Drums_01",
+    "dropped": [],
+    "runtime_s": 27.4
+  },
+  {
+    "id": "S04_Golden_Hour",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S04_Golden_Hour.mp4",
+    "duration_s": 30.4,
+    "width": 1080,
+    "height": 1920,
+    "bytes": 22780411,
+    "segments": 9,
+    "style": "scenic",
+    "music": "Valley_Sunset",
+    "dropped": [],
+    "runtime_s": 38.5
+  },
+  {
+    "id": "S05_Friends_on_the_Road",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S05_Friends_on_the_Road.mp4",
+    "duration_s": 26.9,
+    "width": 1080,
+    "height": 1920,
+    "bytes": 19287500,
+    "segments": 9,
+    "style": "warm",
+    "music": "Tears_of_Joy",
+    "dropped": [],
+    "runtime_s": 46.2
+  },
+  {
+    "id": "S06_Guwahati_City_Pulse",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S06_Guwahati_City_Pulse.mp4",
+    "duration_s": 28.63,
+    "width": 1080,
+    "height": 1920,
+    "bytes": 50130458,
+    "segments": 8,
+    "style": "social",
+    "music": "C_B_P_D",
+    "dropped": [],
+    "runtime_s": 40.0
+  },
+  {
+    "id": "S07_Monsoon_Mood",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S07_Monsoon_Mood.mp4",
+    "duration_s": 30.03,
+    "width": 1080,
+    "height": 1920,
+    "bytes": 51645010,
+    "segments": 8,
+    "style": "dreamy",
+    "music": "Forest_Mist_Whispers",
+    "dropped": [],
+    "runtime_s": 39.5
+  },
+  {
+    "id": "S08_Culture_in_Colour",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S08_Culture_in_Colour.mp4",
+    "duration_s": 26.9,
+    "width": 1080,
+    "height": 1920,
+    "bytes": 21964629,
+    "segments": 9,
+    "style": "warm",
+    "music": "Discover",
+    "dropped": [],
+    "runtime_s": 35.8
+  },
+  {
+    "id": "S09_River_Reset",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S09_River_Reset.mp4",
+    "duration_s": 28.53,
+    "width": 1080,
+    "height": 1920,
+    "bytes": 33487593,
+    "segments": 8,
+    "style": "scenic",
+    "music": "Serene_View",
+    "dropped": [],
+    "runtime_s": 35.1
+  },
+  {
+    "id": "S10_The_Journey_Home",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S10_The_Journey_Home.mp4",
+    "duration_s": 30.9,
+    "width": 1080,
+    "height": 1920,
+    "bytes": 45130540,
+    "segments": 9,
+    "style": "dreamy",
+    "music": "Feedback_Dreams",
+    "dropped": [],
+    "runtime_s": 33.4
+  },
+  {
+    "id": "S11_Memories_in_Monochrome",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S11_Memories_in_Monochrome.mp4",
+    "duration_s": 29.5,
+    "width": 1080,
+    "height": 1920,
+    "bytes": 10724162,
+    "segments": 9,
+    "style": "noir",
+    "music": "Silent_Descent",
+    "dropped": [],
+    "runtime_s": 36.0
+  },
+  {
+    "id": "S12_The_Trip_in_Frames",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Shorts_9x16\\S12_The_Trip_in_Frames.mp4",
+    "duration_s": 29.0,
+    "width": 1080,
+    "height": 1920,
+    "bytes": 16686113,
+    "segments": 14,
+    "style": "vintage",
+    "music": "Just_Keep_Walking",
+    "dropped": [],
+    "runtime_s": 40.1
+  },
+  {
+    "id": "L06_Luxury_The_Quiet_Luxury",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\L06_Luxury_The_Quiet_Luxury.mp4",
+    "duration_s": 112.04,
+    "width": 1920,
+    "height": 1080,
+    "bytes": 98133339,
+    "segments": 24,
+    "style": "luxury",
+    "music": "Serene_View",
+    "dropped": [
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_3315.MOV",
+          "start": 7.5,
+          "duration": 7.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 16.7667,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "301800/10061",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      },
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_3432.MOV",
+          "start": 0.6,
+          "duration": 7.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 9.933333,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "30/1",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      }
+    ],
+    "runtime_s": 129.5
+  },
+  {
+    "id": "L07_Documentary_Road_Journal",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\L07_Documentary_Road_Journal.mp4",
+    "duration_s": 69.25,
+    "width": 1920,
+    "height": 1080,
+    "bytes": 83216001,
+    "segments": 15,
+    "style": "documentary",
+    "music": "Forest_Walk",
+    "dropped": [
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_3329.MOV",
+          "start": 55.0,
+          "duration": 7.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 194.428333,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "194400/6481",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      },
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_3330.MOV",
+          "start": 12.0,
+          "duration": 6.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 90.2667,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "1624800/54161",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      },
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_E3069.MOV",
+          "start": 90.0,
+          "duration": 7.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 183.433333,
+            "transfer": "bt709",
+            "primaries": "bt709",
+            "matrix": "bt709",
+            "audio": true,
+            "fps": "30/1",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      },
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_3406.MOV",
+          "start": 0.2,
+          "duration": 7.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 12.998333,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "30/1",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      },
+      {
+        "segment": {
+          "kind": "video",
+          "file": "IMG_3315.MOV",
+          "start": 6.5,
+          "duration": 7.0,
+          "speed": 1.0,
+          "meta": {
+            "width": 1080,
+            "height": 1920,
+            "rotation": -90,
+            "duration": 16.7667,
+            "transfer": "arib-std-b67",
+            "primaries": "bt2020",
+            "matrix": "bt2020nc",
+            "audio": true,
+            "fps": "301800/10061",
+            "codec": "hevc"
+          }
+        },
+        "reason": "portrait video reserved for vertical/social edits"
+      }
+    ],
+    "runtime_s": 83.0
+  },
+  {
+    "id": "L08_Nostalgic_The_Days_We_Carry",
+    "ok": true,
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\L08_Nostalgic_The_Days_We_Carry.mp4",
+    "duration_s": 117.21,
+    "width": 1920,
+    "height": 1080,
+    "bytes": 105601415,
+    "segments": 27,
+    "style": "nostalgic",
+    "music": "Tears_of_Joy",
+    "dropped": [],
+    "runtime_s": 123.6
+  }
+]

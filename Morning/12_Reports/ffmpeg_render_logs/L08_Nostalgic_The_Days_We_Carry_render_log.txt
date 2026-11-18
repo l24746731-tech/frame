@@ -1,0 +1,33 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\09_Exports\FFmpeg_StudioEngine\Longform_16x9\L08_Nostalgic_The_Days_We_Carry.mp4
+Segments: 27
+Duration: 117.208s
+Style: nostalgic
+Music: Tears_of_Joy.mp3
+
+[in#27/mp3 @ 000002298fcce580] Estimating duration from bitrate, this may be inaccurate
+[hevc @ 000002299046a8c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000002299046b000] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000022990467c80] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 00000229e4bed240] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000229f6190100] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000229f6c8cf40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000229f95c3f00] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000229fd023140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000229ff5fdec0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022981ec5e40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000229847d5140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002298526f040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022989188040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002298b8ee040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022a0085d040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022a03019180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022a03bd38c0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022a0663cf80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022a09f87f80] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022a0c901040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022a0f0b1240] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022a11768dc0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022a12520240] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022a156dd240] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022a17e7c040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000022a18854b80] deprecated pixel format used, make sure you did set range correctly

@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-11-16T16:07:53",
+  "source": "C:\\davinci ai",
+  "files_requested": 1,
+  "completed": 1,
+  "failed": 0,
+  "results": [
+    {
+      "source": "C:\\davinci ai\\IMG_2835 - Copy.HEIC",
+      "output": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\workspace\\photo_exports\\20261116_160649\\0001_IMG_2835 - Copy_2x.png",
+      "source_width": 4032,
+      "source_height": 3024,
+      "output_width": 8064,
+      "output_height": 6048,
+      "scale": 2,
+      "model": "realesrgan-x4plus",
+      "status": "complete",
+      "bytes": 43221095
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "provider_test_seconds": 162.4,
+  "segment_id": "seg_0a6d7aab8d12",
+  "asset_id": "ast_448d056a0a309e32",
+  "asset_name": "0003_IMG_2828 - Copy.MOV",
+  "analysis": {
+    "description": "A city street scene with motorcyclists riding on a multi-lane road, a parked white car, and dense green trees under an overcast sky.",
+    "subjects": [
+      "motorcyclists",
+      "parked white car",
+      "person",
+      "trees",
+      "road",
+      "traffic light"
+    ],
+    "actions": [
+      "motorcyclists riding on the road",
+      "person standing near parked car"
+    ],
+    "mood": [
+      "overcast",
+      "calm"
+    ],
+    "camera_motion": "static",
+    "notable_events": [
+      "motorcyclists traveling",
+      "car parked"
+    ],
+    "story_roles": [
+      "establishing"
+    ],
+    "narrative_values": [
+      "shows urban environment with traffic flow and greenery, establishing the city setting for a travel vlog"
+    ]
+  },
+  "provenance": {
+    "provider": "openai-compatible:qwen3-vl:8b",
+    "model": "qwen3-vl:8b",
+    "model_version": null,
+    "prompt_version": "vision-v1",
+    "created_at": "2026-11-17T00:17:39.802318+00:00",
+    "analysis_color_transform": "hlg_to_rec709_tonemap",
+    "options": null,
+    "language": null
+  },
+  "semantic_annotations_total": 1,
+  "semantic_annotations_columns": [
+    "segment_id",
+    "analysis_json",
+    "provenance_json"
+  ],
+  "readback_verified": true,
+  "timestamp": "2026-11-17T05:47:39.806519+05:30",
+  "provider_config": {
+    "model": "qwen3-vl:8b",
+    "json_mode": false,
+    "think": false,
+    "response_format": null
+  }
+}

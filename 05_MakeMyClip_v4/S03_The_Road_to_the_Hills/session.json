@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "rev": 14,
+  "entries": [
+    {
+      "id": "op_9c1ad8d6",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\IMG_3406.MOV"
+      },
+      "result": {
+        "mediaId": "m_c10e92152fe7",
+        "ref": {
+          "path": "C:\\davinci ai\\IMG_3406.MOV",
+          "durationSec": 13,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:18:18.356Z"
+    },
+    {
+      "id": "op_db368fb2",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\IMG_3407.MOV"
+      },
+      "result": {
+        "mediaId": "m_be5e7664e216",
+        "ref": {
+          "path": "C:\\davinci ai\\IMG_3407.MOV",
+          "durationSec": 12.7,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:18:19.948Z"
+    },
+    {
+      "id": "op_a0859a72",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\IMG_3063.MOV"
+      },
+      "result": {
+        "mediaId": "m_046839110e68",
+        "ref": {
+          "path": "C:\\davinci ai\\IMG_3063.MOV",
+          "durationSec": 180.97,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:18:34.393Z"
+    },
+    {
+      "id": "op_f7d7a0cd",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\IMG_3329.MOV"
+      },
+      "result": {
+        "mediaId": "m_c40b30258a66",
+        "ref": {
+          "path": "C:\\davinci ai\\IMG_3329.MOV",
+          "durationSec": 194.43,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:18:58.653Z"
+    },
+    {
+      "id": "op_d93a26d9",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\IMG_E3069.MOV"
+      },
+      "result": {
+        "mediaId": "m_db864d95e171",
+        "ref": {
+          "path": "C:\\davinci ai\\IMG_E3069.MOV",
+          "durationSec": 183.43,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 44100,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:19:12.476Z"
+    },
+    {
+      "id": "op_999e5ce9",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\IMG_3315.MOV"
+      },
+      "result": {
+        "mediaId": "m_901af5b4fd39",
+        "ref": {
+          "path": "C:\\davinci ai\\IMG_3315.MOV",
+          "durationSec": 16.77,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:19:15.217Z"
+    },
+    {
+      "id": "op_01ba50b3",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3408.jpg"
+      },
+      "result": {
+        "mediaId": "m_ee0c13442eec",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3408.jpg",
+          "durationSec": 6.0,
+          "video": {
+            "codec": "mjpeg",
+            "width": 4032,
+            "height": 3024,
+            "fps": 25
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:19:16.184Z"
+    },
+    {
+      "id": "op_be6fb83e",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\IMG_3406.MOV"
+      },
+      "result": {
+        "mediaId": "m_c10e92152fe7",
+        "ref": {
+          "path": "C:\\davinci ai\\IMG_3406.MOV",
+          "durationSec": 13,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:29:47.957Z"
+    },
+    {
+      "id": "op_c4820905",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\IMG_3407.MOV"
+      },
+      "result": {
+        "mediaId": "m_be5e7664e216",
+        "ref": {
+          "path": "C:\\davinci ai\\IMG_3407.MOV",
+          "durationSec": 12.7,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:29:49.892Z"
+    },
+    {
+      "id": "op_439b9de6",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\IMG_3063.MOV"
+      },
+      "result": {
+        "mediaId": "m_046839110e68",
+        "ref": {
+          "path": "C:\\davinci ai\\IMG_3063.MOV",
+          "durationSec": 180.97,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:30:04.185Z"
+    },
+    {
+      "id": "op_ae9291c6",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\IMG_3329.MOV"
+      },
+      "result": {
+        "mediaId": "m_c40b30258a66",
+        "ref": {
+          "path": "C:\\davinci ai\\IMG_3329.MOV",
+          "durationSec": 194.43,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:30:29.430Z"
+    },
+    {
+      "id": "op_48feda32",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\IMG_E3069.MOV"
+      },
+      "result": {
+        "mediaId": "m_db864d95e171",
+        "ref": {
+          "path": "C:\\davinci ai\\IMG_E3069.MOV",
+          "durationSec": 183.43,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 44100,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:30:43.778Z"
+    },
+    {
+      "id": "op_9ab06d90",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\IMG_3315.MOV"
+      },
+      "result": {
+        "mediaId": "m_901af5b4fd39",
+        "ref": {
+          "path": "C:\\davinci ai\\IMG_3315.MOV",
+          "durationSec": 16.77,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:30:46.844Z"
+    },
+    {
+      "id": "op_47be7148",
+      "timestamp": "2026-11-15T17:30:47.805Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3408.jpg"
+      },
+      "result": {
+        "mediaId": "m_ee0c13442eec",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\photo_thumbs\\IMG_3408.jpg",
+          "durationSec": 6.0,
+          "video": {
+            "codec": "mjpeg",
+            "width": 4032,
+            "height": 3024,
+            "fps": 25
+          },
+          "audio": null
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scenes": [
+    {
+      "scene_id": "showcase_1",
+      "source": "C:\\davinci ai\\VID_20260824_235223085.mp4",
+      "start_s": 5.6,
+      "end_s": 8.6,
+      "keyframe": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\AI_Scene_Analysis\\keyframes\\source_scene_01.jpg",
+      "vision_status": "not_analyzed"
+    },
+    {
+      "scene_id": "showcase_2",
+      "source": "C:\\davinci ai\\VID_20260825_170045871.mp4",
+      "start_s": 2.6,
+      "end_s": 5.6,
+      "keyframe": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\AI_Scene_Analysis\\keyframes\\source_scene_02.jpg",
+      "vision_status": "not_analyzed"
+    },
+    {
+      "scene_id": "showcase_3",
+      "source": "C:\\davinci ai\\IMG_3406.MOV",
+      "start_s": 2.2,
+      "end_s": 5.2,
+      "keyframe": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\AI_Scene_Analysis\\keyframes\\source_scene_03.jpg",
+      "vision_status": "not_analyzed"
+    },
+    {
+      "scene_id": "showcase_4",
+      "source": "C:\\davinci ai\\IMG_3407.MOV",
+      "start_s": 2.2,
+      "end_s": 5.2,
+      "keyframe": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\14_Studio_Showcase\\AI_Scene_Analysis\\keyframes\\source_scene_04.jpg",
+      "vision_status": "not_analyzed"
+    }
+  ],
+  "scope": "Four representative source frames only; pilot, not full library annotation."
+}

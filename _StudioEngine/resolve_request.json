@@ -1,0 +1,11 @@
+﻿{
+    "params":  {
+                   "include":  [
+                                   "project",
+                                   "timeline",
+                                   "media_pool"
+                               ],
+                   "item_limit":  100
+               },
+    "action":  "snapshot"
+}

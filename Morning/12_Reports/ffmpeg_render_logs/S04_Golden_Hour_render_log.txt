@@ -1,0 +1,14 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\09_Exports\FFmpeg_StudioEngine\Shorts_9x16\S04_Golden_Hour.mp4
+Segments: 9
+Duration: 30.400s
+Style: scenic
+Music: Valley_Sunset.mp3
+
+[in#9/mp3 @ 000002968b9c2080] Estimating duration from bitrate, this may be inaccurate
+[swscaler @ 0000029696571300] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000296af270480] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000296b19abfc0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000296b4429040] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000296b6822140] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000296b8c59180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 00000296b99360c0] deprecated pixel format used, make sure you did set range correctly

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "frame-studio": {
+      "command": "C:\\Users\\AMITH REDDY YANALA\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "args": [
+        "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\studio_mcp_server.py"
+      ],
+      "type": "stdio"
+    }
+  }
+}

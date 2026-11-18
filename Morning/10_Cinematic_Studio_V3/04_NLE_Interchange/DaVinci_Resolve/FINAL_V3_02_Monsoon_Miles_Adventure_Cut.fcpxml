@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<fcpxml version="1.10">
+  <resources>
+    <format id="r1" name="FFVideoFormat1920x1080p24" frameDuration="1/24s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)" />
+    <asset id="r2" name="V3_Title_Monsoon_Miles.mp4" start="0s" duration="3.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/Morning/10_Cinematic_Studio_V3/02_VFX_Assets/Blender_Title_Sequences/V3_Title_Monsoon_Miles.mp4" />
+    </asset>
+    <asset id="r3" name="IMG_3045.MOV" start="0s" duration="297.170000s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3045.MOV" />
+    </asset>
+    <asset id="r4" name="IMG_3063.MOV" start="0s" duration="180.970000s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3063.MOV" />
+    </asset>
+    <asset id="r5" name="IMG_3329.MOV" start="0s" duration="194.428333s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3329.MOV" />
+    </asset>
+    <asset id="r6" name="IMG_3330.MOV" start="0s" duration="90.266700s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3330.MOV" />
+    </asset>
+    <asset id="r7" name="IMG_E3069.MOV" start="0s" duration="183.433333s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_E3069.MOV" />
+    </asset>
+    <asset id="r8" name="V3_Road_Reveal_RIFE_2xSlowMotion.mp4" start="0s" duration="7.966667s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/Morning/05_VFX_and_Generative/Frame_Generated/V3_Road_Reveal_RIFE_2xSlowMotion.mp4" />
+    </asset>
+    <asset id="r9" name="IMG_3406.MOV" start="0s" duration="12.998333s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3406.MOV" />
+    </asset>
+    <asset id="r10" name="IMG_3409.MOV" start="0s" duration="15.103333s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3409.MOV" />
+    </asset>
+    <asset id="r11" name="IMG_3315.MOV" start="0s" duration="16.766700s" hasVideo="1" format="r1" hasAudio="1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3315.MOV" />
+    </asset>
+    <asset id="r12" name="IMG_2985.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_2985.jpg" />
+    </asset>
+    <asset id="r13" name="IMG_2986.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_2986.jpg" />
+    </asset>
+    <asset id="r14" name="IMG_2987.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_2987.jpg" />
+    </asset>
+    <asset id="r15" name="IMG_3332.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3332.jpg" />
+    </asset>
+    <asset id="r16" name="IMG_3408.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3408.jpg" />
+    </asset>
+    <asset id="r17" name="IMG_3414.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3414.jpg" />
+    </asset>
+    <asset id="r18" name="IMG_3421.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3421.jpg" />
+    </asset>
+    <asset id="r19" name="IMG_3485.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3485.jpg" />
+    </asset>
+    <asset id="r20" name="IMG_3508.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3508.jpg" />
+    </asset>
+    <asset id="r21" name="IMG_3509.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3509.jpg" />
+    </asset>
+    <asset id="r22" name="IMG_3511.jpg" start="0s" duration="10.000000s" hasVideo="1" format="r1" hasAudio="0">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/01_Analysis/photo_thumbs/IMG_3511.jpg" />
+    </asset>
+  </resources>
+  <library>
+    <event name="FINAL_V3_02_Monsoon_Miles_Adventure_Cut">
+      <project name="MONSOON MILES">
+        <sequence format="r1" duration="92.200000s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+          <spine>
+            <asset-clip name="V3_Title_Monsoon_Miles.mp4" ref="r2" offset="0.000000s" start="0.000000s" duration="3.000000s" />
+            <asset-clip name="IMG_3045.MOV" ref="r3" offset="3.000000s" start="86.000000s" duration="7.200000s" />
+            <asset-clip name="IMG_3063.MOV" ref="r4" offset="10.200000s" start="48.000000s" duration="6.200000s" />
+            <asset-clip name="IMG_3329.MOV" ref="r5" offset="16.400000s" start="55.000000s" duration="6.000000s" />
+            <asset-clip name="IMG_3330.MOV" ref="r6" offset="22.400000s" start="12.000000s" duration="5.200000s" />
+            <asset-clip name="IMG_E3069.MOV" ref="r7" offset="27.600000s" start="90.000000s" duration="6.000000s" />
+            <asset-clip name="V3_Road_Reveal_RIFE_2xSlowMotion.mp4" ref="r8" offset="33.600000s" start="0.000000s" duration="7.700000s" />
+            <asset-clip name="IMG_3406.MOV" ref="r9" offset="41.300000s" start="0.200000s" duration="6.000000s" />
+            <asset-clip name="IMG_3409.MOV" ref="r10" offset="47.300000s" start="2.000000s" duration="5.600000s" />
+            <asset-clip name="IMG_3315.MOV" ref="r11" offset="52.900000s" start="6.500000s" duration="5.600000s" />
+            <asset-clip name="IMG_2985.jpg" ref="r12" offset="58.500000s" start="0.000000s" duration="3.100000s" />
+            <asset-clip name="IMG_2986.jpg" ref="r13" offset="61.600000s" start="0.000000s" duration="3.100000s" />
+            <asset-clip name="IMG_2987.jpg" ref="r14" offset="64.700000s" start="0.000000s" duration="3.100000s" />
+            <asset-clip name="IMG_3332.jpg" ref="r15" offset="67.800000s" start="0.000000s" duration="3.000000s" />
+            <asset-clip name="IMG_3408.jpg" ref="r16" offset="70.800000s" start="0.000000s" duration="3.200000s" />
+            <asset-clip name="IMG_3414.jpg" ref="r17" offset="74.000000s" start="0.000000s" duration="3.000000s" />
+            <asset-clip name="IMG_3421.jpg" ref="r18" offset="77.000000s" start="0.000000s" duration="3.000000s" />
+            <asset-clip name="IMG_3485.jpg" ref="r19" offset="80.000000s" start="0.000000s" duration="3.200000s" />
+            <asset-clip name="IMG_3508.jpg" ref="r20" offset="83.200000s" start="0.000000s" duration="3.000000s" />
+            <asset-clip name="IMG_3509.jpg" ref="r21" offset="86.200000s" start="0.000000s" duration="3.000000s" />
+            <asset-clip name="IMG_3511.jpg" ref="r22" offset="89.200000s" start="0.000000s" duration="3.000000s" />
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

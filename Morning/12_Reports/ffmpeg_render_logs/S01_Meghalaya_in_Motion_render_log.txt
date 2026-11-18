@@ -1,0 +1,13 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\09_Exports\FFmpeg_StudioEngine\Shorts_9x16\S01_Meghalaya_in_Motion.mp4
+Segments: 8
+Duration: 27.533s
+Style: social
+Music: The_Duel.mp3
+
+[hevc @ 0000024cdba8d280] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000024cdba8aa00] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 0000024cdba8ad80] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 0000024cefea4b40] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000024ceff9d480] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000024cfe571180] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 0000024c80beb140] deprecated pixel format used, make sure you did set range correctly

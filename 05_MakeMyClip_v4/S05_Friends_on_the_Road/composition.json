@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "rev": 44,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "text",
+          "id": "clip_04b7830f",
+          "startSec": 0,
+          "effects": [],
+          "text": "FRIENDS ON THE ROAD",
+          "durationSec": 2.5,
+          "style": {
+            "fontSize": 58,
+            "color": "#ffffff",
+            "background": "#0b1119",
+            "anchor": "center"
+          }
+        },
+        {
+          "kind": "media",
+          "id": "clip_5a277b46",
+          "startSec": 2.5,
+          "effects": [],
+          "mediaId": "m_9b819ff45a24",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_38c64697",
+          "startSec": 5.5,
+          "effects": [],
+          "mediaId": "m_305d8fc7fb13",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_ef582f57",
+          "startSec": 8.5,
+          "effects": [],
+          "mediaId": "m_4f3e79af468e",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_a09a7495",
+          "startSec": 11.5,
+          "effects": [],
+          "mediaId": "m_2693efd1a76d",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_2a953fc0",
+          "startSec": 14.5,
+          "effects": [],
+          "mediaId": "m_58485fe65d1a",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_94a22623",
+          "startSec": 17.5,
+          "effects": [],
+          "mediaId": "m_6a8a5dbb8db4",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_54935add",
+          "startSec": 20.5,
+          "effects": [],
+          "mediaId": "m_a9ff0efcc57c",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_8bf682e6",
+          "startSec": 23.5,
+          "effects": [],
+          "mediaId": "m_19bc934276db",
+          "sourceInSec": 2,
+          "sourceOutSec": 6
+        },
+        {
+          "kind": "media",
+          "id": "clip_7238e40f",
+          "startSec": 27.5,
+          "effects": [],
+          "mediaId": "m_f6667e64ff56",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "text",
+          "id": "clip_682f5965",
+          "startSec": 30.5,
+          "effects": [],
+          "text": "GOOD PEOPLE / GOOD PLACES",
+          "durationSec": 2.4,
+          "style": {
+            "fontSize": 30,
+            "color": "#ffffff",
+            "background": "#0b1119",
+            "anchor": "center"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_04b7830f",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_2a953fc0",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_38c64697",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_54935add",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_5a277b46",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_7238e40f",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_8bf682e6",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_94a22623",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_a09a7495",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_ef582f57",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ],
+      "muted": false
+    }
+  ]
+}

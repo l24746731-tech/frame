@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "rev": 2,
+  "entries": [
+    {
+      "id": "op_3932369c",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\VID_20260825_170045871.mp4"
+      },
+      "result": {
+        "mediaId": "m_ecb0bc0d42a1",
+        "ref": {
+          "path": "C:\\davinci ai\\VID_20260825_170045871.mp4",
+          "durationSec": 27.21,
+          "video": {
+            "codec": "h264",
+            "width": 3840,
+            "height": 2160,
+            "fps": 29.88
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T16:23:24.777Z"
+    },
+    {
+      "id": "op_7ac54b80",
+      "timestamp": "2026-11-15T16:23:25.592Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\02_Audio\\Vastness.mp3"
+      },
+      "result": {
+        "mediaId": "m_4140dffb16b1",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\02_Audio\\Vastness.mp3",
+          "durationSec": 229.85,
+          "video": null,
+          "audio": {
+            "codec": "mp3",
+            "sampleRate": 44100,
+            "channels": "stereo"
+          }
+        }
+      }
+    }
+  ]
+}

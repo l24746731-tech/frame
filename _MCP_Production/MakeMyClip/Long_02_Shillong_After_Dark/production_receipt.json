@@ -1,0 +1,393 @@
+{
+  "id": "02_Shillong_After_Dark",
+  "workspace": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark",
+  "links": 23,
+  "missing": [],
+  "segments_requested": 23,
+  "segments_added": 23,
+  "durationSec": 102.45,
+  "formats": {
+    "fcpxml": {
+      "exported": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\02_Shillong_After_Dark.fcpxml",
+      "format": "fcpxml",
+      "files": [
+        "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\02_Shillong_After_Dark.fcpxml"
+      ],
+      "durationSec": 96.04166666666667,
+      "notes": [
+        "Text background boxes aren't carried: Basic Title has no box, so captions and titles show without theirs. Add one in the editor."
+      ],
+      "exists": true,
+      "bytes": 15360
+    },
+    "xmeml": {
+      "exported": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\02_Shillong_After_Dark.xml",
+      "format": "xmeml",
+      "files": [
+        "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\02_Shillong_After_Dark.xml",
+        "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_02_Shillong_After_Dark\\02_Shillong_After_Dark.srt"
+      ],
+      "durationSec": 96.04166666666667,
+      "notes": [
+        "A transition between a clip with sound and one without isn't carried on that track.",
+        "Text is written as SRT captions next to the XML (words and timing only — not color, size, position or background). Import the .srt into the editor and put it on a caption or subtitle track."
+      ],
+      "exists": true,
+      "bytes": 53541
+    }
+  },
+  "edit_response": {
+    "applied": 49,
+    "document": {
+      "rev": 6,
+      "durationSec": 102.45,
+      "canvas": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      "tracks": [
+        {
+          "id": "v0",
+          "kind": "video",
+          "clips": [
+            {
+              "id": "clip_001",
+              "kind": "media",
+              "startSec": 0,
+              "endSec": 5.6
+            },
+            {
+              "id": "clip_002",
+              "kind": "media",
+              "startSec": 5.6,
+              "endSec": 9.899999999999999
+            },
+            {
+              "id": "clip_003",
+              "kind": "media",
+              "startSec": 9.9,
+              "endSec": 12.15
+            },
+            {
+              "id": "clip_004",
+              "kind": "media",
+              "startSec": 12.15,
+              "endSec": 17.95
+            },
+            {
+              "id": "clip_005",
+              "kind": "media",
+              "startSec": 17.95,
+              "endSec": 25.15
+            },
+            {
+              "id": "clip_006",
+              "kind": "media",
+              "startSec": 25.15,
+              "endSec": 28.849999999999998
+            },
+            {
+              "id": "clip_007",
+              "kind": "media",
+              "startSec": 28.85,
+              "endSec": 38.35
+            },
+            {
+              "id": "clip_008",
+              "kind": "media",
+              "startSec": 38.35,
+              "endSec": 45.75
+            },
+            {
+              "id": "clip_009",
+              "kind": "media",
+              "startSec": 45.75,
+              "endSec": 49.55
+            },
+            {
+              "id": "clip_010",
+              "kind": "media",
+              "startSec": 49.55,
+              "endSec": 53.349999999999994
+            },
+            {
+              "id": "clip_011",
+              "kind": "media",
+              "startSec": 53.35,
+              "endSec": 57.15
+            },
+            {
+              "id": "clip_012",
+              "kind": "media",
+              "startSec": 57.15,
+              "endSec": 60.65
+            },
+            {
+              "id": "clip_013",
+              "kind": "media",
+              "startSec": 60.65,
+              "endSec": 64.45
+            },
+            {
+              "id": "clip_014",
+              "kind": "media",
+              "startSec": 64.45,
+              "endSec": 68.25
+            },
+            {
+              "id": "clip_015",
+              "kind": "media",
+              "startSec": 68.25,
+              "endSec": 72.05
+            },
+            {
+              "id": "clip_016",
+              "kind": "media",
+              "startSec": 72.05,
+              "endSec": 75.85
+            },
+            {
+              "id": "clip_017",
+              "kind": "media",
+              "startSec": 75.85,
+              "endSec": 79.64999999999999
+            },
+            {
+              "id": "clip_018",
+              "kind": "media",
+              "startSec": 79.65,
+              "endSec": 83.45
+            },
+            {
+              "id": "clip_019",
+              "kind": "media",
+              "startSec": 83.45,
+              "endSec": 87.25
+            },
+            {
+              "id": "clip_020",
+              "kind": "media",
+              "startSec": 87.25,
+              "endSec": 91.05
+            },
+            {
+              "id": "clip_021",
+              "kind": "media",
+              "startSec": 91.05,
+              "endSec": 94.85
+            },
+            {
+              "id": "clip_022",
+              "kind": "media",
+              "startSec": 94.85,
+              "endSec": 98.64999999999999
+            },
+            {
+              "id": "clip_023",
+              "kind": "media",
+              "startSec": 98.65,
+              "endSec": 102.45
+            }
+          ]
+        },
+        {
+          "id": "t1",
+          "kind": "video",
+          "clips": [
+            {
+              "id": "opening_title",
+              "kind": "text",
+              "startSec": 0.6,
+              "endSec": 3.8000000000000003
+            },
+            {
+              "id": "closing_tagline",
+              "kind": "text",
+              "startSec": 99.64999999999996,
+              "endSec": 102.04999999999997
+            }
+          ]
+        }
+      ],
+      "exportable": true,
+      "blockers": []
+    }
+  },
+  "state": {
+    "rev": 6,
+    "durationSec": 102.45,
+    "canvas": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 24
+    },
+    "tracks": [
+      {
+        "id": "v0",
+        "kind": "video",
+        "clips": [
+          {
+            "id": "clip_001",
+            "kind": "media",
+            "startSec": 0,
+            "endSec": 5.6
+          },
+          {
+            "id": "clip_002",
+            "kind": "media",
+            "startSec": 5.6,
+            "endSec": 9.899999999999999
+          },
+          {
+            "id": "clip_003",
+            "kind": "media",
+            "startSec": 9.9,
+            "endSec": 12.15
+          },
+          {
+            "id": "clip_004",
+            "kind": "media",
+            "startSec": 12.15,
+            "endSec": 17.95
+          },
+          {
+            "id": "clip_005",
+            "kind": "media",
+            "startSec": 17.95,
+            "endSec": 25.15
+          },
+          {
+            "id": "clip_006",
+            "kind": "media",
+            "startSec": 25.15,
+            "endSec": 28.849999999999998
+          },
+          {
+            "id": "clip_007",
+            "kind": "media",
+            "startSec": 28.85,
+            "endSec": 38.35
+          },
+          {
+            "id": "clip_008",
+            "kind": "media",
+            "startSec": 38.35,
+            "endSec": 45.75
+          },
+          {
+            "id": "clip_009",
+            "kind": "media",
+            "startSec": 45.75,
+            "endSec": 49.55
+          },
+          {
+            "id": "clip_010",
+            "kind": "media",
+            "startSec": 49.55,
+            "endSec": 53.349999999999994
+          },
+          {
+            "id": "clip_011",
+            "kind": "media",
+            "startSec": 53.35,
+            "endSec": 57.15
+          },
+          {
+            "id": "clip_012",
+            "kind": "media",
+            "startSec": 57.15,
+            "endSec": 60.65
+          },
+          {
+            "id": "clip_013",
+            "kind": "media",
+            "startSec": 60.65,
+            "endSec": 64.45
+          },
+          {
+            "id": "clip_014",
+            "kind": "media",
+            "startSec": 64.45,
+            "endSec": 68.25
+          },
+          {
+            "id": "clip_015",
+            "kind": "media",
+            "startSec": 68.25,
+            "endSec": 72.05
+          },
+          {
+            "id": "clip_016",
+            "kind": "media",
+            "startSec": 72.05,
+            "endSec": 75.85
+          },
+          {
+            "id": "clip_017",
+            "kind": "media",
+            "startSec": 75.85,
+            "endSec": 79.64999999999999
+          },
+          {
+            "id": "clip_018",
+            "kind": "media",
+            "startSec": 79.65,
+            "endSec": 83.45
+          },
+          {
+            "id": "clip_019",
+            "kind": "media",
+            "startSec": 83.45,
+            "endSec": 87.25
+          },
+          {
+            "id": "clip_020",
+            "kind": "media",
+            "startSec": 87.25,
+            "endSec": 91.05
+          },
+          {
+            "id": "clip_021",
+            "kind": "media",
+            "startSec": 91.05,
+            "endSec": 94.85
+          },
+          {
+            "id": "clip_022",
+            "kind": "media",
+            "startSec": 94.85,
+            "endSec": 98.64999999999999
+          },
+          {
+            "id": "clip_023",
+            "kind": "media",
+            "startSec": 98.65,
+            "endSec": 102.45
+          }
+        ]
+      },
+      {
+        "id": "t1",
+        "kind": "video",
+        "clips": [
+          {
+            "id": "opening_title",
+            "kind": "text",
+            "startSec": 0.6,
+            "endSec": 3.8000000000000003
+          },
+          {
+            "id": "closing_tagline",
+            "kind": "text",
+            "startSec": 99.64999999999996,
+            "endSec": 102.04999999999997
+          }
+        ]
+      }
+    ],
+    "exportable": true,
+    "blockers": []
+  },
+  "ok": true
+}

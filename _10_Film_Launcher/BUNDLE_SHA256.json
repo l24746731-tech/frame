@@ -1,0 +1,38 @@
+{
+  "CHECK_PREREQUISITES.ps1": {
+    "bytes": 4325,
+    "sha256": "3db0e875587902bc8ea493f243c23b4cf7f90a51d0b254102388bfe6269cea39"
+  },
+  "FRAME_STUDIO_10_FILMS_5_SHORTS.py": {
+    "bytes": 89418,
+    "sha256": "d8844c6d95718ac8a395e6235ccb79492d19a1135b9645cad687469653b22453"
+  },
+  "INTEGRATION_STATUS.txt": {
+    "bytes": 2550,
+    "sha256": "0a67ed25f2a80a595b4dd04eb9a2e066685501591a71867f531ccfb8e1f6eef1"
+  },
+  "PRODUCTION_PLAN.json": {
+    "bytes": 2823,
+    "sha256": "5693e241ff07ef2502219be957242e25c9317b7e6760a707791c564357497512"
+  },
+  "README.md": {
+    "bytes": 9451,
+    "sha256": "6fc2eeb96da40295b74214545d6587456188d121be98a3f553a5987f8a1b3ff3"
+  },
+  "RUN_FRAME_STUDIO_10_FILMS_5_SHORTS.ps1": {
+    "bytes": 1670,
+    "sha256": "471b447db65e0741e20bbeeacedf1c0979bc4078af12f77f0fc2cbe2ad4fd38a"
+  },
+  "START_FRAME_STUDIO_10_FILMS.bat": {
+    "bytes": 281,
+    "sha256": "dd5b73fdfb31b5548ecefe1ea966d41bd63770de06e02c442f0c75bc8455a6ad"
+  },
+  "START_MORNING_FAST.bat": {
+    "bytes": 620,
+    "sha256": "f5d14b9771d166445d26b5e2390deee53ec1d013f6c4d78da30594c7e93d4a35"
+  },
+  "STATIC_TESTS.py": {
+    "bytes": 1774,
+    "sha256": "86d29e6a189a9e2da8f9bafbeb2771599effc56f3e248aaa0b554e954d70bc15"
+  }
+}

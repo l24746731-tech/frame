@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "rev": 9,
+  "entries": [
+    {
+      "id": "op_b841d240",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_2848 - Copy.mp4"
+      },
+      "result": {
+        "mediaId": "m_d9e626358a73",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_2848 - Copy.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:47:32.304Z"
+    },
+    {
+      "id": "op_047e3dbe",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_2928.mp4"
+      },
+      "result": {
+        "mediaId": "m_2ee1fcdd30eb",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_2928.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:47:32.507Z"
+    },
+    {
+      "id": "op_2186923f",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_2945.mp4"
+      },
+      "result": {
+        "mediaId": "m_2315d16491e2",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_2945.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:47:32.708Z"
+    },
+    {
+      "id": "op_fa5ce60f",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_3108.mp4"
+      },
+      "result": {
+        "mediaId": "m_f6948e638c9c",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_3108.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:47:32.917Z"
+    },
+    {
+      "id": "op_1a1a7434",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_3120.mp4"
+      },
+      "result": {
+        "mediaId": "m_b38c219dd074",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_3120.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:47:33.128Z"
+    },
+    {
+      "id": "op_ea954791",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_3132.mp4"
+      },
+      "result": {
+        "mediaId": "m_a9ccfbab1179",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_3132.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:47:33.340Z"
+    },
+    {
+      "id": "op_bef1bbc9",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_3182.mp4"
+      },
+      "result": {
+        "mediaId": "m_e036d87df0ed",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_3182.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:47:33.542Z"
+    },
+    {
+      "id": "op_83553cca",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\videos\\IMG_3409.MOV"
+      },
+      "result": {
+        "mediaId": "m_3c8bd2a20c7b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\videos\\IMG_3409.MOV",
+          "durationSec": 15.1,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 29.99
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:47:34.389Z"
+    },
+    {
+      "id": "op_a4770f59",
+      "timestamp": "2026-11-15T17:47:34.597Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_3542.mp4"
+      },
+      "result": {
+        "mediaId": "m_490daa4835a8",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S05_Friends_on_the_Road\\imports\\photos_portrait\\IMG_3542.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1080,
+            "height": 1920,
+            "fps": 30
+          },
+          "audio": null
+        }
+      }
+    }
+  ]
+}

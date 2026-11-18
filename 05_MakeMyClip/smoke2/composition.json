@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "rev": 4,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "background": "#080d12",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "text",
+          "id": "clip_850ef078",
+          "startSec": 0,
+          "effects": [],
+          "text": "GUWAHATI AFTER DARK",
+          "durationSec": 2.5,
+          "style": {
+            "fontSize": 58,
+            "color": "#ffffff",
+            "background": "#0a1018",
+            "anchor": "center"
+          }
+        },
+        {
+          "kind": "media",
+          "id": "clip_cee619fb",
+          "startSec": 2.5,
+          "effects": [],
+          "mediaId": "m_15091afd7bf3",
+          "sourceInSec": 0,
+          "sourceOutSec": 5.8
+        },
+        {
+          "kind": "media",
+          "id": "clip_bd22887d",
+          "startSec": 8.3,
+          "effects": [],
+          "mediaId": "m_3eacabfd326b",
+          "sourceInSec": 0,
+          "sourceOutSec": 4.2
+        }
+      ],
+      "transitions": [],
+      "muted": false
+    }
+  ]
+}

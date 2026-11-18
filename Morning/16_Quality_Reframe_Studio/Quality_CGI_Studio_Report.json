@@ -1,0 +1,197 @@
+{
+  "created_at": "2026-11-17T10:33:44+05:30",
+  "deliverables_root": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio",
+  "original_media_modified": false,
+  "pipeline": {
+    "script": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\quality_pipeline.py",
+    "dashboard_api": "/api/quality-render",
+    "dashboard_controls": "Footage Quality & Smart Reframing",
+    "capabilities": [
+      "two-way 16:9 / 9:16 reframing",
+      "portrait-in-landscape blurred side-fill preserving full upright frame",
+      "landscape-to-portrait crop with optional YuNet face-centre hint",
+      "HLG/PQ BT.2020 to BT.709 tone-map",
+      "conservative hqdn3d temporal denoise",
+      "preset colour treatments",
+      "optional deshake",
+      "audio loudness normalization",
+      "CFR H.264/AAC delivery",
+      "full FFmpeg decode and BT.709 metadata checks"
+    ]
+  },
+  "face_detector": {
+    "name": "OpenCV Zoo YuNet 2023mar",
+    "model_file": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\models\\face_detection_yunet_2023mar.onnx",
+    "model_bytes": 232589,
+    "purpose": "face bounding-box positioning for portrait crop only; no identity recognition"
+  },
+  "cgi": {
+    "blend_file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\CGI\\FRAME_Studio_CGI_Ident.blend",
+    "video_file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\CGI\\FRAME_STUDIO_CGI_IDENT.mp4",
+    "metadata": {
+      "duration_s": 5.0,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24/1",
+      "codec": "h264",
+      "audio_codec": "aac",
+      "has_audio": true,
+      "pixel_format": "yuv420p",
+      "color_primaries": "bt709",
+      "color_transfer": "iec61966-2-1",
+      "color_space": "bt709"
+    },
+    "renderer": "Blender 5.2.4 LTS Eevee",
+    "description": "Procedural 3D wireframe globe, orbiting rings and signal nodes, extruded type, animated motion graphics, emissive materials and synthesized drone sting"
+  },
+  "video2x": {
+    "installed": true,
+    "version": "6.4.0",
+    "status": "optional, not enabled for live-action by default",
+    "reason": "RealESRGAN tests on motion-blurred live-action produced unreliable/artificial texture or were too slow. The anime-specific model is not suitable for natural footage."
+  },
+  "unresolved_or_not_claimed": [
+    "Wan 2.2 video generation not validated end-to-end.",
+    "SDXL image-generation checkpoint remains below readiness check.",
+    "DaVinci Resolve MCP is installed locally but not registered in CoWork OS; no supported CoWork config target was found in the installed connector documentation.",
+    "Resolve has not been opened or modified in this run; native project timelines and Fusion compositions have not been created here.",
+    "The YuNet pilot did not find a confident face in the tested city night shot and correctly fell back to centred crop.",
+    "Full unattended quality assessment and human calibrated-display/audio playback review remain outstanding.",
+    "No custom model training was performed; the available footage set is too small and no paired clean/ degraded training corpus was available."
+  ],
+  "masters": [
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\Masters\\IMG_3406_LANDSCAPE_CINEMATIC.mp4",
+      "source_pilot": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\Pilot_Portrait\\Masters\\IMG_3406__LANDSCAPE__cinematic_20261117_102340.mp4",
+      "description": "landscape / blurred side-fill / cinematic HLG tone-map",
+      "metadata": {
+        "duration_s": 13.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "pixel_format": "yuv420p",
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_space": "bt709"
+      },
+      "bytes": 25798842,
+      "sha256": "bc09cc6e30aaaa9cbba5610fe309caccc53a06ac6c37a9074878049dc8c62a50",
+      "full_decode_pass": true
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\Masters\\IMG_3406_PORTRAIT_CINEMATIC.mp4",
+      "source_pilot": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\Pilot_Portrait\\Masters\\IMG_3406__PORTRAIT__cinematic.mp4",
+      "description": "portrait 9:16 / cinematic HLG tone-map",
+      "metadata": {
+        "duration_s": 13.0,
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "pixel_format": "yuv420p",
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_space": "bt709"
+      },
+      "bytes": 46301779,
+      "sha256": "6586d9f89a30b196816b512248d0700ac61a6cd60bc0c1049de0ea0cffd38273",
+      "full_decode_pass": true
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\Masters\\IMG_3407_LANDSCAPE_NATURAL.mp4",
+      "source_pilot": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\Pilot_Landscape2\\Masters\\IMG_3407__LANDSCAPE__natural.mp4",
+      "description": "landscape 16:9 / natural HLG tone-map",
+      "metadata": {
+        "duration_s": 12.7,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "pixel_format": "yuv420p",
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_space": "bt709"
+      },
+      "bytes": 60396295,
+      "sha256": "58af5f7758e05e8578973931431d542b424b78d22d0642dc6c1480ca4c8cba32",
+      "full_decode_pass": true
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\Masters\\IMG_3407_PORTRAIT_NATURAL.mp4",
+      "source_pilot": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\Pilot_Landscape2\\Masters\\IMG_3407__PORTRAIT__natural.mp4",
+      "description": "portrait 9:16 / natural tone-map",
+      "metadata": {
+        "duration_s": 12.7,
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "pixel_format": "yuv420p",
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_space": "bt709"
+      },
+      "bytes": 30193037,
+      "sha256": "85624b3552388bb37275c3a7c3744d5590382dabebb9e0858be9b72de93a40e1",
+      "full_decode_pass": true
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\Masters\\IMG_3517_PORTRAIT_SOCIAL.mp4",
+      "source_pilot": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\Pilot_YuNet\\Masters\\IMG_3517__PORTRAIT__social.mp4",
+      "description": "portrait 9:16 / social grade / conservative framing",
+      "metadata": {
+        "duration_s": 12.6,
+        "width": 1080,
+        "height": 1920,
+        "fps": "30/1",
+        "codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "pixel_format": "yuv420p",
+        "color_primaries": "bt709",
+        "color_transfer": "bt709",
+        "color_space": "bt709"
+      },
+      "bytes": 27538940,
+      "sha256": "89e96e8cda20615547e288877244fb6149820e7648bc3756c049796fb61efbbd",
+      "full_decode_pass": true
+    },
+    {
+      "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\CGI\\FRAME_STUDIO_CGI_IDENT.mp4",
+      "description": "Original Blender 5.2.4 LTS procedural 3D studio ident (wireframe globe, orbit rings, motion graphics, extruded title, synthesized audio).",
+      "metadata": {
+        "duration_s": 5.0,
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "codec": "h264",
+        "audio_codec": "aac",
+        "has_audio": true,
+        "pixel_format": "yuv420p",
+        "color_primaries": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_space": "bt709"
+      },
+      "bytes": 10867134,
+      "sha256": "bbe806fd8d26b1c53eee05a5618a8d44ee637e1f829c7abf4becdeb587bccc7d",
+      "full_decode_pass": true
+    }
+  ],
+  "review_contact_sheet": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\Quality_CGI_Review_Contact_Sheet.jpg",
+  "package": {
+    "file": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\16_Quality_Reframe_Studio\\FRAME_Studio_Quality_CGI_Upgrade.zip",
+    "bytes": 201891925,
+    "sha256": "8b28910afbbdedca443b4d1c61a6acea76a189cc4d8820db0de6694daaa7efd6",
+    "entries": 14,
+    "crc_test": "PASS"
+  }
+}

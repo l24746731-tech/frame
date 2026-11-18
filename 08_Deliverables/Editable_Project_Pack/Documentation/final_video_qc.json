@@ -1,0 +1,172 @@
+﻿[
+    {
+        "name":  "01_The_Way_to_the_Clouds.mp4",
+        "duration":  91.08,
+        "width":  1920,
+        "height":  1080,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  116775086,
+        "ok":  true
+    },
+    {
+        "name":  "02_Shillong_After_Dark.mp4",
+        "duration":  102.17,
+        "width":  1920,
+        "height":  1080,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  100679124,
+        "ok":  true
+    },
+    {
+        "name":  "03_Monsoon_Miles.mp4",
+        "duration":  100.25,
+        "width":  1920,
+        "height":  1080,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  131983398,
+        "ok":  true
+    },
+    {
+        "name":  "04_People_Places_Memories.mp4",
+        "duration":  112,
+        "width":  1920,
+        "height":  1080,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  91156807,
+        "ok":  true
+    },
+    {
+        "name":  "05_The_Quieter_Side.mp4",
+        "duration":  118.12,
+        "width":  1920,
+        "height":  1080,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  118941757,
+        "ok":  true
+    },
+    {
+        "name":  "S01_Meghalaya_in_Motion.mp4",
+        "duration":  27.1,
+        "width":  1080,
+        "height":  1920,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  41012390,
+        "ok":  true
+    },
+    {
+        "name":  "S02_Shillong_After_Dark.mp4",
+        "duration":  26.07,
+        "width":  1080,
+        "height":  1920,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  26580296,
+        "ok":  true
+    },
+    {
+        "name":  "S03_The_Road_to_the_Hills.mp4",
+        "duration":  25.63,
+        "width":  1080,
+        "height":  1920,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  48347426,
+        "ok":  true
+    },
+    {
+        "name":  "S04_Golden_Hour.mp4",
+        "duration":  28.8,
+        "width":  1080,
+        "height":  1920,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  22255845,
+        "ok":  true
+    },
+    {
+        "name":  "S05_Friends_on_the_Road.mp4",
+        "duration":  26.27,
+        "width":  1080,
+        "height":  1920,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  17933930,
+        "ok":  true
+    },
+    {
+        "name":  "S06_Guwahati_City_Pulse.mp4",
+        "duration":  28.37,
+        "width":  1080,
+        "height":  1920,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  48479017,
+        "ok":  true
+    },
+    {
+        "name":  "S07_Monsoon_Mood.mp4",
+        "duration":  28.9,
+        "width":  1080,
+        "height":  1920,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  48681749,
+        "ok":  true
+    },
+    {
+        "name":  "S08_Culture_in_Colour.mp4",
+        "duration":  25.93,
+        "width":  1080,
+        "height":  1920,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  22296078,
+        "ok":  true
+    },
+    {
+        "name":  "S09_River_Reset.mp4",
+        "duration":  27,
+        "width":  1080,
+        "height":  1920,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  28769065,
+        "ok":  true
+    },
+    {
+        "name":  "S10_The_Journey_Home.mp4",
+        "duration":  29.77,
+        "width":  1080,
+        "height":  1920,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  42254752,
+        "ok":  true
+    },
+    {
+        "name":  "S11_Memories_in_Monochrome.mp4",
+        "duration":  27.9,
+        "width":  1080,
+        "height":  1920,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  11465986,
+        "ok":  true
+    },
+    {
+        "name":  "S12_The_Trip_in_Frames.mp4",
+        "duration":  28.47,
+        "width":  1080,
+        "height":  1920,
+        "videoCodec":  "h264",
+        "audioTracks":  1,
+        "bytes":  14676798,
+        "ok":  true
+    }
+]

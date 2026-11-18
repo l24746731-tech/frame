@@ -1,0 +1,173 @@
+{
+  "rev": 24,
+  "durationSec": 61.699999999999996,
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_0b00be65",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "THE WAY TO THE CLOUDS"
+        },
+        {
+          "id": "clip_90df2295",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 8,
+          "durationSec": 5.5,
+          "label": "m_4c650a8f293d"
+        },
+        {
+          "id": "clip_9847167e",
+          "kind": "media",
+          "startSec": 8,
+          "endSec": 13.5,
+          "durationSec": 5.5,
+          "label": "m_ecb0bc0d42a1"
+        },
+        {
+          "id": "clip_87bbd3c1",
+          "kind": "media",
+          "startSec": 13.5,
+          "endSec": 19,
+          "durationSec": 5.5,
+          "label": "m_c10e92152fe7"
+        },
+        {
+          "id": "clip_da8495ee",
+          "kind": "media",
+          "startSec": 19,
+          "endSec": 25.5,
+          "durationSec": 6.5,
+          "label": "m_be5e7664e216"
+        },
+        {
+          "id": "clip_8ef933f2",
+          "kind": "media",
+          "startSec": 25.5,
+          "endSec": 32,
+          "durationSec": 6.5,
+          "label": "m_db864d95e171"
+        },
+        {
+          "id": "clip_d7149816",
+          "kind": "media",
+          "startSec": 32,
+          "endSec": 37.5,
+          "durationSec": 5.5,
+          "label": "m_f63ae2a8b831"
+        },
+        {
+          "id": "clip_98f9bc59",
+          "kind": "media",
+          "startSec": 37.5,
+          "endSec": 41.5,
+          "durationSec": 4,
+          "label": "m_ddea32020564"
+        },
+        {
+          "id": "clip_e60ca7ad",
+          "kind": "media",
+          "startSec": 41.5,
+          "endSec": 47.3,
+          "durationSec": 5.8,
+          "label": "m_bb6002ca6a34"
+        },
+        {
+          "id": "clip_8a72b55b",
+          "kind": "media",
+          "startSec": 47.3,
+          "endSec": 53.3,
+          "durationSec": 6,
+          "label": "m_370cacf51a99"
+        },
+        {
+          "id": "clip_8a1cd4ff",
+          "kind": "media",
+          "startSec": 53.3,
+          "endSec": 59.3,
+          "durationSec": 6,
+          "label": "m_5cc100896df8"
+        },
+        {
+          "id": "clip_3929552b",
+          "kind": "text",
+          "startSec": 59.3,
+          "endSec": 61.699999999999996,
+          "durationSec": 2.4,
+          "label": "THE JOURNEY STAYS WITH YOU"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_0b00be65",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_87bbd3c1",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_8a1cd4ff",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_8a72b55b",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_8ef933f2",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_90df2295",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_9847167e",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_98f9bc59",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_d7149816",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_da8495ee",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_e60ca7ad",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}

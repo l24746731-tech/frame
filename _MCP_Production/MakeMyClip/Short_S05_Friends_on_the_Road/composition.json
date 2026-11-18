@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "rev": 2,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "media",
+          "id": "clip_001",
+          "startSec": 0,
+          "effects": [],
+          "mediaId": "m_d9e626358a73",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_002",
+          "startSec": 3,
+          "effects": [],
+          "mediaId": "m_2ee1fcdd30eb",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_003",
+          "startSec": 6,
+          "effects": [],
+          "mediaId": "m_2315d16491e2",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_004",
+          "startSec": 9,
+          "effects": [],
+          "mediaId": "m_f6948e638c9c",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_005",
+          "startSec": 12,
+          "effects": [],
+          "mediaId": "m_b38c219dd074",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_006",
+          "startSec": 15,
+          "effects": [],
+          "mediaId": "m_a9ccfbab1179",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_007",
+          "startSec": 18,
+          "effects": [],
+          "mediaId": "m_e036d87df0ed",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        },
+        {
+          "kind": "media",
+          "id": "clip_008",
+          "startSec": 21,
+          "effects": [],
+          "mediaId": "m_3c8bd2a20c7b",
+          "sourceInSec": 2,
+          "sourceOutSec": 6
+        },
+        {
+          "kind": "media",
+          "id": "clip_009",
+          "startSec": 25,
+          "effects": [],
+          "mediaId": "m_490daa4835a8",
+          "sourceInSec": 0,
+          "sourceOutSec": 3
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_001",
+          "kind": "fade",
+          "durationSec": 0.22
+        },
+        {
+          "afterClipId": "clip_002",
+          "kind": "fade",
+          "durationSec": 0.22
+        },
+        {
+          "afterClipId": "clip_003",
+          "kind": "fade",
+          "durationSec": 0.22
+        },
+        {
+          "afterClipId": "clip_004",
+          "kind": "fade",
+          "durationSec": 0.22
+        },
+        {
+          "afterClipId": "clip_005",
+          "kind": "fade",
+          "durationSec": 0.22
+        },
+        {
+          "afterClipId": "clip_006",
+          "kind": "fade",
+          "durationSec": 0.22
+        },
+        {
+          "afterClipId": "clip_007",
+          "kind": "fade",
+          "durationSec": 0.22
+        },
+        {
+          "afterClipId": "clip_008",
+          "kind": "fade",
+          "durationSec": 0.22
+        }
+      ],
+      "muted": false
+    },
+    {
+      "id": "t1",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "text",
+          "id": "opening_title",
+          "startSec": 0.6,
+          "effects": [],
+          "text": "FRIENDS ON THE ROAD",
+          "durationSec": 3.2,
+          "style": {
+            "fontSize": 64,
+            "color": "#ffffff",
+            "background": "#000000@0.28",
+            "anchor": "top-center"
+          }
+        },
+        {
+          "kind": "text",
+          "id": "closing_tagline",
+          "startSec": 25.2,
+          "effects": [],
+          "text": "GOOD PEOPLE / GOOD PLACES",
+          "durationSec": 2.4,
+          "style": {
+            "fontSize": 28,
+            "color": "#ffffff",
+            "background": "#000000@0.25",
+            "anchor": "bottom-center"
+          }
+        }
+      ],
+      "transitions": [],
+      "muted": false
+    }
+  ]
+}

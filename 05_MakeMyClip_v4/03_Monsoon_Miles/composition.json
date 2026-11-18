@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "rev": 44,
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "text",
+          "id": "clip_6ff49280",
+          "startSec": 0,
+          "effects": [],
+          "text": "MONSOON MILES",
+          "durationSec": 2.5,
+          "style": {
+            "fontSize": 58,
+            "color": "#ffffff",
+            "background": "#0b1119",
+            "anchor": "center"
+          }
+        },
+        {
+          "kind": "media",
+          "id": "clip_5fa5041e",
+          "startSec": 2.5,
+          "effects": [],
+          "mediaId": "m_082ee791ac99",
+          "sourceInSec": 86,
+          "sourceOutSec": 94
+        },
+        {
+          "kind": "media",
+          "id": "clip_f3f5f043",
+          "startSec": 10.5,
+          "effects": [],
+          "mediaId": "m_046839110e68",
+          "sourceInSec": 48,
+          "sourceOutSec": 55
+        },
+        {
+          "kind": "media",
+          "id": "clip_3aac7c13",
+          "startSec": 17.5,
+          "effects": [],
+          "mediaId": "m_c40b30258a66",
+          "sourceInSec": 55,
+          "sourceOutSec": 62
+        },
+        {
+          "kind": "media",
+          "id": "clip_83c0ea9d",
+          "startSec": 24.5,
+          "effects": [],
+          "mediaId": "m_927092f3444a",
+          "sourceInSec": 12,
+          "sourceOutSec": 18
+        },
+        {
+          "kind": "media",
+          "id": "clip_62d594bd",
+          "startSec": 30.5,
+          "effects": [],
+          "mediaId": "m_db864d95e171",
+          "sourceInSec": 90,
+          "sourceOutSec": 97
+        },
+        {
+          "kind": "media",
+          "id": "clip_0d6a6b09",
+          "startSec": 37.5,
+          "effects": [],
+          "mediaId": "m_c10e92152fe7",
+          "sourceInSec": 0.2,
+          "sourceOutSec": 7.2
+        },
+        {
+          "kind": "media",
+          "id": "clip_b2a6ea56",
+          "startSec": 44.5,
+          "effects": [],
+          "mediaId": "m_be5e7664e216",
+          "sourceInSec": 0.4,
+          "sourceOutSec": 7.4
+        },
+        {
+          "kind": "media",
+          "id": "clip_4a26cb79",
+          "startSec": 51.5,
+          "effects": [],
+          "mediaId": "m_19bc934276db",
+          "sourceInSec": 2,
+          "sourceOutSec": 8.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_57550945",
+          "startSec": 58,
+          "effects": [],
+          "mediaId": "m_901af5b4fd39",
+          "sourceInSec": 6.5,
+          "sourceOutSec": 13.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_912ddc30",
+          "startSec": 65,
+          "effects": [],
+          "mediaId": "m_59a369c7a1b6",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_3ff8690b",
+          "startSec": 69,
+          "effects": [],
+          "mediaId": "m_6bdf6565097a",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_f9a5ee9b",
+          "startSec": 73,
+          "effects": [],
+          "mediaId": "m_932ed5327356",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_e053a395",
+          "startSec": 77,
+          "effects": [],
+          "mediaId": "m_aa9d65dff856",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.8
+        },
+        {
+          "kind": "media",
+          "id": "clip_9e90267a",
+          "startSec": 80.8,
+          "effects": [],
+          "mediaId": "m_ee0c13442eec",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_b29af9ec",
+          "startSec": 84.8,
+          "effects": [],
+          "mediaId": "m_cd124e91daf5",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_213a0940",
+          "startSec": 88.8,
+          "effects": [],
+          "mediaId": "m_fcbbd83c2bf3",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_55723b05",
+          "startSec": 92.8,
+          "effects": [],
+          "mediaId": "m_3e645881397e",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_2ece42cf",
+          "startSec": 96.8,
+          "effects": [],
+          "mediaId": "m_ba1a5306f7e5",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_61f4bdb4",
+          "startSec": 100.8,
+          "effects": [],
+          "mediaId": "m_9a7b1bfff164",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_4986cbdf",
+          "startSec": 104.8,
+          "effects": [],
+          "mediaId": "m_efe427d12bb0",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "text",
+          "id": "clip_8f6e0863",
+          "startSec": 108.8,
+          "effects": [],
+          "text": "TAKE THE LONG WAY",
+          "durationSec": 2.4,
+          "style": {
+            "fontSize": 30,
+            "color": "#ffffff",
+            "background": "#0b1119",
+            "anchor": "center"
+          }
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_0d6a6b09",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_213a0940",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_2ece42cf",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_3aac7c13",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_3ff8690b",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4986cbdf",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4a26cb79",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_55723b05",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_57550945",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_5fa5041e",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_61f4bdb4",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_62d594bd",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_6ff49280",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_83c0ea9d",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_912ddc30",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_9e90267a",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_b29af9ec",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_b2a6ea56",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_e053a395",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f3f5f043",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f9a5ee9b",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ],
+      "muted": false
+    }
+  ]
+}

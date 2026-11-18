@@ -1,0 +1,402 @@
+## new rc=0
+{
+  "created": true,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}
+
+
+## title rc=0
+{
+  "added": "text",
+  "clipId": "clip_04b7830f",
+  "trackId": "v0",
+  "startSec": 0
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_5a277b46",
+  "mediaId": "m_9b819ff45a24",
+  "trackId": "v0",
+  "startSec": 2.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_04b7830f",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_38c64697",
+  "mediaId": "m_305d8fc7fb13",
+  "trackId": "v0",
+  "startSec": 5.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_5a277b46",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_ef582f57",
+  "mediaId": "m_4f3e79af468e",
+  "trackId": "v0",
+  "startSec": 8.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_38c64697",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_a09a7495",
+  "mediaId": "m_2693efd1a76d",
+  "trackId": "v0",
+  "startSec": 11.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_ef582f57",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_2a953fc0",
+  "mediaId": "m_58485fe65d1a",
+  "trackId": "v0",
+  "startSec": 14.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_a09a7495",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_94a22623",
+  "mediaId": "m_6a8a5dbb8db4",
+  "trackId": "v0",
+  "startSec": 17.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_2a953fc0",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_54935add",
+  "mediaId": "m_a9ff0efcc57c",
+  "trackId": "v0",
+  "startSec": 20.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_94a22623",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_8bf682e6",
+  "mediaId": "m_19bc934276db",
+  "trackId": "v0",
+  "startSec": 23.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_54935add",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_7238e40f",
+  "mediaId": "m_f6667e64ff56",
+  "trackId": "v0",
+  "startSec": 27.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_8bf682e6",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## end rc=0
+{
+  "added": "text",
+  "clipId": "clip_682f5965",
+  "trackId": "v0",
+  "startSec": 30.5
+}
+
+
+## end_transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_7238e40f",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## show rc=0
+{
+  "rev": 44,
+  "durationSec": 32.9,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_04b7830f",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "FRIENDS ON THE ROAD"
+        },
+        {
+          "id": "clip_5a277b46",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 5.5,
+          "durationSec": 3,
+          "label": "m_9b819ff45a24"
+        },
+        {
+          "id": "clip_38c64697",
+          "kind": "media",
+          "startSec": 5.5,
+          "endSec": 8.5,
+          "durationSec": 3,
+          "label": "m_305d8fc7fb13"
+        },
+        {
+          "id": "clip_ef582f57",
+          "kind": "media",
+          "startSec": 8.5,
+          "endSec": 11.5,
+          "durationSec": 3,
+          "label": "m_4f3e79af468e"
+        },
+        {
+          "id": "clip_a09a7495",
+          "kind": "media",
+          "startSec": 11.5,
+          "endSec": 14.5,
+          "durationSec": 3,
+          "label": "m_2693efd1a76d"
+        },
+        {
+          "id": "clip_2a953fc0",
+          "kind": "media",
+          "startSec": 14.5,
+          "endSec": 17.5,
+          "durationSec": 3,
+          "label": "m_58485fe65d1a"
+        },
+        {
+          "id": "clip_94a22623",
+          "kind": "media",
+          "startSec": 17.5,
+          "endSec": 20.5,
+          "durationSec": 3,
+          "label": "m_6a8a5dbb8db4"
+        },
+        {
+          "id": "clip_54935add",
+          "kind": "media",
+          "startSec": 20.5,
+          "endSec": 23.5,
+          "durationSec": 3,
+          "label": "m_a9ff0efcc57c"
+        },
+        {
+          "id": "clip_8bf682e6",
+          "kind": "media",
+          "startSec": 23.5,
+          "endSec": 27.5,
+          "durationSec": 4,
+          "label": "m_19bc934276db"
+        },
+        {
+          "id": "clip_7238e40f",
+          "kind": "media",
+          "startSec": 27.5,
+          "endSec": 30.5,
+          "durationSec": 3,
+          "label": "m_f6667e64ff56"
+        },
+        {
+          "id": "clip_682f5965",
+          "kind": "text",
+          "startSec": 30.5,
+          "endSec": 32.9,
+          "durationSec": 2.4,
+          "label": "GOOD PEOPLE / GOOD PLACES"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_04b7830f",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_2a953fc0",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_38c64697",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_54935add",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_5a277b46",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_7238e40f",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_8bf682e6",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_94a22623",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_a09a7495",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_ef582f57",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}
+
+
+## still_duration_patch rc=0
+Extended 16 still-image source references to 6 seconds
+
+## fcpxml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S05_Friends_on_the_Road\\S05_Friends_on_the_Road.fcpxml",
+  "format": "fcpxml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S05_Friends_on_the_Road\\S05_Friends_on_the_Road.fcpxml"
+  ],
+  "durationSec": 30.233333333333334,
+  "notes": [
+    "Text background boxes aren't carried: Basic Title has no box, so captions and titles show without theirs. Add one in the editor."
+  ]
+}
+
+
+## xmeml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S05_Friends_on_the_Road\\S05_Friends_on_the_Road.xml",
+  "format": "xmeml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S05_Friends_on_the_Road\\S05_Friends_on_the_Road.xml",
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S05_Friends_on_the_Road\\S05_Friends_on_the_Road.srt"
+  ],
+  "durationSec": 30.233333333333334,
+  "notes": [
+    "Text clips on the picture track become a background-color matte; their words are in the SRT captions.",
+    "A transition between a clip with sound and one without isn't carried on that track.",
+    "Text is written as SRT captions next to the XML (words and timing only — not color, size, position or background). Import the .srt into the editor and put it on a caption or subtitle track."
+  ]
+}

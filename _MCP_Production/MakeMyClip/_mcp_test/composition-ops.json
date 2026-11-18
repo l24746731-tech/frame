@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "rev": 3,
+  "cursor": 1,
+  "entries": [
+    {
+      "id": "dop_05b5f7d3",
+      "label": "addTrack+addClip+addTrack+addClip",
+      "forward": [
+        {
+          "op": "addTrack",
+          "track": {
+            "id": "v0",
+            "kind": "video",
+            "clips": [],
+            "transitions": [],
+            "muted": false
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "video1",
+            "startSec": 0,
+            "effects": [],
+            "mediaId": "m_bedf24f20af3",
+            "sourceInSec": 2,
+            "sourceOutSec": 8
+          }
+        },
+        {
+          "op": "addTrack",
+          "track": {
+            "id": "A1",
+            "kind": "video",
+            "clips": [],
+            "transitions": [],
+            "muted": false
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "A1",
+          "clip": {
+            "kind": "media",
+            "id": "music1",
+            "startSec": 0,
+            "effects": [],
+            "mediaId": "m_bdfd766db226",
+            "sourceInSec": 0,
+            "sourceOutSec": 6
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "music1"
+        },
+        {
+          "op": "removeTrack",
+          "trackId": "A1"
+        },
+        {
+          "op": "removeClip",
+          "clipId": "video1"
+        },
+        {
+          "op": "removeTrack",
+          "trackId": "v0"
+        }
+      ]
+    }
+  ]
+}

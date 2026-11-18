@@ -1,0 +1,13 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\10_Cinematic_Studio_V3\03_Master_Exports\Shorts_9x16_Final\FINAL_V3_S01_Cloud_Country_Short.mp4
+Segments: 9
+Duration: 26.133s
+Style: cinematic
+Music: Vastness.mp3
+
+[hevc @ 000001dadee53b80] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001dadee52cc0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000001dadee537c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 000001da90e09cc0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001da9115cfc0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001da9562e9c0] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000001da9859c040] deprecated pixel format used, make sure you did set range correctly

@@ -1,0 +1,147 @@
+{
+  "rev": 40,
+  "durationSec": 35.9,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_39b87fc4",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "MONSOON MOOD"
+        },
+        {
+          "id": "clip_7de418de",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 6.5,
+          "durationSec": 4,
+          "label": "m_046839110e68"
+        },
+        {
+          "id": "clip_ba43b4b5",
+          "kind": "media",
+          "startSec": 6.5,
+          "endSec": 10.5,
+          "durationSec": 4,
+          "label": "m_c40b30258a66"
+        },
+        {
+          "id": "clip_7b9ea89c",
+          "kind": "media",
+          "startSec": 10.5,
+          "endSec": 14.5,
+          "durationSec": 4,
+          "label": "m_927092f3444a"
+        },
+        {
+          "id": "clip_af82b69d",
+          "kind": "media",
+          "startSec": 14.5,
+          "endSec": 18.5,
+          "durationSec": 4,
+          "label": "m_c10e92152fe7"
+        },
+        {
+          "id": "clip_6d18b8a9",
+          "kind": "media",
+          "startSec": 18.5,
+          "endSec": 22.5,
+          "durationSec": 4,
+          "label": "m_be5e7664e216"
+        },
+        {
+          "id": "clip_f647c137",
+          "kind": "media",
+          "startSec": 22.5,
+          "endSec": 26.5,
+          "durationSec": 4,
+          "label": "m_901af5b4fd39"
+        },
+        {
+          "id": "clip_1bb26860",
+          "kind": "media",
+          "startSec": 26.5,
+          "endSec": 30,
+          "durationSec": 3.5,
+          "label": "m_59a369c7a1b6"
+        },
+        {
+          "id": "clip_4f6437e2",
+          "kind": "media",
+          "startSec": 30,
+          "endSec": 33.5,
+          "durationSec": 3.5,
+          "label": "m_3e645881397e"
+        },
+        {
+          "id": "clip_9cb0822f",
+          "kind": "text",
+          "startSec": 33.5,
+          "endSec": 35.9,
+          "durationSec": 2.4,
+          "label": "LET THE CLOUDS ROLL IN"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_1bb26860",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_39b87fc4",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4f6437e2",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_6d18b8a9",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_7b9ea89c",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_7de418de",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_af82b69d",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_ba43b4b5",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f647c137",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}

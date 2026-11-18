@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+<resources>
+<format id="r1" frameDuration="1/24s" width="1920" height="1080"/>
+<format id="r2" frameDuration="1/30s" width="1920" height="1080"/>
+<asset id="r3" name="IMG_3409" start="0s" duration="151/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3409.MOV"/></asset>
+<asset id="r4" name="IMG_3267" start="0s" duration="60s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3267.MOV"/></asset>
+<asset id="r5" name="IMG_3045" start="0s" duration="1486/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3045.MOV"/></asset>
+<asset id="r6" name="IMG_3517" start="0s" duration="63/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3517.MOV"/></asset>
+<effect id="r7" name="Basic Title" uid=".../Titles.localized/Bumper:Opener.localized/Basic Title.localized/Basic Title.moti"/>
+<effect id="r8" name="Cross Dissolve" uid="FxPlug:4731E73A-8DAC-4113-9A30-AE85B1761265"/>
+<effect id="r9" name="Audio Crossfade" uid="FFAudioTransition"/>
+</resources>
+<library><event name="MakeMyClip"><project name="04_People_Places_Memories"><sequence format="r1" duration="273/8s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k"><spine>
+<title ref="r7" offset="0s" duration="19/8s" name="PEOPLE, PLACES, MEMORIES" start="3600s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 0"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts1">PEOPLE, PLACES, MEMORIES</text-style></text><text-style-def id="ts1"><text-style font="Helvetica" fontSize="58" fontColor="1 1 1 1" alignment="center"/></text-style-def></title>
+<transition name="Cross Dissolve" offset="53/24s" duration="7/24s"><filter-video ref="r8" name="Cross Dissolve"/><filter-audio ref="r9" name="Audio Crossfade"/></transition>
+<asset-clip ref="r3" offset="19/8s" name="IMG_3409" start="7/6s" duration="185/24s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="119/12s" duration="7/24s"><filter-video ref="r8" name="Cross Dissolve"/><filter-audio ref="r9" name="Audio Crossfade"/></transition>
+<asset-clip ref="r4" offset="121/12s" name="IMG_3267" start="2/3s" duration="257/24s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="165/8s" duration="7/24s"><filter-video ref="r8" name="Cross Dissolve"/><filter-audio ref="r9" name="Audio Crossfade"/></transition>
+<asset-clip ref="r5" offset="499/24s" name="IMG_3045" start="61/6s" duration="149/24s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="161/6s" duration="7/24s"><filter-video ref="r8" name="Cross Dissolve"/><filter-audio ref="r9" name="Audio Crossfade"/></transition>
+<asset-clip ref="r6" offset="27s" name="IMG_3517" start="13/6s" duration="59/12s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="127/4s" duration="7/24s"><filter-video ref="r8" name="Cross Dissolve"/><filter-audio ref="r9" name="Audio Crossfade"/></transition>
+<title ref="r7" offset="383/12s" duration="53/24s" name="SOME DAYS STAY FOREVER" start="3600s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 0"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts2">SOME DAYS STAY FOREVER</text-style></text><text-style-def id="ts2"><text-style font="Helvetica" fontSize="30" fontColor="1 1 1 1" alignment="center"/></text-style-def></title>
+</spine></sequence></project></event></library>
+</fcpxml>

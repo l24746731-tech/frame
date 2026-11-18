@@ -1,0 +1,34 @@
+{
+  "started_at": "2026-11-17T05:50:36.971740+05:30",
+  "model": "qwen3-vl:8b",
+  "json_mode": false,
+  "targets": [
+    "IMG_3045.MOV",
+    "IMG_3063.MOV",
+    "IMG_3329.MOV"
+  ],
+  "selected": [
+    {
+      "asset": "IMG_3045.MOV",
+      "segment": "seg_d870803785f1",
+      "duration": 14.85899999999998,
+      "frame_count": 3,
+      "score": 0.3864
+    },
+    {
+      "asset": "IMG_3063.MOV",
+      "segment": "seg_edf128a69f45",
+      "duration": 13.921,
+      "frame_count": 3,
+      "score": 0.3752
+    },
+    {
+      "asset": "IMG_3329.MOV",
+      "segment": "seg_2849aa43af12",
+      "duration": 14.956000000000017,
+      "frame_count": 3,
+      "score": 0.3737
+    }
+  ],
+  "results": []
+}

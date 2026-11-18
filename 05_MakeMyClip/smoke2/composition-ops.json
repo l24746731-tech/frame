@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "rev": 4,
+  "cursor": 3,
+  "entries": [
+    {
+      "id": "dop_56a91d8d",
+      "label": "addTrack+addClip",
+      "forward": [
+        {
+          "op": "addTrack",
+          "track": {
+            "id": "v0",
+            "kind": "video",
+            "clips": [],
+            "transitions": [],
+            "muted": false
+          }
+        },
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "text",
+            "id": "clip_850ef078",
+            "startSec": 0,
+            "effects": [],
+            "text": "GUWAHATI AFTER DARK",
+            "durationSec": 2.5,
+            "style": {
+              "fontSize": 58,
+              "color": "#ffffff",
+              "background": "#0a1018",
+              "anchor": "center"
+            }
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_850ef078"
+        },
+        {
+          "op": "removeTrack",
+          "trackId": "v0"
+        }
+      ]
+    },
+    {
+      "id": "dop_c826e280",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_cee619fb",
+            "startSec": 2.5,
+            "effects": [],
+            "mediaId": "m_15091afd7bf3",
+            "sourceInSec": 0,
+            "sourceOutSec": 5.8
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_cee619fb"
+        }
+      ]
+    },
+    {
+      "id": "dop_303a690d",
+      "label": "addClip",
+      "forward": [
+        {
+          "op": "addClip",
+          "trackId": "v0",
+          "clip": {
+            "kind": "media",
+            "id": "clip_bd22887d",
+            "startSec": 8.3,
+            "effects": [],
+            "mediaId": "m_3eacabfd326b",
+            "sourceInSec": 0,
+            "sourceOutSec": 4.2
+          }
+        }
+      ],
+      "inverse": [
+        {
+          "op": "removeClip",
+          "clipId": "clip_bd22887d"
+        }
+      ]
+    }
+  ]
+}

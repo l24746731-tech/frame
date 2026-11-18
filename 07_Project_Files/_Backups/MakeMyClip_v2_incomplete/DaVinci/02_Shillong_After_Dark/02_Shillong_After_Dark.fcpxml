@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+<resources>
+<format id="r1" frameDuration="1/24s" width="1920" height="1080"/>
+<format id="r2" frameDuration="1/30s" width="1920" height="1080"/>
+<asset id="r3" name="IMG_2879 - Copy" start="0s" duration="61/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_2879%20-%20Copy.MOV"/></asset>
+<asset id="r4" name="IMG_2904 - Copy" start="0s" duration="23/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_2904%20-%20Copy.MOV"/></asset>
+<asset id="r5" name="IMG_2908 - Copy" start="0s" duration="12/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_2908%20-%20Copy.MOV"/></asset>
+<format id="r6" frameDuration="1/28s" width="1920" height="1080"/>
+<asset id="r7" name="IMG_2913" start="0s" duration="813/28s" hasVideo="1" format="r6" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_2913.MOV"/></asset>
+<format id="r8" frameDuration="1/25s" width="1920" height="1080"/>
+<asset id="r9" name="IMG_2914" start="0s" duration="36s" hasVideo="1" format="r8" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_2914.MOV"/></asset>
+<asset id="r10" name="IMG_3261" start="0s" duration="411/10s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3261.MOV"/></asset>
+<asset id="r11" name="IMG_3267" start="0s" duration="60s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3267.MOV"/></asset>
+<asset id="r12" name="IMG_3517" start="0s" duration="63/5s" hasVideo="1" format="r2" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file:///C:/davinci%20ai/IMG_3517.MOV"/></asset>
+<effect id="r13" name="Basic Title" uid=".../Titles.localized/Bumper:Opener.localized/Basic Title.localized/Basic Title.moti"/>
+<effect id="r14" name="Cross Dissolve" uid="FxPlug:4731E73A-8DAC-4113-9A30-AE85B1761265"/>
+<effect id="r15" name="Audio Crossfade" uid="FFAudioTransition"/>
+</resources>
+<library><event name="MakeMyClip"><project name="02_Shillong_After_Dark"><sequence format="r1" duration="163/3s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k"><spine>
+<title ref="r13" offset="0s" duration="19/8s" name="SHILLONG AFTER DARK" start="3600s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 0"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts1">SHILLONG AFTER DARK</text-style></text><text-style-def id="ts1"><text-style font="Helvetica" fontSize="58" fontColor="1 1 1 1" alignment="center"/></text-style-def></title>
+<transition name="Cross Dissolve" offset="53/24s" duration="7/24s"><filter-video ref="r14" name="Cross Dissolve"/><filter-audio ref="r15" name="Audio Crossfade"/></transition>
+<asset-clip ref="r3" offset="19/8s" name="IMG_2879 - Copy" start="11/30s" duration="127/24s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="15/2s" duration="7/24s"><filter-video ref="r14" name="Cross Dissolve"/><filter-audio ref="r15" name="Audio Crossfade"/></transition>
+<asset-clip ref="r4" offset="23/3s" name="IMG_2904 - Copy" start="1/6s" duration="97/24s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="277/24s" duration="7/24s"><filter-video ref="r14" name="Cross Dissolve"/><filter-audio ref="r15" name="Audio Crossfade"/></transition>
+<asset-clip ref="r5" offset="281/24s" name="IMG_2908 - Copy" start="1/6s" duration="47/24s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="27/2s" duration="7/24s"><filter-video ref="r14" name="Cross Dissolve"/><filter-audio ref="r15" name="Audio Crossfade"/></transition>
+<asset-clip ref="r7" offset="41/3s" name="IMG_2913" start="8/21s" duration="11/2s" format="r6"></asset-clip>
+<transition name="Cross Dissolve" offset="19s" duration="7/24s"><filter-video ref="r14" name="Cross Dissolve"/><filter-audio ref="r15" name="Audio Crossfade"/></transition>
+<asset-clip ref="r9" offset="115/6s" name="IMG_2914" start="7/6s" duration="83/12s" format="r8"></asset-clip>
+<transition name="Cross Dissolve" offset="311/12s" duration="7/24s"><filter-video ref="r14" name="Cross Dissolve"/><filter-audio ref="r15" name="Audio Crossfade"/></transition>
+<asset-clip ref="r10" offset="313/12s" name="IMG_3261" start="7/6s" duration="233/24s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="285/8s" duration="7/24s"><filter-video ref="r14" name="Cross Dissolve"/><filter-audio ref="r15" name="Audio Crossfade"/></transition>
+<asset-clip ref="r11" offset="859/24s" name="IMG_3267" start="11/30s" duration="221/24s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="269/6s" duration="7/24s"><filter-video ref="r14" name="Cross Dissolve"/><filter-audio ref="r15" name="Audio Crossfade"/></transition>
+<asset-clip ref="r12" offset="45s" name="IMG_3517" start="7/15s" duration="85/12s" format="r2"></asset-clip>
+<transition name="Cross Dissolve" offset="623/12s" duration="7/24s"><filter-video ref="r14" name="Cross Dissolve"/><filter-audio ref="r15" name="Audio Crossfade"/></transition>
+<title ref="r13" offset="625/12s" duration="9/4s" name="WHEN THE CITY COMES ALIVE" start="3600s"><param name="Position" key="9999/999166631/999166633/1/100/101" value="0 0"/><param name="Alignment" key="9999/999166631/999166633/2/354/999169573/401" value="1 (Center)"/><text><text-style ref="ts2">WHEN THE CITY COMES ALIVE</text-style></text><text-style-def id="ts2"><text-style font="Helvetica" fontSize="30" fontColor="1 1 1 1" alignment="center"/></text-style-def></title>
+</spine></sequence></project></event></library>
+</fcpxml>

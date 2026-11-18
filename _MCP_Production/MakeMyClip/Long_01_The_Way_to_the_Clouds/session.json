@@ -1,0 +1,1446 @@
+{
+  "version": 1,
+  "rev": 60,
+  "entries": [
+    {
+      "id": "op_e4926c81",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\VID_20260824_235223085.mp4"
+      },
+      "result": {
+        "mediaId": "m_aadc5950f4e2",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\VID_20260824_235223085.mp4",
+          "durationSec": 100.85,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 29.54
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:37:26.286Z"
+    },
+    {
+      "id": "op_f3af89aa",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\VID_20260825_170045871.mp4"
+      },
+      "result": {
+        "mediaId": "m_d287e6c74486",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\VID_20260825_170045871.mp4",
+          "durationSec": 27.21,
+          "video": {
+            "codec": "h264",
+            "width": 3840,
+            "height": 2160,
+            "fps": 29.88
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:37:31.125Z"
+    },
+    {
+      "id": "op_11e3bede",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3406.MOV"
+      },
+      "result": {
+        "mediaId": "m_9b6c3f0e4f5b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3406.MOV",
+          "durationSec": 13,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:37:32.507Z"
+    },
+    {
+      "id": "op_4f4a1a01",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3407.MOV"
+      },
+      "result": {
+        "mediaId": "m_ef328576e05a",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3407.MOV",
+          "durationSec": 12.7,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:37:33.497Z"
+    },
+    {
+      "id": "op_3c31f7b4",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_E3069.MOV"
+      },
+      "result": {
+        "mediaId": "m_5511ffb14c8b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_E3069.MOV",
+          "durationSec": 183.43,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 44100,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:37:44.604Z"
+    },
+    {
+      "id": "op_9fe8ddd5",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_2983.MOV"
+      },
+      "result": {
+        "mediaId": "m_4b1117160111",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_2983.MOV",
+          "durationSec": 36.5,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:37:46.768Z"
+    },
+    {
+      "id": "op_a74ff31e",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3287.MOV"
+      },
+      "result": {
+        "mediaId": "m_8c5ef43dd394",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3287.MOV",
+          "durationSec": 4.23,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:37:47.281Z"
+    },
+    {
+      "id": "op_05eaab4c",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3044.MOV"
+      },
+      "result": {
+        "mediaId": "m_5ffc6e5dd355",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3044.MOV",
+          "durationSec": 42.27,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:37:50.537Z"
+    },
+    {
+      "id": "op_84f03d62",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3108.mp4"
+      },
+      "result": {
+        "mediaId": "m_a2c3e88584eb",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3108.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:37:50.740Z"
+    },
+    {
+      "id": "op_7d25c644",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3182.mp4"
+      },
+      "result": {
+        "mediaId": "m_56ac7479c4fe",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3182.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:37:50.921Z"
+    },
+    {
+      "id": "op_5e351d62",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3207.mp4"
+      },
+      "result": {
+        "mediaId": "m_673b921142f1",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3207.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:37:51.100Z"
+    },
+    {
+      "id": "op_402f3a6a",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3414.mp4"
+      },
+      "result": {
+        "mediaId": "m_e1fa43e6f03d",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3414.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:37:51.308Z"
+    },
+    {
+      "id": "op_b2da4230",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3439.mp4"
+      },
+      "result": {
+        "mediaId": "m_599724f78dde",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3439.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:37:51.490Z"
+    },
+    {
+      "id": "op_310f30f1",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3445.mp4"
+      },
+      "result": {
+        "mediaId": "m_701887916d50",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3445.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:37:51.687Z"
+    },
+    {
+      "id": "op_0a91d336",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3501.mp4"
+      },
+      "result": {
+        "mediaId": "m_18bb60e4b942",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3501.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:37:51.884Z"
+    },
+    {
+      "id": "op_4f744f57",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3517.MOV"
+      },
+      "result": {
+        "mediaId": "m_46470980bc52",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3517.MOV",
+          "durationSec": 12.57,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:37:52.778Z"
+    },
+    {
+      "id": "op_7d07e1bb",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3258.mp4"
+      },
+      "result": {
+        "mediaId": "m_1d54adb46938",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3258.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:37:52.963Z"
+    },
+    {
+      "id": "op_7b03da3b",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3565.mp4"
+      },
+      "result": {
+        "mediaId": "m_dc28accc30cd",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3565.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:37:53.135Z"
+    },
+    {
+      "id": "op_2b567ed5",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3580.MOV"
+      },
+      "result": {
+        "mediaId": "m_574bfd9654fa",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3580.MOV",
+          "durationSec": 20.93,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:37:55.265Z"
+    },
+    {
+      "id": "op_e6391072",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3594.mp4"
+      },
+      "result": {
+        "mediaId": "m_ae966f521e1e",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3594.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:37:55.451Z"
+    },
+    {
+      "id": "op_bc4434dd",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\VID_20260824_235223085.mp4"
+      },
+      "result": {
+        "mediaId": "m_aadc5950f4e2",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\VID_20260824_235223085.mp4",
+          "durationSec": 100.85,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 29.54
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:08.843Z"
+    },
+    {
+      "id": "op_97d21304",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\VID_20260825_170045871.mp4"
+      },
+      "result": {
+        "mediaId": "m_d287e6c74486",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\VID_20260825_170045871.mp4",
+          "durationSec": 27.21,
+          "video": {
+            "codec": "h264",
+            "width": 3840,
+            "height": 2160,
+            "fps": 29.88
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:13.306Z"
+    },
+    {
+      "id": "op_8e8eaac5",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3406.MOV"
+      },
+      "result": {
+        "mediaId": "m_9b6c3f0e4f5b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3406.MOV",
+          "durationSec": 13,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:14.594Z"
+    },
+    {
+      "id": "op_73fc5297",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3407.MOV"
+      },
+      "result": {
+        "mediaId": "m_ef328576e05a",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3407.MOV",
+          "durationSec": 12.7,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:15.437Z"
+    },
+    {
+      "id": "op_aaa67a4d",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_E3069.MOV"
+      },
+      "result": {
+        "mediaId": "m_5511ffb14c8b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_E3069.MOV",
+          "durationSec": 183.43,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 44100,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:25.985Z"
+    },
+    {
+      "id": "op_7a7ef663",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_2983.MOV"
+      },
+      "result": {
+        "mediaId": "m_4b1117160111",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_2983.MOV",
+          "durationSec": 36.5,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:28.092Z"
+    },
+    {
+      "id": "op_62c00fb3",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3287.MOV"
+      },
+      "result": {
+        "mediaId": "m_8c5ef43dd394",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3287.MOV",
+          "durationSec": 4.23,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:28.548Z"
+    },
+    {
+      "id": "op_43089ce0",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3044.MOV"
+      },
+      "result": {
+        "mediaId": "m_5ffc6e5dd355",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3044.MOV",
+          "durationSec": 42.27,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:31.787Z"
+    },
+    {
+      "id": "op_9a53b3c0",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3108.mp4"
+      },
+      "result": {
+        "mediaId": "m_a2c3e88584eb",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3108.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:31.971Z"
+    },
+    {
+      "id": "op_5b134584",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3182.mp4"
+      },
+      "result": {
+        "mediaId": "m_56ac7479c4fe",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3182.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:32.156Z"
+    },
+    {
+      "id": "op_3846e326",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3207.mp4"
+      },
+      "result": {
+        "mediaId": "m_673b921142f1",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3207.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:32.333Z"
+    },
+    {
+      "id": "op_a6ed19a6",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3414.mp4"
+      },
+      "result": {
+        "mediaId": "m_e1fa43e6f03d",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3414.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:32.531Z"
+    },
+    {
+      "id": "op_1d8aaa92",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3439.mp4"
+      },
+      "result": {
+        "mediaId": "m_599724f78dde",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3439.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:32.701Z"
+    },
+    {
+      "id": "op_d50c0aed",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3445.mp4"
+      },
+      "result": {
+        "mediaId": "m_701887916d50",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3445.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:32.874Z"
+    },
+    {
+      "id": "op_0d957626",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3501.mp4"
+      },
+      "result": {
+        "mediaId": "m_18bb60e4b942",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3501.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:33.055Z"
+    },
+    {
+      "id": "op_e8ffca7a",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3517.MOV"
+      },
+      "result": {
+        "mediaId": "m_46470980bc52",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3517.MOV",
+          "durationSec": 12.57,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:33.981Z"
+    },
+    {
+      "id": "op_7748b3de",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3258.mp4"
+      },
+      "result": {
+        "mediaId": "m_1d54adb46938",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3258.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:34.182Z"
+    },
+    {
+      "id": "op_fbeb06e9",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3565.mp4"
+      },
+      "result": {
+        "mediaId": "m_dc28accc30cd",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3565.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:34.353Z"
+    },
+    {
+      "id": "op_dec84b1a",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3580.MOV"
+      },
+      "result": {
+        "mediaId": "m_574bfd9654fa",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3580.MOV",
+          "durationSec": 20.93,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:40:36.446Z"
+    },
+    {
+      "id": "op_f481226d",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3594.mp4"
+      },
+      "result": {
+        "mediaId": "m_ae966f521e1e",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3594.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:40:36.639Z"
+    },
+    {
+      "id": "op_5284852c",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\VID_20260824_235223085.mp4"
+      },
+      "result": {
+        "mediaId": "m_aadc5950f4e2",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\VID_20260824_235223085.mp4",
+          "durationSec": 100.85,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 29.54
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:42:56.197Z"
+    },
+    {
+      "id": "op_6fa48108",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\VID_20260825_170045871.mp4"
+      },
+      "result": {
+        "mediaId": "m_d287e6c74486",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\VID_20260825_170045871.mp4",
+          "durationSec": 27.21,
+          "video": {
+            "codec": "h264",
+            "width": 3840,
+            "height": 2160,
+            "fps": 29.88
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:00.929Z"
+    },
+    {
+      "id": "op_758c396f",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3406.MOV"
+      },
+      "result": {
+        "mediaId": "m_9b6c3f0e4f5b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3406.MOV",
+          "durationSec": 13,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:02.336Z"
+    },
+    {
+      "id": "op_72e0775b",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3407.MOV"
+      },
+      "result": {
+        "mediaId": "m_ef328576e05a",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3407.MOV",
+          "durationSec": 12.7,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:03.199Z"
+    },
+    {
+      "id": "op_8be216e6",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_E3069.MOV"
+      },
+      "result": {
+        "mediaId": "m_5511ffb14c8b",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_E3069.MOV",
+          "durationSec": 183.43,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 44100,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:13.918Z"
+    },
+    {
+      "id": "op_6424e0ae",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_2983.MOV"
+      },
+      "result": {
+        "mediaId": "m_4b1117160111",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_2983.MOV",
+          "durationSec": 36.5,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:16.184Z"
+    },
+    {
+      "id": "op_15005875",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3287.MOV"
+      },
+      "result": {
+        "mediaId": "m_8c5ef43dd394",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3287.MOV",
+          "durationSec": 4.23,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:16.659Z"
+    },
+    {
+      "id": "op_95e56076",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3044.MOV"
+      },
+      "result": {
+        "mediaId": "m_5ffc6e5dd355",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3044.MOV",
+          "durationSec": 42.27,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:20.016Z"
+    },
+    {
+      "id": "op_0f9fc96a",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3108.mp4"
+      },
+      "result": {
+        "mediaId": "m_a2c3e88584eb",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3108.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:20.199Z"
+    },
+    {
+      "id": "op_a9cfecda",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3182.mp4"
+      },
+      "result": {
+        "mediaId": "m_56ac7479c4fe",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3182.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:20.375Z"
+    },
+    {
+      "id": "op_9340366e",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3207.mp4"
+      },
+      "result": {
+        "mediaId": "m_673b921142f1",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3207.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:20.547Z"
+    },
+    {
+      "id": "op_903ecc3a",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3414.mp4"
+      },
+      "result": {
+        "mediaId": "m_e1fa43e6f03d",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3414.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:20.755Z"
+    },
+    {
+      "id": "op_b17619c7",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3439.mp4"
+      },
+      "result": {
+        "mediaId": "m_599724f78dde",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3439.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:20.936Z"
+    },
+    {
+      "id": "op_f81329d0",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3445.mp4"
+      },
+      "result": {
+        "mediaId": "m_701887916d50",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3445.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:21.114Z"
+    },
+    {
+      "id": "op_32b96784",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3501.mp4"
+      },
+      "result": {
+        "mediaId": "m_18bb60e4b942",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3501.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:21.313Z"
+    },
+    {
+      "id": "op_87680825",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3517.MOV"
+      },
+      "result": {
+        "mediaId": "m_46470980bc52",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3517.MOV",
+          "durationSec": 12.57,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:22.143Z"
+    },
+    {
+      "id": "op_74b549d4",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3258.mp4"
+      },
+      "result": {
+        "mediaId": "m_1d54adb46938",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3258.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:22.316Z"
+    },
+    {
+      "id": "op_89a76262",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3565.mp4"
+      },
+      "result": {
+        "mediaId": "m_dc28accc30cd",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3565.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      },
+      "timestamp": "2026-11-15T17:43:22.488Z"
+    },
+    {
+      "id": "op_bc9b0826",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3580.MOV"
+      },
+      "result": {
+        "mediaId": "m_574bfd9654fa",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_3580.MOV",
+          "durationSec": 20.93,
+          "video": {
+            "codec": "hevc",
+            "width": 1920,
+            "height": 1080,
+            "fps": 30
+          },
+          "audio": {
+            "codec": "aac",
+            "sampleRate": 48000,
+            "channels": "stereo"
+          }
+        }
+      },
+      "timestamp": "2026-11-15T17:43:24.588Z"
+    },
+    {
+      "id": "op_64a06506",
+      "timestamp": "2026-11-15T17:43:24.785Z",
+      "tool": "ingest",
+      "args": {
+        "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3594.mp4"
+      },
+      "result": {
+        "mediaId": "m_ae966f521e1e",
+        "ref": {
+          "path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\photos_landscape\\IMG_3594.mp4",
+          "durationSec": 6,
+          "video": {
+            "codec": "h264",
+            "width": 1920,
+            "height": 1080,
+            "fps": 24
+          },
+          "audio": null
+        }
+      }
+    }
+  ]
+}

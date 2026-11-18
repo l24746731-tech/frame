@@ -1,0 +1,73 @@
+{
+  "initialize": {
+    "name": "premiere-pro-mcp",
+    "version": "1.30.0"
+  },
+  "telemetry": {
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"schemaVersion\": 1,\n  \"directoryAccessible\": true,\n  \"pendingCommands\": 0,\n  \"pendingResponses\": 0,\n  \"busyOperations\": 0,\n  \"oldestPendingAgeMs\": null,\n  \"heartbeat\": {\n    \"state\": \"running\",\n    \"ageMs\": 823.24169921875\n  },\n  \"compatibility\": {\n    \"compatible\": true,\n    \"boundary\": \"versioned_command_and_receipt_schema\",\n    \"commandSchemaVersion\": 1,\n    \"receiptVersion\": 1\n  },\n  \"healthy\": true,\n  \"blocking\": {\n    \"state\": \"idle\",\n    \"reason\": \"panel_idle\",\n    \"summary\": \"The panel heartbeat is live and no command is in flight.\",\n    \"commandSent\": false,\n    \"heartbeat\": {\n      \"state\": \"running\",\n      \"ageMs\": 823.24169921875\n    },\n    \"activeCommand\": null,\n    \"counts\": {\n      \"queuedCommands\": 0,\n      \"oldestQueuedAgeMs\": null,\n      \"busyMarkers\": 0,\n      \"freshBusyMarkers\": 0,\n      \"stalledBusyMarkers\": 0\n    },\n    \"runningToolCalls\": [],\n    \"thresholds\": {\n      \"heartbeatStaleMs\": 3000,\n      \"stuckBusyMs\": 10000,\n      \"expectedCommandMs\": 30000\n    },\n    \"windowProbe\": {\n      \"performed\": false,\n      \"reason\": \"No operating-system window probe is performed: on macOS it needs Accessibility permission, and window titles can contain project or media names. The diagnosis uses only bridge heartbeat and busy-marker timing.\"\n    },\n    \"nextSteps\": [\n      \"The bridge is ready. If an earlier call timed out, check get_last_operations before retrying it.\"\n    ]\n  },\n  \"privacy\": \"Aggregate local bridge state only; no paths, filenames, script contents, project names, or media names are returned.\"\n}"
+        }
+      ],
+      "structuredContent": {
+        "ok": true,
+        "tool": "get_bridge_telemetry",
+        "data": {
+          "schemaVersion": 1,
+          "directoryAccessible": true,
+          "pendingCommands": 0,
+          "pendingResponses": 0,
+          "busyOperations": 0,
+          "oldestPendingAgeMs": null,
+          "heartbeat": {
+            "state": "running",
+            "ageMs": 823.24169921875
+          },
+          "compatibility": {
+            "compatible": true,
+            "boundary": "versioned_command_and_receipt_schema",
+            "commandSchemaVersion": 1,
+            "receiptVersion": 1
+          },
+          "healthy": true,
+          "blocking": {
+            "state": "idle",
+            "reason": "panel_idle",
+            "summary": "The panel heartbeat is live and no command is in flight.",
+            "commandSent": false,
+            "heartbeat": {
+              "state": "running",
+              "ageMs": 823.24169921875
+            },
+            "activeCommand": null,
+            "counts": {
+              "queuedCommands": 0,
+              "oldestQueuedAgeMs": null,
+              "busyMarkers": 0,
+              "freshBusyMarkers": 0,
+              "stalledBusyMarkers": 0
+            },
+            "runningToolCalls": [],
+            "thresholds": {
+              "heartbeatStaleMs": 3000,
+              "stuckBusyMs": 10000,
+              "expectedCommandMs": 30000
+            },
+            "windowProbe": {
+              "performed": false,
+              "reason": "No operating-system window probe is performed: on macOS it needs Accessibility permission, and window titles can contain project or media names. The diagnosis uses only bridge heartbeat and busy-marker timing."
+            },
+            "nextSteps": [
+              "The bridge is ready. If an earlier call timed out, check get_last_operations before retrying it."
+            ]
+          },
+          "privacy": "Aggregate local bridge state only; no paths, filenames, script contents, project names, or media names are returned."
+        }
+      }
+    },
+    "jsonrpc": "2.0",
+    "id": 2
+  }
+}

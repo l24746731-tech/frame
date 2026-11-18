@@ -1,0 +1,91 @@
+General options:
+  --help                                Display this help page
+  -V [ --version ]                      Print program version and exit
+  --log-level arg (=info)               Set verbosity level (trace, debug, 
+                                        info, warn, error, critical, none)
+  --no-progress                         Do not display the progress bar
+  -l [ --list-devices ]                 List the available Vulkan devices 
+                                        (GPUs)
+  -i [ --input ] arg                    Input video file path
+  -o [ --output ] arg                   Output video file path
+  -p [ --processor ] arg                Processor to use (libplacebo, 
+                                        realesrgan, realcugan, rife)
+  -a [ --hwaccel ] arg (=none)          Hardware acceleration method (decoding)
+  -d [ --device ] arg (=0)              Vulkan device index (GPU ID)
+  -b [ --benchmark ]                    Discard processed frames and calculate 
+                                        average FPS; useful for detecting 
+                                        encoder bottlenecks
+
+Encoder options:
+  -c [ --codec ] arg (=libx264)         Output codec
+  --no-copy-streams                     Do not copy audio and subtitle streams
+  --pix-fmt arg                         Output pixel format
+  --bit-rate arg (=0)                   Bitrate in bits per second
+  --rc-buffer-size arg (=0)             Rate control buffer size in bits
+  --rc-min-rate arg (=0)                Minimum rate control
+  --rc-max-rate arg (=0)                Maximum rate control
+  --qmin arg (=-1)                      Minimum quantizer
+  --qmax arg (=-1)                      Maximum quantizer
+  --gop-size arg (=-1)                  Group of pictures structure size
+  --max-b-frames arg (=-1)              Maximum number of B-frames
+  --keyint-min arg (=-1)                Minimum interval between keyframes
+  --refs arg (=-1)                      Number of reference frames
+  --thread-count arg (=0)               Number of threads for encoding
+  --delay arg (=0)                      Delay in milliseconds for encoder
+  -e [ --extra-encoder-option ] arg     Additional AVOption(s) for the encoder 
+                                        (format: -e key=value)
+
+Upscaling options:
+  -w [ --width ] arg                    Output width
+  -h [ --height ] arg                   Output height
+  -s [ --scaling-factor ] arg           Scaling factor
+  -n [ --noise-level ] arg              Noise level
+
+Frame interpolation options:
+  -m [ --frame-rate-mul ] arg           Frame rate multiplier
+  -t [ --scene-thresh ] arg (=100)      Scene detection threshold (20 means 20%
+                                        diff between frames is a scene change)
+
+libplacebo options:
+  --libplacebo-shader arg (=anime4k-v4-a)
+                                        Name/path of the GLSL shader file to 
+                                        use (built-in: anime4k-v4-a, 
+                                        anime4k-v4-a+a, anime4k-v4-b, 
+                                        anime4k-v4-b+b, anime4k-v4-c, 
+                                        anime4k-v4-c+a, anime4k-v4.1-gan)
+
+RealESRGAN options:
+  --realesrgan-model arg (=realesr-animevideov3)
+                                        Name of the RealESRGAN model to use 
+                                        (realesr-animevideov3, 
+                                        realesrgan-plus-anime, realesrgan-plus)
+
+RealCUGAN options:
+  --realcugan-model arg (=models-se)    Name of the RealCUGAN model to use 
+                                        (models-nose, models-pro, models-se)
+  --realcugan-threads arg (=1)          Number of threads to use for RealCUGAN
+  --realcugan-syncgap arg (=3)          Sync gap mode; 0:no sync, 1: accurate 
+                                        sync: 2 = rough sync, 3: very rough 
+                                        sync
+
+RIFE options:
+  --rife-model arg (=rife-v4.6)         Name of the RIFE model to use (rife, 
+                                        rife-HD, rife-UHD, rife-anime, rife-v2,
+                                        rife-v2.3, rife-v2.4, rife-v3.0, 
+                                        rife-v3.1, rife-v4, rife-v4.6, 
+                                        rife-v4.25, rife-v4.25-lite, 
+                                        rife-v4.26)
+  --rife-uhd                            Enable Ultra HD mode
+
+Examples:
+  Upscale an anime video to 4K using libplacebo:
+    video2x -i input.mp4 -o output.mp4 -w 3840 -h 2160 \
+      -p libplacebo --libplacebo-shader anime4k-v4-a+a
+
+  Upscale a film by 4x using RealESRGAN with custom encoder options:
+    video2x -i input.mkv -o output.mkv -s 4 \
+      -p realesrgan --realesrgan-model realesrgan-plus \
+      -c libx264rgb -e crf=17 -e preset=veryslow -e tune=film
+
+  Frame-interpolate a video using RIFE to 4x the original frame rate:
+    video2x -i input.mp4 -o output.mp4 -m 4 -p rife --rife-model rife-v4.6

@@ -1,0 +1,19 @@
+{
+  "verified_at": "2026-11-17T08:29:24+05:30",
+  "file": "Cinematic_Studio_V3_Deliverables.zip",
+  "bytes": 901709867,
+  "size_mib": 859.94,
+  "entries": 109,
+  "integrity": "PASS",
+  "zip_crc_test": "PASS",
+  "sha256": "59df9c76dba0accd0e87b7e7094951c7b4402fbc56b9ec5a04e717fbff495ae1",
+  "updated_members": [
+    "Cinematic_Studio_V3/App_Handoffs/Adobe_Premiere_Pro_2020/Import_Ready/Longform/FINAL_V3_01_Between_Clouds_Directors_Cut.mp4",
+    "Cinematic_Studio_V3/App_Handoffs/DaVinci_Resolve_Studio19/Final_Masters/Longform/FINAL_V3_01_Between_Clouds_Directors_Cut.mp4",
+    "Cinematic_Studio_V3/Final_Masters/Longform_16x9_Final/FINAL_V3_01_Between_Clouds_Directors_Cut.mp4"
+  ],
+  "added_reports": [
+    "Cinematic_Studio_V3/Reports/CFR24_Fix_Notes.md",
+    "Cinematic_Studio_V3/Reports/FRAME_Studio_Completion_Report.md"
+  ]
+}

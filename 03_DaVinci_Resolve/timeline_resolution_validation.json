@@ -1,0 +1,240 @@
+[
+  {
+    "id": "01_The_Way_to_the_Clouds",
+    "expected": [
+      "1920",
+      "1080"
+    ],
+    "actual": [
+      "1920",
+      "1080"
+    ],
+    "fps": 24.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "02_Shillong_After_Dark",
+    "expected": [
+      "1920",
+      "1080"
+    ],
+    "actual": [
+      "1920",
+      "1080"
+    ],
+    "fps": 24.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "03_Monsoon_Miles",
+    "expected": [
+      "1920",
+      "1080"
+    ],
+    "actual": [
+      "1920",
+      "1080"
+    ],
+    "fps": 24.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "04_People_Places_Memories",
+    "expected": [
+      "1920",
+      "1080"
+    ],
+    "actual": [
+      "1920",
+      "1080"
+    ],
+    "fps": 24.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "05_The_Quieter_Side",
+    "expected": [
+      "1920",
+      "1080"
+    ],
+    "actual": [
+      "1920",
+      "1080"
+    ],
+    "fps": 24.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "S01_Meghalaya_in_Motion",
+    "expected": [
+      "1080",
+      "1920"
+    ],
+    "actual": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "S02_Shillong_After_Dark",
+    "expected": [
+      "1080",
+      "1920"
+    ],
+    "actual": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "S03_The_Road_to_the_Hills",
+    "expected": [
+      "1080",
+      "1920"
+    ],
+    "actual": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "S04_Golden_Hour",
+    "expected": [
+      "1080",
+      "1920"
+    ],
+    "actual": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "S05_Friends_on_the_Road",
+    "expected": [
+      "1080",
+      "1920"
+    ],
+    "actual": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "S06_Guwahati_City_Pulse",
+    "expected": [
+      "1080",
+      "1920"
+    ],
+    "actual": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "S07_Monsoon_Mood",
+    "expected": [
+      "1080",
+      "1920"
+    ],
+    "actual": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "S08_Culture_in_Colour",
+    "expected": [
+      "1080",
+      "1920"
+    ],
+    "actual": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "S09_River_Reset",
+    "expected": [
+      "1080",
+      "1920"
+    ],
+    "actual": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "S10_The_Journey_Home",
+    "expected": [
+      "1080",
+      "1920"
+    ],
+    "actual": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "S11_Memories_in_Monochrome",
+    "expected": [
+      "1080",
+      "1920"
+    ],
+    "actual": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "ok": true,
+    "a2Items": 1
+  },
+  {
+    "id": "S12_The_Trip_in_Frames",
+    "expected": [
+      "1080",
+      "1920"
+    ],
+    "actual": [
+      "1080",
+      "1920"
+    ],
+    "fps": 30.0,
+    "ok": true,
+    "a2Items": 1
+  }
+]

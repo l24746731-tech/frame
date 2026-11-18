@@ -1,0 +1,17 @@
+Output: C:\davinci ai\_VideoProductionStudio\Morning\10_Cinematic_Studio_V3\03_Master_Exports\Shorts_9x16_Final\FINAL_V3_S02_Monsoon_In_Motion_Short.mp4
+Segments: 8
+Duration: 24.000s
+Style: adventure
+Music: Epical_Drums_01.mp3
+
+[hevc @ 000002a812c8f4c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000002a812c8e240] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000002a812c90e80] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000002a812fbe480] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000002a812fbd980] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000002a812fc0980] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000002a8131dcf00] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000002a8131dda00] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[hevc @ 000002a8131de8c0] Multiple Dolby Vision RPUs found in one AU. Skipping previous.
+[swscaler @ 000002a838bea880] deprecated pixel format used, make sure you did set range correctly
+[swscaler @ 000002a83c6de1c0] deprecated pixel format used, make sure you did set range correctly

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "S09_River_Reset",
+    "ok": true,
+    "segments_added": 8,
+    "segments_dropped": [],
+    "durationSec": 34.4,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S09_River_Reset\\S09_River_Reset.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S09_River_Reset\\S09_River_Reset.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S09_River_Reset"
+  },
+  {
+    "id": "S10_The_Journey_Home",
+    "ok": true,
+    "segments_added": 9,
+    "segments_dropped": [],
+    "durationSec": 36.9,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S10_The_Journey_Home\\S10_The_Journey_Home.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S10_The_Journey_Home\\S10_The_Journey_Home.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S10_The_Journey_Home"
+  },
+  {
+    "id": "S11_Memories_in_Monochrome",
+    "ok": true,
+    "segments_added": 9,
+    "segments_dropped": [],
+    "durationSec": 35.5,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S11_Memories_in_Monochrome\\S11_Memories_in_Monochrome.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S11_Memories_in_Monochrome\\S11_Memories_in_Monochrome.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S11_Memories_in_Monochrome"
+  },
+  {
+    "id": "S12_The_Trip_in_Frames",
+    "ok": true,
+    "segments_added": 14,
+    "segments_dropped": [],
+    "durationSec": 35.699999999999996,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S12_The_Trip_in_Frames\\S12_The_Trip_in_Frames.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S12_The_Trip_in_Frames\\S12_The_Trip_in_Frames.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S12_The_Trip_in_Frames"
+  }
+]

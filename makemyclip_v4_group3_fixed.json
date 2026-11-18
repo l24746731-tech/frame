@@ -1,0 +1,56 @@
+[
+  {
+    "id": "05_The_Quieter_Side",
+    "ok": true,
+    "segments_added": 26,
+    "segments_dropped": [],
+    "durationSec": 136,
+    "canvas": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 24
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\05_The_Quieter_Side\\05_The_Quieter_Side.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\05_The_Quieter_Side\\05_The_Quieter_Side.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\05_The_Quieter_Side"
+  },
+  {
+    "id": "S01_Meghalaya_in_Motion",
+    "ok": true,
+    "segments_added": 8,
+    "segments_dropped": [],
+    "durationSec": 33.4,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S01_Meghalaya_in_Motion\\S01_Meghalaya_in_Motion.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S01_Meghalaya_in_Motion\\S01_Meghalaya_in_Motion.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S01_Meghalaya_in_Motion"
+  },
+  {
+    "id": "S02_Shillong_After_Dark",
+    "ok": true,
+    "segments_added": 8,
+    "segments_dropped": [],
+    "durationSec": 32.2,
+    "canvas": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    "exportable": true,
+    "outputs": [
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S02_Shillong_After_Dark\\S02_Shillong_After_Dark.fcpxml",
+      "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S02_Shillong_After_Dark\\S02_Shillong_After_Dark.xml"
+    ],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\S02_Shillong_After_Dark"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "01_The_Way_to_the_Clouds",
+    "ok": false,
+    "segments_added": 20,
+    "segments_dropped": [],
+    "durationSec": 103,
+    "canvas": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 24
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\01_The_Way_to_the_Clouds"
+  },
+  {
+    "id": "02_Shillong_After_Dark",
+    "ok": false,
+    "segments_added": 23,
+    "segments_dropped": [],
+    "durationSec": 107.35000000000001,
+    "canvas": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 24
+    },
+    "exportable": true,
+    "outputs": [],
+    "workspace": "C:\\davinci ai\\_VideoProductionStudio\\05_MakeMyClip_v4\\02_Shillong_After_Dark"
+  }
+]

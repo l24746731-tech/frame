@@ -1,0 +1,28 @@
+[
+  {
+    "file": "01_The_Way_to_the_Clouds.mp4",
+    "duration_s": 66.042,
+    "size_bytes": 65118645,
+    "width": 1920,
+    "height": 1080,
+    "fps": "18648/793",
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac",
+    "audio_rate": "48000",
+    "channels": 2
+  },
+  {
+    "file": "S01_Meghalaya_in_Motion.mp4",
+    "duration_s": 27.533,
+    "size_bytes": 39987966,
+    "width": 1080,
+    "height": 1920,
+    "fps": "30/1",
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac",
+    "audio_rate": "48000",
+    "channels": 2
+  }
+]

@@ -1,0 +1,865 @@
+{
+  "status": "completed",
+  "model_url": "https://huggingface.co/Comfy-Org/Frame-Interpolation/resolve/main/frame_interpolation/rife_v4.26.safetensors",
+  "expected_sha256": "151874592c877740e5db11522f4514df569eeafb0a0fcb2696f16e9e8d317c94",
+  "model": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\models\\frame_interpolation\\rife_v4.26.safetensors",
+  "bytes": 22674688,
+  "sha256": "151874592c877740e5db11522f4514df569eeafb0a0fcb2696f16e9e8d317c94",
+  "node_schema": {
+    "VHS_LoadVideoFFmpeg": {
+      "input_order": {
+        "required": [
+          "video",
+          "force_rate",
+          "custom_width",
+          "custom_height",
+          "frame_load_cap",
+          "start_time"
+        ],
+        "optional": [
+          "meta_batch",
+          "vae",
+          "format"
+        ],
+        "hidden": [
+          "force_size",
+          "unique_id"
+        ]
+      },
+      "input": {
+        "required": {
+          "video": [
+            [
+              "Morning_SlowMo_Source.mp4"
+            ]
+          ],
+          "force_rate": [
+            "FLOAT",
+            {
+              "default": 0,
+              "min": 0,
+              "max": 60,
+              "step": 1,
+              "disable": 0
+            }
+          ],
+          "custom_width": [
+            "INT",
+            {
+              "default": 0,
+              "min": 0,
+              "max": 8192,
+              "disable": 0
+            }
+          ],
+          "custom_height": [
+            "INT",
+            {
+              "default": 0,
+              "min": 0,
+              "max": 8192,
+              "disable": 0
+            }
+          ],
+          "frame_load_cap": [
+            "INT",
+            {
+              "default": 0,
+              "min": 0,
+              "max": 9007199254740991,
+              "step": 1,
+              "disable": 0
+            }
+          ],
+          "start_time": [
+            "FLOAT",
+            {
+              "default": 0,
+              "min": 0,
+              "max": 9007199254740991,
+              "step": 0.001,
+              "widgetType": "VHSTIMESTAMP"
+            }
+          ]
+        },
+        "optional": {
+          "meta_batch": [
+            "VHS_BatchManager"
+          ],
+          "vae": [
+            "VAE"
+          ],
+          "format": [
+            [
+              "None",
+              "AnimateDiff",
+              "Mochi",
+              "LTXV",
+              "Hunyuan",
+              "Cosmos",
+              "Wan",
+              "H3"
+            ],
+            {
+              "default": "AnimateDiff",
+              "formats": {
+                "None": {},
+                "AnimateDiff": {
+                  "target_rate": 8,
+                  "dim": [
+                    8,
+                    0,
+                    512,
+                    512
+                  ]
+                },
+                "Mochi": {
+                  "target_rate": 24,
+                  "dim": [
+                    16,
+                    0,
+                    848,
+                    480
+                  ],
+                  "frames": [
+                    6,
+                    1
+                  ]
+                },
+                "LTXV": {
+                  "target_rate": 24,
+                  "dim": [
+                    32,
+                    0,
+                    768,
+                    512
+                  ],
+                  "frames": [
+                    8,
+                    1
+                  ]
+                },
+                "Hunyuan": {
+                  "target_rate": 24,
+                  "dim": [
+                    16,
+                    0,
+                    848,
+                    480
+                  ],
+                  "frames": [
+                    4,
+                    1
+                  ]
+                },
+                "Cosmos": {
+                  "target_rate": 24,
+                  "dim": [
+                    16,
+                    0,
+                    1280,
+                    704
+                  ],
+                  "frames": [
+                    8,
+                    1
+                  ]
+                },
+                "Wan": {
+                  "target_rate": 16,
+                  "dim": [
+                    8,
+                    0,
+                    832,
+                    480
+                  ],
+                  "frames": [
+                    4,
+                    1
+                  ]
+                },
+                "H3": {
+                  "target_rate": 24,
+                  "dim": [
+                    32,
+                    0,
+                    1344,
+                    768
+                  ],
+                  "frames": [
+                    17,
+                    5
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "hidden": {
+          "force_size": "STRING",
+          "unique_id": "UNIQUE_ID"
+        }
+      },
+      "output": [
+        "IMAGE",
+        "MASK",
+        "AUDIO",
+        "VHS_VIDEOINFO"
+      ],
+      "output_name": [
+        "IMAGE",
+        "mask",
+        "audio",
+        "video_info"
+      ]
+    },
+    "FrameInterpolationModelLoader": {
+      "input_order": {
+        "required": [
+          "model_name"
+        ]
+      },
+      "input": {
+        "required": {
+          "model_name": [
+            "COMBO",
+            {
+              "tooltip": "Select a frame interpolation model to load. Models must be placed in the 'frame_interpolation' folder.",
+              "multiselect": false,
+              "options": [
+                "rife_v4.26.safetensors"
+              ]
+            }
+          ]
+        }
+      },
+      "output": [
+        "INTERP_MODEL"
+      ],
+      "output_name": [
+        "INTERP_MODEL"
+      ]
+    },
+    "FrameInterpolate": {
+      "input_order": {
+        "required": [
+          "interp_model",
+          "images",
+          "multiplier"
+        ]
+      },
+      "input": {
+        "required": {
+          "interp_model": [
+            "INTERP_MODEL",
+            {}
+          ],
+          "images": [
+            "IMAGE",
+            {}
+          ],
+          "multiplier": [
+            "INT",
+            {
+              "default": 2,
+              "min": 2,
+              "max": 16
+            }
+          ]
+        }
+      },
+      "output": [
+        "IMAGE"
+      ],
+      "output_name": [
+        "IMAGE"
+      ]
+    },
+    "VHS_VideoCombine": {
+      "input_order": {
+        "required": [
+          "images",
+          "frame_rate",
+          "loop_count",
+          "filename_prefix",
+          "format",
+          "pingpong",
+          "save_output"
+        ],
+        "optional": [
+          "audio",
+          "meta_batch",
+          "vae"
+        ],
+        "hidden": [
+          "prompt",
+          "extra_pnginfo",
+          "unique_id"
+        ]
+      },
+      "input": {
+        "required": {
+          "images": [
+            "IMAGE"
+          ],
+          "frame_rate": [
+            "FLOAT",
+            {
+              "default": 8,
+              "min": 1,
+              "step": 1
+            }
+          ],
+          "loop_count": [
+            "INT",
+            {
+              "default": 0,
+              "min": 0,
+              "max": 100,
+              "step": 1
+            }
+          ],
+          "filename_prefix": [
+            "STRING",
+            {
+              "default": "AnimateDiff"
+            }
+          ],
+          "format": [
+            [
+              "image/gif",
+              "image/webp",
+              "video/16bit-png",
+              "video/8bit-png",
+              "video/av1-webm",
+              "video/ffmpeg-gif",
+              "video/ffv1-mkv",
+              "video/h264-mp4",
+              "video/h265-mp4",
+              "video/nvenc_av1-mp4",
+              "video/nvenc_h264-mp4",
+              "video/nvenc_hevc-mp4",
+              "video/ProRes",
+              "video/webm"
+            ],
+            {
+              "formats": {
+                "video/av1-webm": [
+                  [
+                    "pix_fmt",
+                    [
+                      "yuv420p10le",
+                      "yuv420p"
+                    ]
+                  ],
+                  [
+                    "crf",
+                    "INT",
+                    {
+                      "default": 23,
+                      "min": 0,
+                      "max": 100,
+                      "step": 1
+                    }
+                  ],
+                  [
+                    "input_color_depth",
+                    [
+                      "8bit",
+                      "16bit"
+                    ]
+                  ],
+                  [
+                    "save_metadata",
+                    "BOOLEAN",
+                    {
+                      "default": true
+                    }
+                  ]
+                ],
+                "video/ffmpeg-gif": [
+                  [
+                    "dither",
+                    [
+                      "bayer",
+                      "heckbert",
+                      "floyd_steinberg",
+                      "sierra2",
+                      "sierra2_4a",
+                      "sierra3",
+                      "burkes",
+                      "atkinson",
+                      "none"
+                    ],
+                    {
+                      "default": "sierra2_4a"
+                    },
+                    "[0:v] split [a][b]; [a] palettegen=reserve_transparent=on:transparency_color=ffffff [p]; [b][p] paletteuse=dither=$val"
+                  ]
+                ],
+                "video/ffv1-mkv": [
+                  [
+                    "level",
+                    [
+                      "0",
+                      "1",
+                      "3"
+                    ],
+                    {
+                      "default": "3"
+                    }
+                  ],
+                  [
+                    "coder",
+                    [
+                      "0",
+                      "1",
+                      "2"
+                    ],
+                    {
+                      "default": "1"
+                    }
+                  ],
+                  [
+                    "context",
+                    [
+                      "0",
+                      "1"
+                    ],
+                    {
+                      "default": "1"
+                    }
+                  ],
+                  [
+                    "gop_size",
+                    "INT",
+                    {
+                      "default": 1,
+                      "min": 1,
+                      "max": 300,
+                      "step": 1
+                    }
+                  ],
+                  [
+                    "slices",
+                    [
+                      "4",
+                      "6",
+                      "9",
+                      "12",
+                      "16",
+                      "20",
+                      "24",
+                      "30"
+                    ],
+                    {
+                      "default": "16"
+                    }
+                  ],
+                  [
+                    "slicecrc",
+                    [
+                      "0",
+                      "1"
+                    ],
+                    {
+                      "default": "1"
+                    }
+                  ],
+                  [
+                    "pix_fmt",
+                    [
+                      "rgba64le",
+                      "bgra",
+                      "yuv420p",
+                      "yuv422p",
+                      "yuv444p",
+                      "yuva420p",
+                      "yuva422p",
+                      "yuva444p",
+                      "yuv420p10le",
+                      "yuv422p10le",
+                      "yuv444p10le",
+                      "yuv420p12le",
+                      "yuv422p12le",
+                      "yuv444p12le",
+                      "yuv420p14le",
+                      "yuv422p14le",
+                      "yuv444p14le",
+                      "yuv420p16le",
+                      "yuv422p16le",
+                      "yuv444p16le",
+                      "gray",
+                      "gray10le",
+                      "gray12le",
+                      "gray16le"
+                    ],
+                    {
+                      "default": "rgba64le"
+                    }
+                  ],
+                  [
+                    "save_metadata",
+                    "BOOLEAN",
+                    {
+                      "default": true
+                    }
+                  ],
+                  [
+                    "trim_to_audio",
+                    "BOOLEAN",
+                    {
+                      "default": false
+                    }
+                  ]
+                ],
+                "video/h264-mp4": [
+                  [
+                    "pix_fmt",
+                    [
+                      "yuv420p",
+                      "yuv420p10le"
+                    ]
+                  ],
+                  [
+                    "crf",
+                    "INT",
+                    {
+                      "default": 19,
+                      "min": 0,
+                      "max": 100,
+                      "step": 1
+                    }
+                  ],
+                  [
+                    "save_metadata",
+                    "BOOLEAN",
+                    {
+                      "default": true
+                    }
+                  ],
+                  [
+                    "trim_to_audio",
+                    "BOOLEAN",
+                    {
+                      "default": false
+                    }
+                  ]
+                ],
+                "video/h265-mp4": [
+                  [
+                    "pix_fmt",
+                    [
+                      "yuv420p10le",
+                      "yuv420p"
+                    ]
+                  ],
+                  [
+                    "crf",
+                    "INT",
+                    {
+                      "default": 22,
+                      "min": 0,
+                      "max": 100,
+                      "step": 1
+                    }
+                  ],
+                  [
+                    "save_metadata",
+                    "BOOLEAN",
+                    {
+                      "default": true
+                    }
+                  ]
+                ],
+                "video/nvenc_av1-mp4": [
+                  [
+                    "pix_fmt",
+                    [
+                      "yuv420p",
+                      "p010le"
+                    ]
+                  ],
+                  [
+                    "bitrate",
+                    "INT",
+                    {
+                      "default": 10,
+                      "min": 1,
+                      "max": 999,
+                      "step": 1
+                    }
+                  ],
+                  [
+                    "megabit",
+                    "BOOLEAN",
+                    {
+                      "default": true
+                    }
+                  ],
+                  [
+                    "save_metadata",
+                    "BOOLEAN",
+                    {
+                      "default": true
+                    }
+                  ]
+                ],
+                "video/nvenc_h264-mp4": [
+                  [
+                    "pix_fmt",
+                    [
+                      "yuv420p",
+                      "p010le"
+                    ]
+                  ],
+                  [
+                    "bitrate",
+                    "INT",
+                    {
+                      "default": 10,
+                      "min": 1,
+                      "max": 999,
+                      "step": 1
+                    }
+                  ],
+                  [
+                    "megabit",
+                    "BOOLEAN",
+                    {
+                      "default": true
+                    }
+                  ],
+                  [
+                    "save_metadata",
+                    "BOOLEAN",
+                    {
+                      "default": true
+                    }
+                  ]
+                ],
+                "video/nvenc_hevc-mp4": [
+                  [
+                    "pix_fmt",
+                    [
+                      "yuv420p",
+                      "p010le"
+                    ]
+                  ],
+                  [
+                    "bitrate",
+                    "INT",
+                    {
+                      "default": 10,
+                      "min": 1,
+                      "max": 999,
+                      "step": 1
+                    }
+                  ],
+                  [
+                    "megabit",
+                    "BOOLEAN",
+                    {
+                      "default": true
+                    }
+                  ],
+                  [
+                    "save_metadata",
+                    "BOOLEAN",
+                    {
+                      "default": true
+                    }
+                  ]
+                ],
+                "video/ProRes": [
+                  [
+                    "profile",
+                    [
+                      "lt",
+                      "standard",
+                      "hq",
+                      "4444",
+                      "4444xq"
+                    ],
+                    {
+                      "default": "hq"
+                    }
+                  ]
+                ],
+                "video/webm": [
+                  [
+                    "pix_fmt",
+                    [
+                      "yuv420p",
+                      "yuva420p"
+                    ]
+                  ],
+                  [
+                    "crf",
+                    "INT",
+                    {
+                      "default": 20,
+                      "min": 0,
+                      "max": 100,
+                      "step": 1
+                    }
+                  ],
+                  [
+                    "save_metadata",
+                    "BOOLEAN",
+                    {
+                      "default": true
+                    }
+                  ],
+                  [
+                    "trim_to_audio",
+                    "BOOLEAN",
+                    {
+                      "default": false
+                    }
+                  ]
+                ],
+                "image/webp": [
+                  [
+                    "lossless",
+                    "BOOLEAN",
+                    {
+                      "default": true
+                    }
+                  ]
+                ]
+              }
+            }
+          ],
+          "pingpong": [
+            "BOOLEAN",
+            {
+              "default": false
+            }
+          ],
+          "save_output": [
+            "BOOLEAN",
+            {
+              "default": true
+            }
+          ]
+        },
+        "optional": {
+          "audio": [
+            "AUDIO"
+          ],
+          "meta_batch": [
+            "VHS_BatchManager"
+          ],
+          "vae": [
+            "VAE"
+          ]
+        },
+        "hidden": {
+          "prompt": "PROMPT",
+          "extra_pnginfo": "EXTRA_PNGINFO",
+          "unique_id": "UNIQUE_ID"
+        }
+      },
+      "output": [
+        "VHS_FILENAMES"
+      ],
+      "output_name": [
+        "Filenames"
+      ]
+    }
+  },
+  "loader_options": [
+    "COMBO",
+    {
+      "tooltip": "Select a frame interpolation model to load. Models must be placed in the 'frame_interpolation' folder.",
+      "multiselect": false,
+      "options": [
+        "rife_v4.26.safetensors"
+      ]
+    }
+  ],
+  "source": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\09_Exports\\FFmpeg_StudioEngine\\Longform_16x9\\03_Monsoon_Miles.mp4",
+  "test_input": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\input\\Morning_RIFE_Test_Source.mp4",
+  "workflow": {
+    "1": {
+      "class_type": "VHS_LoadVideoFFmpeg",
+      "inputs": {
+        "video": "Morning_RIFE_Test_Source.mp4",
+        "force_rate": 30.0,
+        "custom_width": 1280,
+        "custom_height": 720,
+        "frame_load_cap": 120,
+        "start_time": 0.0,
+        "format": "None"
+      }
+    },
+    "2": {
+      "class_type": "FrameInterpolationModelLoader",
+      "inputs": {
+        "model_name": "rife_v4.26.safetensors"
+      }
+    },
+    "3": {
+      "class_type": "FrameInterpolate",
+      "inputs": {
+        "interp_model": [
+          "2",
+          0
+        ],
+        "images": [
+          "1",
+          0
+        ],
+        "multiplier": 2
+      }
+    },
+    "4": {
+      "class_type": "VHS_VideoCombine",
+      "inputs": {
+        "images": [
+          "3",
+          0
+        ],
+        "frame_rate": 30.0,
+        "loop_count": 0,
+        "filename_prefix": "Morning/VFX_RIFE_SlowMotion_2x",
+        "format": "video/nvenc_h264-mp4",
+        "pix_fmt": "yuv420p",
+        "bitrate": 15,
+        "megabit": true,
+        "save_metadata": true,
+        "pingpong": false,
+        "save_output": true
+      }
+    }
+  },
+  "prompt_id": "6150fb24-9a15-493c-a147-8706badd2e43",
+  "queued_at": "2026-11-17T01:07:02",
+  "comfy_output": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\ComfyUI\\output\\Morning\\VFX_RIFE_SlowMotion_2x_00001.mp4",
+  "silent_interpolation_output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\05_VFX_and_Generative\\Frame_Generated\\Morning_RIFE_SlowMotion_2x_silent.mp4",
+  "final_slowmotion_output": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\05_VFX_and_Generative\\Frame_Generated\\Morning_RIFE_SlowMotion_2x.mp4",
+  "final_bytes": 16331883,
+  "final_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "avg_frame_rate": "30/1"
+      },
+      {
+        "codec_type": "audio",
+        "avg_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "7.966667"
+    }
+  },
+  "expected_input_frames": 120,
+  "expected_output_frames": 239,
+  "finished_at": "2026-11-17T01:07:21"
+}

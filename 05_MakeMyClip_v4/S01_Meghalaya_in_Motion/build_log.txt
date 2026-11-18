@@ -1,0 +1,370 @@
+## new rc=0
+{
+  "created": true,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30
+}
+
+
+## title rc=0
+{
+  "added": "text",
+  "clipId": "clip_24baf96e",
+  "trackId": "v0",
+  "startSec": 0
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_87a2330a",
+  "mediaId": "m_be5e7664e216",
+  "trackId": "v0",
+  "startSec": 2.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_24baf96e",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_d91bff3f",
+  "mediaId": "m_c10e92152fe7",
+  "trackId": "v0",
+  "startSec": 6.5
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_87a2330a",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_4591e7d8",
+  "mediaId": "m_db864d95e171",
+  "trackId": "v0",
+  "startSec": 10.1
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_d91bff3f",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_eb2d1fa3",
+  "mediaId": "m_19bc934276db",
+  "trackId": "v0",
+  "startSec": 14.1
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_4591e7d8",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_7b666b7c",
+  "mediaId": "m_bb6002ca6a34",
+  "trackId": "v0",
+  "startSec": 17.6
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_eb2d1fa3",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_15f8d35e",
+  "mediaId": "m_2693efd1a76d",
+  "trackId": "v0",
+  "startSec": 21.4
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_7b666b7c",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_f2cd1b62",
+  "mediaId": "m_42a7d42592be",
+  "trackId": "v0",
+  "startSec": 24.6
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_15f8d35e",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## add rc=0
+{
+  "added": "media",
+  "clipId": "clip_cd648534",
+  "mediaId": "m_ee27ec6f22c3",
+  "trackId": "v0",
+  "startSec": 27.8
+}
+
+
+## transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_f2cd1b62",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## end rc=0
+{
+  "added": "text",
+  "clipId": "clip_a8e01923",
+  "trackId": "v0",
+  "startSec": 31
+}
+
+
+## end_transition rc=0
+{
+  "added": "transition",
+  "afterClipId": "clip_cd648534",
+  "kind": "fade",
+  "trackId": "v0"
+}
+
+
+## show rc=0
+{
+  "rev": 40,
+  "durationSec": 33.4,
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "exportable": true,
+  "blockers": [],
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "muted": false,
+      "clips": [
+        {
+          "id": "clip_24baf96e",
+          "kind": "text",
+          "startSec": 0,
+          "endSec": 2.5,
+          "durationSec": 2.5,
+          "label": "MEGHALAYA IN MOTION"
+        },
+        {
+          "id": "clip_87a2330a",
+          "kind": "media",
+          "startSec": 2.5,
+          "endSec": 6.5,
+          "durationSec": 4,
+          "label": "m_be5e7664e216"
+        },
+        {
+          "id": "clip_d91bff3f",
+          "kind": "media",
+          "startSec": 6.5,
+          "endSec": 10.1,
+          "durationSec": 3.5999999999999996,
+          "label": "m_c10e92152fe7"
+        },
+        {
+          "id": "clip_4591e7d8",
+          "kind": "media",
+          "startSec": 10.1,
+          "endSec": 14.1,
+          "durationSec": 4,
+          "label": "m_db864d95e171"
+        },
+        {
+          "id": "clip_eb2d1fa3",
+          "kind": "media",
+          "startSec": 14.1,
+          "endSec": 17.6,
+          "durationSec": 3.5,
+          "label": "m_19bc934276db"
+        },
+        {
+          "id": "clip_7b666b7c",
+          "kind": "media",
+          "startSec": 17.6,
+          "endSec": 21.400000000000002,
+          "durationSec": 3.8,
+          "label": "m_bb6002ca6a34"
+        },
+        {
+          "id": "clip_15f8d35e",
+          "kind": "media",
+          "startSec": 21.4,
+          "endSec": 24.599999999999998,
+          "durationSec": 3.2,
+          "label": "m_2693efd1a76d"
+        },
+        {
+          "id": "clip_f2cd1b62",
+          "kind": "media",
+          "startSec": 24.6,
+          "endSec": 27.8,
+          "durationSec": 3.2,
+          "label": "m_42a7d42592be"
+        },
+        {
+          "id": "clip_cd648534",
+          "kind": "media",
+          "startSec": 27.8,
+          "endSec": 31,
+          "durationSec": 3.2,
+          "label": "m_ee27ec6f22c3"
+        },
+        {
+          "id": "clip_a8e01923",
+          "kind": "text",
+          "startSec": 31,
+          "endSec": 33.4,
+          "durationSec": 2.4,
+          "label": "GO WHERE THE ROAD TAKES YOU"
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_15f8d35e",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_24baf96e",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_4591e7d8",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_7b666b7c",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_87a2330a",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_cd648534",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_d91bff3f",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_eb2d1fa3",
+          "kind": "fade",
+          "durationSec": 0.28
+        },
+        {
+          "afterClipId": "clip_f2cd1b62",
+          "kind": "fade",
+          "durationSec": 0.28
+        }
+      ]
+    }
+  ]
+}
+
+
+## still_duration_patch rc=0
+Extended 6 still-image source references to 6 seconds
+
+## fcpxml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S01_Meghalaya_in_Motion\\S01_Meghalaya_in_Motion.fcpxml",
+  "format": "fcpxml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\DaVinci\\S01_Meghalaya_in_Motion\\S01_Meghalaya_in_Motion.fcpxml"
+  ],
+  "durationSec": 31,
+  "notes": [
+    "Text background boxes aren't carried: Basic Title has no box, so captions and titles show without theirs. Add one in the editor."
+  ]
+}
+
+
+## xmeml rc=0
+{
+  "exported": "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S01_Meghalaya_in_Motion\\S01_Meghalaya_in_Motion.xml",
+  "format": "xmeml",
+  "files": [
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S01_Meghalaya_in_Motion\\S01_Meghalaya_in_Motion.xml",
+    "C:\\davinci ai\\_VideoProductionStudio\\07_Project_Files\\Premiere\\S01_Meghalaya_in_Motion\\S01_Meghalaya_in_Motion.srt"
+  ],
+  "durationSec": 31,
+  "notes": [
+    "Text clips on the picture track become a background-color matte; their words are in the SRT captions.",
+    "A transition between a clip with sound and one without isn't carried on that track.",
+    "Text is written as SRT captions next to the XML (words and timing only — not color, size, position or background). Import the .srt into the editor and put it on a caption or subtitle track."
+  ]
+}

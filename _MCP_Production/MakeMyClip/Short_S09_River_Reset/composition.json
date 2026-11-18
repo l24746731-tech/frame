@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "rev": 2,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "black",
+  "tracks": [
+    {
+      "id": "v0",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "media",
+          "id": "clip_001",
+          "startSec": 0,
+          "effects": [],
+          "mediaId": "m_45939c1d2b7e",
+          "sourceInSec": 0,
+          "sourceOutSec": 4
+        },
+        {
+          "kind": "media",
+          "id": "clip_002",
+          "startSec": 4,
+          "effects": [],
+          "mediaId": "m_3a292a1bb188",
+          "sourceInSec": 10,
+          "sourceOutSec": 14
+        },
+        {
+          "kind": "media",
+          "id": "clip_003",
+          "startSec": 8,
+          "effects": [],
+          "mediaId": "m_60340fe392d6",
+          "sourceInSec": 1,
+          "sourceOutSec": 5
+        },
+        {
+          "kind": "media",
+          "id": "clip_004",
+          "startSec": 12,
+          "effects": [],
+          "mediaId": "m_675823cba504",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_005",
+          "startSec": 15.5,
+          "effects": [],
+          "mediaId": "m_d09f1a1efee8",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_006",
+          "startSec": 19,
+          "effects": [],
+          "mediaId": "m_d1ba8908a71d",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_007",
+          "startSec": 22.5,
+          "effects": [],
+          "mediaId": "m_8a95c0042859",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.5
+        },
+        {
+          "kind": "media",
+          "id": "clip_008",
+          "startSec": 26,
+          "effects": [],
+          "mediaId": "m_81318189eb48",
+          "sourceInSec": 0,
+          "sourceOutSec": 3.5
+        }
+      ],
+      "transitions": [
+        {
+          "afterClipId": "clip_001",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_002",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_003",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_004",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_005",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_006",
+          "kind": "fade",
+          "durationSec": 0.3
+        },
+        {
+          "afterClipId": "clip_007",
+          "kind": "fade",
+          "durationSec": 0.3
+        }
+      ],
+      "muted": false
+    },
+    {
+      "id": "t1",
+      "kind": "video",
+      "clips": [
+        {
+          "kind": "text",
+          "id": "opening_title",
+          "startSec": 0.6,
+          "effects": [],
+          "text": "RIVER RESET",
+          "durationSec": 3.2,
+          "style": {
+            "fontSize": 64,
+            "color": "#ffffff",
+            "background": "#000000@0.28",
+            "anchor": "top-center"
+          }
+        },
+        {
+          "kind": "text",
+          "id": "closing_tagline",
+          "startSec": 26.7,
+          "effects": [],
+          "text": "BREATHE IT IN",
+          "durationSec": 2.4,
+          "style": {
+            "fontSize": 28,
+            "color": "#ffffff",
+            "background": "#000000@0.25",
+            "anchor": "bottom-center"
+          }
+        }
+      ],
+      "transitions": [],
+      "muted": false
+    }
+  ]
+}

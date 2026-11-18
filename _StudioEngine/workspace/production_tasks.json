@@ -1,0 +1,70 @@
+﻿{
+    "created_at":  "2026-11-16T16:03:26.6776870+05:30",
+    "tasks":  [
+                  {
+                      "id":  "STUDIO-001",
+                      "owner":  "Generative Agent",
+                      "stage":  "install",
+                      "priority":  "high",
+                      "title":  "Finish Wan 2.2 official model weights",
+                      "status":  "in_progress"
+                  },
+                  {
+                      "id":  "STUDIO-002",
+                      "owner":  "Scene Agent",
+                      "stage":  "install",
+                      "priority":  "high",
+                      "title":  "Finish Ollama Qwen3-VL 4B model pull",
+                      "status":  "in_progress"
+                  },
+                  {
+                      "id":  "STUDIO-003",
+                      "owner":  "Ingest Agent",
+                      "stage":  "test",
+                      "priority":  "high",
+                      "title":  "Validate media ingest and scene detection on a sample",
+                      "status":  "todo"
+                  },
+                  {
+                      "id":  "STUDIO-004",
+                      "owner":  "Scene Agent",
+                      "stage":  "test",
+                      "priority":  "medium",
+                      "title":  "Add and validate faster-whisper CPU transcript pipeline",
+                      "status":  "in_progress"
+                  },
+                  {
+                      "id":  "STUDIO-005",
+                      "owner":  "Production Director",
+                      "stage":  "integration",
+                      "priority":  "high",
+                      "title":  "Register local Studio MCP in CoWork OS without editing app databases",
+                      "status":  "todo"
+                  },
+                  {
+                      "id":  "STUDIO-006",
+                      "owner":  "Generative Agent",
+                      "stage":  "integration",
+                      "priority":  "high",
+                      "title":  "Smoke-test CoWork ComfyUI MCP local connector",
+                      "status":  "todo"
+                  },
+                  {
+                      "id":  "STUDIO-007",
+                      "owner":  "QC Agent",
+                      "stage":  "validation",
+                      "priority":  "high",
+                      "title":  "Validate EDL proposal and output QC gates",
+                      "status":  "todo"
+                  },
+                  {
+                      "id":  "STUDIO-008",
+                      "owner":  "Production Director",
+                      "stage":  "safety",
+                      "priority":  "critical",
+                      "title":  "Keep DaVinci Resolve unopened and untouched",
+                      "status":  "locked"
+                  }
+              ],
+    "task_tracker":  "local_json_until_pre-authorised_Linear_key"
+}
