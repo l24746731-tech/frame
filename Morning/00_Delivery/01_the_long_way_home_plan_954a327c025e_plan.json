@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "intent": {
+    "target_duration": 300.0,
+    "profile": "cinematic_travel",
+    "user_prompt": "Create a polished 16:9 cinematic travel film from the existing source footage. Build a coherent journey with a visually arresting cold open, clear orientation, progression through movement and place, intimate details, one emotional centre, a visual payoff and a calm final image. Prefer strong establishing shots, purposeful movement, matching geography and light continuity, and varied shot scales. Do not invent locations, events, dialogue or people. Do not use unsupported transcript claims. Preserve natural sound where it contributes to the scene; avoid repetitive shots, excessive transitions and generic montage filler. Make the cut feel authored, not like an automatic slideshow.",
+    "outline": [
+      "Cold open",
+      "Departure and orientation",
+      "The journey unfolds",
+      "Places and details",
+      "The emotional centre",
+      "The high point",
+      "Quiet return and closing image"
+    ],
+    "captions": null,
+    "caption_format": null,
+    "subtitles": null,
+    "music_dir": null,
+    "canvas": "16:9"
+  },
+  "story": {
+    "concept": "A slow-paced, visually rich cinematic travel film that captures the essence of a journey through various locations, blending natural beauty with intimate moments and emotional depth.",
+    "tone": "mood-driven"
+  },
+  "clips": [
+    {
+      "segment_id": "seg_24ed143ba7dd",
+      "source_in": 0.0,
+      "source_out": 4.598,
+      "story_beat": "Places and details",
+      "audio": {
+        "mode": "original",
+        "gain_db": 0.0
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.0
+      },
+      "caption": null,
+      "subtitles": [],
+      "reason": "Establishes the historical setting with dramatic lighting and architectural details."
+    },
+    {
+      "segment_id": "seg_bcd41f5d414c",
+      "source_in": 14.98,
+      "source_out": 26.13,
+      "story_beat": "The journey unfolds",
+      "audio": {
+        "mode": "original",
+        "gain_db": 0.0
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.0
+      },
+      "caption": null,
+      "subtitles": [],
+      "reason": "Transitions to a calm and natural scene, setting up the emotional journey."
+    },
+    {
+      "segment_id": "seg_c8c0cfa018fa",
+      "source_in": 175.09,
+      "source_out": 189.678,
+      "story_beat": "The emotional centre",
+      "audio": {
+        "mode": "original",
+        "gain_db": 0.0
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.0
+      },
+      "caption": null,
+      "subtitles": [],
+      "reason": "Highlights a focused and collaborative workspace, reaching the emotional peak."
+    },
+    {
+      "segment_id": "seg_e3ea6a929054",
+      "source_in": 222.88,
+      "source_out": 237.736,
+      "story_beat": "Quiet return and closing image",
+      "audio": {
+        "mode": "original",
+        "gain_db": 0.0
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.0
+      },
+      "caption": null,
+      "subtitles": [],
+      "reason": "Concludes with a serene and peaceful scene, tying back to the emotional journey."
+    },
+    {
+      "segment_id": "seg_d0f99f47299d",
+      "source_in": 0.0,
+      "source_out": 2.365,
+      "story_beat": "The high point",
+      "audio": {
+        "mode": "original",
+        "gain_db": 0.0
+      },
+      "transition": {
+        "type": "cut",
+        "duration": 0.0
+      },
+      "caption": null,
+      "subtitles": [],
+      "reason": "Revisits the majestic building to create a sense of closure and continuity."
+    }
+  ],
+  "music": null
+}

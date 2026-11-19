@@ -3,6 +3,7 @@
 Bypasses the full 230-segment reanalysis loop and directly utilizes the
 persisted 89 hero visual annotations and 58 audio transcripts to generate,
 finish, and master Film 01: THE LONG WAY HOME (300s / 16:9 / 1920x1080).
+Copies the completed master MP4 to the user's Downloads directory.
 """
 
 from __future__ import annotations
@@ -10,6 +11,7 @@ from __future__ import annotations
 import asyncio
 import json
 import os
+import shutil
 import subprocess
 import sys
 import time
@@ -47,6 +49,8 @@ from aidirector.timeline.validate import validate_edit_plan
 DB_PATH = ENGINE / "workspace" / "AI_Director" / "media_memory.sqlite3"
 OUT_DIR = Path(r"C:\davinci ai\_VideoProductionStudio\Morning\00_Delivery")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
+
+DOWNLOADS_DIR = Path(os.path.expanduser(r"~\Downloads"))
 
 FFMPEG = Path(r"C:\Users\AMITH REDDY YANALA\AppData\Local\Microsoft\WinGet\Links\ffmpeg.exe")
 FFPROBE = Path(r"C:\Users\AMITH REDDY YANALA\AppData\Local\Microsoft\WinGet\Links\ffprobe.exe")
@@ -88,6 +92,11 @@ def progress_callback(phase: str, **kwargs):
 async def main():
     print("=== STARTING DIRECT EDITORIAL ASSEMBLY FOR FILM 01: THE LONG WAY HOME ===")
     config = load_config(AI_DIR / "config" / "local.yaml")
+    
+    # Use qwen2.5-coder:7b for fast, 100% compliant JSON generation without thinking tag issues
+    config.models.director.model = "qwen2.5-coder:7b"
+    config.models.director.extra["request_timeout"] = 180
+    config.models.director.extra["max_new_tokens"] = 2048
     
     # Ensure director profiles dir is absolute
     config.director.profiles_dir = AI_DIR / "config" / "director_profiles"
@@ -152,15 +161,21 @@ async def main():
         subprocess.check_call(cmd)
         print(f"=== FILM 01 MASTER DELIVERY COMPLETE: {master_output} ===")
 
+        # Copy to Downloads folder as requested by user
+        downloads_target = DOWNLOADS_DIR / master_output.name
+        print(f"Copying master to Downloads folder: {downloads_target}...")
+        shutil.copy2(master_output, downloads_target)
+        print(f"Successfully uploaded to Downloads: {downloads_target} ({os.path.getsize(downloads_target)} bytes)")
+
         # Run verification probe
         probe_cmd = [
             str(FFPROBE), "-v", "error",
             "-show_entries", "format=duration,size,bit_rate:stream=codec_type,codec_name,width,height,r_frame_rate",
             "-of", "json",
-            str(master_output),
+            str(downloads_target),
         ]
         probe_out = json.loads(subprocess.check_output(probe_cmd).decode())
-        print("Master Verification Probe:", json.dumps(probe_out, indent=2))
+        print("Master Verification Probe (Downloads):", json.dumps(probe_out, indent=2))
 
     finally:
         conn.close()
