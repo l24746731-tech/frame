@@ -41,11 +41,18 @@ def create_app(config: AppConfig):
     _warm_ssl()
 
     from .api.routes import router
+    from ..studio.api_routes import studio_router
 
     ensure_dirs(config)
     app = FastAPI(title="AI Director", docs_url="/api/docs")
     app.state.config = config
     app.include_router(router)
+    app.include_router(studio_router)
+
+    @app.get("/studio", include_in_schema=False)
+    def studio_dashboard():
+        from ..studio.api_routes import DASHBOARD_HTML
+        return FileResponse(DASHBOARD_HTML, media_type="text/html")
 
     @app.get("/", include_in_schema=False)
     def index() -> FileResponse:

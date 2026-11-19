@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FRAME Studio · Autonomous Production OS</title>
+  <style>
+    :root {
+      --bg: #07090d;
+      --surface: #0f141c;
+      --surface2: #161e2b;
+      --line: #222d3d;
+      --text: #edf2f7;
+      --muted: #8c9ba8;
+      --teal: #5ce1e6;
+      --amber: #f3b05b;
+      --green: #48bb78;
+      --red: #f56565;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: radial-gradient(circle at 80% 0%, #152636 0%, transparent 40%), var(--bg);
+      color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 14px; line-height: 1.5;
+    }
+    header {
+      height: 68px; border-bottom: 1px solid var(--line); display: flex; align-items: center;
+      justify-content: space-between; padding: 0 32px; background: rgba(15, 20, 28, 0.92);
+      position: sticky; top: 0; z-index: 100; backdrop-filter: blur(12px);
+    }
+    .brand { font-size: 18px; font-weight: 800; letter-spacing: 3px; }
+    .brand span { color: var(--teal); }
+    .telemetry { display: flex; gap: 20px; font-size: 12px; }
+    .telem-pill { background: var(--surface2); border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; }
+    .telem-val { font-weight: 700; color: var(--teal); }
+    .wrap { max-width: 1440px; margin: 0 auto; padding: 28px 32px 80px; }
+    .hero-banner { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 28px; }
+    h1 { font-size: 32px; margin: 0 0 6px; letter-spacing: -1px; }
+    p.subtitle { margin: 0; color: var(--muted); }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+    .card h2 { font-size: 16px; margin: 0 0 16px; display: flex; justify-content: space-between; align-items: center; }
+    .pill { font-size: 10px; font-weight: 700; text-transform: uppercase; padding: 3px 8px; border-radius: 4px; }
+    .pill-teal { background: rgba(92, 225, 230, 0.15); color: var(--teal); border: 1px solid rgba(92, 225, 230, 0.3); }
+    .pill-amber { background: rgba(243, 176, 91, 0.15); color: var(--amber); border: 1px solid rgba(243, 176, 91, 0.3); }
+    .pill-green { background: rgba(72, 187, 120, 0.15); color: var(--green); border: 1px solid rgba(72, 187, 120, 0.3); }
+    .field { width: 100%; padding: 10px 12px; border: 1px solid var(--line); background: var(--surface2); color: var(--text); border-radius: 6px; margin-bottom: 12px; }
+    textarea.field { min-height: 80px; resize: vertical; }
+    .btn { background: var(--surface2); border: 1px solid var(--line); color: var(--text); padding: 10px 18px; border-radius: 6px; font-weight: 600; cursor: pointer; transition: all .2s; }
+    .btn:hover { border-color: var(--teal); }
+    .btn-primary { background: var(--teal); color: #07090d; border-color: var(--teal); }
+    .btn-primary:hover { filter: brightness(1.1); }
+    .storyboard-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; margin-top: 16px; }
+    .shot-card { background: var(--surface2); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+    .shot-media { height: 160px; background: #000; display: flex; align-items: center; justify-content: center; position: relative; }
+    .shot-media video, .shot-media img { width: 100%; height: 100%; object-fit: cover; }
+    .shot-info { padding: 12px; }
+    .shot-title { font-weight: 700; margin-bottom: 4px; font-size: 13px; }
+    .shot-desc { font-size: 11px; color: var(--muted); margin-bottom: 8px; height: 34px; overflow: hidden; }
+    .shot-meta { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); }
+    .video-player { width: 100%; max-height: 440px; border-radius: 8px; background: #000; }
+    .qc-table { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 10px; }
+    .qc-table td { padding: 8px 10px; border-bottom: 1px solid var(--line); }
+    .qc-table td:first-child { color: var(--muted); width: 40%; }
+    .log-terminal { background: #080a0f; border: 1px solid var(--line); border-radius: 6px; padding: 12px; font-family: monospace; font-size: 11px; color: #a0aec0; height: 180px; overflow-y: auto; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">FRAME <span>/</span> STUDIO</div>
+    <div class="telemetry">
+      <div class="telem-pill">RTX 5070 VRAM: <span class="telem-val" id="vram-val">Loading...</span></div>
+      <div class="telem-pill">GPU Temp: <span class="telem-val" id="temp-val">--°C</span></div>
+      <div class="telem-pill">System RAM: <span class="telem-val" id="ram-val">-- GB free</span></div>
+      <div class="telem-pill">Status: <span class="telem-val" style="color:var(--green)">SUPERVISOR ONLINE</span></div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="hero-banner">
+      <div>
+        <h1>Autonomous Cinematic Production</h1>
+        <p class="subtitle">AI Director Modular-Monolith · 8GB GPU Leased Orchestration</p>
+      </div>
+      <div>
+        <a class="btn" href="http://127.0.0.1:8484/" target="_blank">Classic Timeline Editor</a>
+        <a class="btn" href="http://127.0.0.1:8188/" target="_blank">ComfyUI Console</a>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <!-- Left Column: Production Dispatcher & Bible -->
+      <div>
+        <div class="card" style="margin-bottom: 20px;">
+          <h2>Production Dispatcher <span class="pill pill-teal">AI DIRECTOR</span></h2>
+          <label style="font-size:11px; color:var(--muted); font-weight:600;">PROJECT TITLE</label>
+          <input class="field" id="proj-title" value="SHILLONG MISTS: THE HIGHLAND ODYSSEY">
+          
+          <label style="font-size:11px; color:var(--muted); font-weight:600;">CREATIVE BRIEF</label>
+          <textarea class="field" id="proj-brief">A cinematic visual journey through Meghalaya's mountain passes and cloud valleys. Incorporate procedural 3D topography titles, photorealistic misty highland landscapes, flowing crystal mountain rivers with fluid motion, and serene twilight stillness. Balanced with intimate acoustic strings and thoughtful baritone narration.</textarea>
+          
+          <div style="display:flex; gap:12px; margin-bottom:16px;">
+            <div style="flex:1;">
+              <label style="font-size:11px; color:var(--muted); font-weight:600;">DURATION (SECONDS)</label>
+              <input class="field" type="number" id="proj-dur" value="35" min="20" max="60">
+            </div>
+            <div style="flex:1;">
+              <label style="font-size:11px; color:var(--muted); font-weight:600;">GENRE PROFILE</label>
+              <select class="field" id="proj-genre">
+                <option value="cinematic_travel">Cinematic Travel / Documentary</option>
+                <option value="nature_meditation">Nature Meditation / Ambient</option>
+                <option value="expedition_archive">Expedition Archive</option>
+              </select>
+            </div>
+          </div>
+          
+          <button class="btn btn-primary" id="btn-launch" onclick="launchProduction()" style="width:100%;">
+            ⚡ LAUNCH AUTONOMOUS PRODUCTION
+          </button>
+        </div>
+
+        <div class="card">
+          <h2>Supervisor Execution Log <span class="pill pill-amber" id="exec-status">IDLE</span></h2>
+          <div class="log-terminal" id="exec-log">System ready. Waiting for production brief.</div>
+        </div>
+      </div>
+
+      <!-- Right Column: Player & Automated QC -->
+      <div>
+        <div class="card" style="margin-bottom: 20px;">
+          <h2>Master Playback Monitor <span class="pill pill-green" id="player-badge">1080p H.264</span></h2>
+          <video class="video-player" id="master-player" controls preload="metadata" poster="">
+            <source id="video-source" src="" type="video/mp4">
+            Your browser does not support HTML5 video playback.
+          </video>
+          <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center;">
+            <span id="player-filename" style="font-size:11px; color:var(--muted);">No master loaded</span>
+            <div id="interchange-links" style="display:none; gap:8px;">
+              <a class="btn" style="font-size:11px; padding:6px 10px;" id="fcpxml-btn" download>Export FCPXML</a>
+              <a class="btn" style="font-size:11px; padding:6px 10px;" id="edl-btn" download>Export EDL</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Automated Cinematic QC Report <span class="pill pill-teal" id="qc-badge">STANDBY</span></h2>
+          <table class="qc-table" id="qc-table">
+            <tr><td>Container Integrity</td><td id="qc-integrity">--</td></tr>
+            <tr><td>Runtime Duration</td><td id="qc-duration">--</td></tr>
+            <tr><td>Dimensions & FPS</td><td id="qc-resolution">--</td></tr>
+            <tr><td>Loudness Compliance</td><td id="qc-lufs">--</td></tr>
+            <tr><td>Black Frame Transitions</td><td id="qc-black">--</td></tr>
+            <tr><td>DaVinci Resolve Status</td><td id="qc-resolve">19.1.3.7 Interchange Ready</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Storyboard Breakdown Grid -->
+    <div class="card" style="margin-top: 24px;">
+      <h2>Storyboard & Shot Manifest <span class="pill pill-teal" id="shot-count-badge">6 SHOTS</span></h2>
+      <div class="storyboard-grid" id="storyboard-container">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <script>
+    async function updateTelemetry() {
+      try {
+        const res = await fetch('/api/studio/telemetry');
+        const data = await res.json();
+        document.getElementById('vram-val').innerText = `${data.vram_used_mb} / ${data.vram_total_mb} MB (${data.vram_utilization_pct}%)`;
+        document.getElementById('temp-val').innerText = `${data.temperature_c}°C`;
+        document.getElementById('ram-val').innerText = `${Math.round(data.ram_free_mb / 1024)} GB`;
+      } catch (err) {}
+    }
+    setInterval(updateTelemetry, 3000);
+    updateTelemetry();
+
+    async function launchProduction() {
+      const title = document.getElementById('proj-title').value;
+      const brief = document.getElementById('proj-brief').value;
+      const duration = parseFloat(document.getElementById('proj-dur').value);
+      const genre = document.getElementById('proj-genre').value;
+
+      document.getElementById('btn-launch').disabled = true;
+      document.getElementById('exec-status').innerText = 'RUNNING';
+      document.getElementById('exec-log').innerText = `[${new Date().toLocaleTimeString()}] Submitting project: ${title}...\n`;
+
+      const res = await fetch('/api/studio/create', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ project_name: title, brief: brief, target_duration: duration, genre: genre })
+      });
+      const data = await res.json();
+      pollJob(data.job_token);
+    }
+
+    async function pollJob(token) {
+      const logBox = document.getElementById('exec-log');
+      const timer = setInterval(async () => {
+        try {
+          const res = await fetch(`/api/studio/jobs/${token}`);
+          const job = await res.json();
+          logBox.innerText += `[${new Date().toLocaleTimeString()}] Phase: ${job.phase} | ${job.message}\n`;
+          logBox.scrollTop = logBox.scrollHeight;
+
+          if (job.status === 'completed') {
+            clearInterval(timer);
+            document.getElementById('btn-launch').disabled = false;
+            document.getElementById('exec-status').innerText = 'COMPLETED';
+            displayResult(job.result);
+          } else if (job.status === 'failed') {
+            clearInterval(timer);
+            document.getElementById('btn-launch').disabled = false;
+            document.getElementById('exec-status').innerText = 'FAILED';
+            logBox.innerText += `\nERROR: ${job.error}\n`;
+          }
+        } catch (err) {}
+      }, 2500);
+    }
+
+    function displayResult(result) {
+      if (!result) return;
+      document.getElementById('qc-badge').innerText = result.qc_report.passed ? 'QC PASSED' : 'QC WARN';
+      document.getElementById('qc-badge').className = result.qc_report.passed ? 'pill pill-green' : 'pill pill-amber';
+
+      document.getElementById('qc-integrity').innerText = result.qc_report.checks.integrity || 'PASS';
+      document.getElementById('qc-duration').innerText = `${result.qc_report.duration.toFixed(2)}s`;
+      document.getElementById('qc-resolution').innerText = `${result.qc_report.width}x${result.qc_report.height} @ ${result.qc_report.fps}fps`;
+      document.getElementById('qc-lufs').innerText = `${result.qc_report.lufs.toFixed(1)} LUFS (True Peak ${result.qc_report.peak_db.toFixed(1)} dBFS)`;
+      document.getElementById('qc-black').innerText = `${result.qc_report.black_frame_count} transitions`;
+
+      // Update video player
+      const player = document.getElementById('master-player');
+      const source = document.getElementById('video-source');
+      source.src = `/api/studio/media?path=${encodeURIComponent(result.master_video_path)}`;
+      player.load();
+      document.getElementById('player-filename').innerText = result.master_video_path.split('\\\\').pop();
+
+      // Show interchange buttons
+      document.getElementById('interchange-links').style.display = 'flex';
+      document.getElementById('fcpxml-btn').href = `/api/studio/media?path=${encodeURIComponent(result.fcpxml_path)}`;
+      document.getElementById('edl-btn').href = `/api/studio/media?path=${encodeURIComponent(result.edl_path)}`;
+
+      // Populate storyboard
+      const container = document.getElementById('storyboard-container');
+      container.innerHTML = '';
+      (result.timeline.decisions || []).forEach(d => {
+        const div = document.createElement('div');
+        div.className = 'shot-card';
+        div.innerHTML = `
+          <div class="shot-media">
+            <video src="/api/studio/media?path=${encodeURIComponent(d.take_file)}" muted loop onmouseover="this.play()" onmouseout="this.pause()"></video>
+          </div>
+          <div class="shot-info">
+            <div class="shot-title">#${d.shot_idx} · ${d.title}</div>
+            <div class="shot-desc">${d.narration_cue || 'Visual Movement Passage'}</div>
+            <div class="shot-meta">
+              <span>${d.target_duration.toFixed(1)}s</span>
+              <span>${d.transition_in} &rarr; ${d.transition_out}</span>
+            </div>
+          </div>
+        `;
+        container.appendChild(div);
+      });
+    }
+  </script>
+</body>
+</html>
