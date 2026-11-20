@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.8">
+  <resources>
+    <format id="r1" name="FFVideoFormat1080p30" frameDuration="100/3000s" width="1920" height="1080"/>
+    <asset id="r_shot_01" name="shot_01.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_01.mov" start="0s" duration="15000/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_02" name="shot_02.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_02.mov" start="0s" duration="18900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_03" name="shot_03.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_03.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_04" name="shot_04.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_04.mov" start="0s" duration="15900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_05" name="shot_05.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_05.mov" start="0s" duration="15900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_06" name="shot_06.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_06.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_07" name="shot_07.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_07.mov" start="0s" duration="15900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_08" name="shot_08.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_08.mov" start="0s" duration="18900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_09" name="shot_09.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_09.mov" start="0s" duration="18900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_10" name="shot_10.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_10.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_11" name="shot_11.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_11.mov" start="0s" duration="18900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_12" name="shot_12.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_12.mov" start="0s" duration="15900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_13" name="shot_13.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_13.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_14" name="shot_14.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_14.mov" start="0s" duration="18900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_15" name="shot_15.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_15.mov" start="0s" duration="15900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_16" name="shot_16.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_16.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_17" name="shot_17.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_17.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_18" name="shot_18.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_18.mov" start="0s" duration="15900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_19" name="shot_19.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_19.mov" start="0s" duration="18900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_20" name="shot_20.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_20.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_21" name="shot_21.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_21.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_22" name="shot_22.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_22.mov" start="0s" duration="15900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_23" name="shot_23.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_23.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_24" name="shot_24.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_24.mov" start="0s" duration="15900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_25" name="shot_25.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_25.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_26" name="shot_26.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_26.mov" start="0s" duration="12000/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_27" name="shot_27.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_27.mov" start="0s" duration="15900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_28" name="shot_28.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_28.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_29" name="shot_29.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_29.mov" start="0s" duration="15900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_30" name="shot_30.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_30.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_31" name="shot_31.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_31.mov" start="0s" duration="18900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_32" name="shot_32.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_32.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_33" name="shot_33.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_33.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_34" name="shot_34.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_34.mov" start="0s" duration="18900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_35" name="shot_35.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_35.mov" start="0s" duration="17400/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_shot_36" name="shot_36.mov" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/01_Intermediates/shot_36.mov" start="0s" duration="18900/3000s" hasVideo="1" hasAudio="1" format="r1"/>
+    <asset id="r_audio_master" name="final_mix_master.wav" src="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/02_Audio_Stems/final_mix_master.wav" start="0s" duration="560100/3000s" hasAudio="1"/>
+  </resources>
+  <library location="file:///C:/davinci%20ai/_VideoProductionStudio/03_Production/The_Way_to_the_Clouds/">
+    <event name="THE_WAY_TO_THE_CLOUDS">
+      <project name="THE_WAY_TO_THE_CLOUDS_Timeline">
+        <sequence format="r1" duration="560100/3000s" tcStart="0s">
+          <spine>
+            <asset-clip ref="r_shot_01" name="shot_01" offset="0/3000s" duration="15000/3000s" start="0s"/>
+            <asset-clip ref="r_shot_02" name="shot_02" offset="13500/3000s" duration="18900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_03" name="shot_03" offset="30900/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_04" name="shot_04" offset="46800/3000s" duration="15900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_05" name="shot_05" offset="61200/3000s" duration="15900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_06" name="shot_06" offset="75600/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_07" name="shot_07" offset="91500/3000s" duration="15900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_08" name="shot_08" offset="105900/3000s" duration="18900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_09" name="shot_09" offset="121800/3000s" duration="18900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_10" name="shot_10" offset="139200/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_11" name="shot_11" offset="155100/3000s" duration="18900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_12" name="shot_12" offset="172500/3000s" duration="15900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_13" name="shot_13" offset="186900/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_14" name="shot_14" offset="202800/3000s" duration="18900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_15" name="shot_15" offset="220200/3000s" duration="15900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_16" name="shot_16" offset="234600/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_17" name="shot_17" offset="250500/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_18" name="shot_18" offset="266400/3000s" duration="15900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_19" name="shot_19" offset="279300/3000s" duration="18900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_20" name="shot_20" offset="296700/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_21" name="shot_21" offset="312600/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_22" name="shot_22" offset="328500/3000s" duration="15900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_23" name="shot_23" offset="342900/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_24" name="shot_24" offset="358800/3000s" duration="15900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_25" name="shot_25" offset="373200/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_26" name="shot_26" offset="389100/3000s" duration="12000/3000s" start="0s"/>
+            <asset-clip ref="r_shot_27" name="shot_27" offset="399600/3000s" duration="15900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_28" name="shot_28" offset="412500/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_29" name="shot_29" offset="428400/3000s" duration="15900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_30" name="shot_30" offset="442800/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_31" name="shot_31" offset="458700/3000s" duration="18900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_32" name="shot_32" offset="476100/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_33" name="shot_33" offset="492000/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_34" name="shot_34" offset="507900/3000s" duration="18900/3000s" start="0s"/>
+            <asset-clip ref="r_shot_35" name="shot_35" offset="525300/3000s" duration="17400/3000s" start="0s"/>
+            <asset-clip ref="r_shot_36" name="shot_36" offset="541200/3000s" duration="18900/3000s" start="0s"/>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

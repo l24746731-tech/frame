@@ -1,0 +1,9 @@
+{
+  "resolve_running": false,
+  "scriptapp_connected": false,
+  "fcpxml_path": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\03_Interchange\\THE_WAY_TO_THE_CLOUDS.fcpxml",
+  "import_tested": false,
+  "import_verified": false,
+  "status": "UNVERIFIED",
+  "details": "DaVinci Resolve application is not running (scriptapp returned None). Parity remains UNVERIFIED."
+}
