@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.8">
+  <resources>
+    <format id="r1" name="FFVideoFormat1080p24" frameDuration="1/24s" width="1920" height="1080"/>
+    <asset id="r2" name="blender_shot_prj_7c_1_1.mp4" src="file:///C:/davinci%20ai/_VideoProductionStudio/Morning/05_VFX_and_Generative/Blender_Renders/blender_shot_prj_7c_1_1.mp4" duration="120/24s" format="r1" hasVideo="1" hasAudio="0"/>
+    <asset id="r3" name="ee1afff2dc4dc176.mp4" src="file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/workspace/AI_Director/cache/still_motion/ee1afff2dc4dc176.mp4" duration="144/24s" format="r1" hasVideo="1" hasAudio="0"/>
+    <asset id="r4" name="3945c26dfbfeb25c.mp4" src="file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/workspace/AI_Director/cache/ai_video/3945c26dfbfeb25c.mp4" duration="144/24s" format="r1" hasVideo="1" hasAudio="0"/>
+    <asset id="r5" name="b9ad04b58f0ef888.mp4" src="file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/workspace/AI_Director/cache/still_motion/b9ad04b58f0ef888.mp4" duration="156/24s" format="r1" hasVideo="1" hasAudio="0"/>
+    <asset id="r6" name="2edb70bb1219fea7.mp4" src="file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/workspace/AI_Director/cache/blender_3d/2edb70bb1219fea7.mp4" duration="132/24s" format="r1" hasVideo="1" hasAudio="0"/>
+    <asset id="r7" name="99612f8d2cf44307.mp4" src="file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/workspace/AI_Director/cache/still_motion/99612f8d2cf44307.mp4" duration="144/24s" format="r1" hasVideo="1" hasAudio="0"/>
+  </resources>
+  <library>
+    <event name="KAZIRANGA DAWN EXPEDITION">
+      <project name="KAZIRANGA DAWN EXPEDITION">
+        <sequence format="r1" duration="840/24s">
+          <spine>
+            <clip name="Cold Open — 3D Topographic Genesis" offset="0/24s" ref="r2" duration="120/24s" start="0s"/>
+            <clip name="The Silent Horizon — Dawn over the Highlands" offset="120/24s" ref="r3" duration="144/24s" start="0s"/>
+            <clip name="The Living Stream — Motion of Nature" offset="264/24s" ref="r4" duration="144/24s" start="0s"/>
+            <clip name="The Hidden Ridge — Solitary Traveler" offset="408/24s" ref="r5" duration="156/24s" start="0s"/>
+            <clip name="3D Cartographic Synthesis — Path Traced" offset="564/24s" ref="r6" duration="132/24s" start="0s"/>
+            <clip name="Twilight Serenity — Final Resolution" offset="696/24s" ref="r7" duration="144/24s" start="0s"/>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

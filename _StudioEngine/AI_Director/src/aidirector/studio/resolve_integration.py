@@ -11,6 +11,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -73,7 +74,8 @@ class DaVinciResolveIntegration:
         height: int = 1080,
     ) -> Path:
         """Generate an FCPXML v1.8 interchange file readable by DaVinci Resolve Studio 19."""
-        xml_path = self.output_dir / f"{project_title.lower().replace(' ', '_')}.fcpxml"
+        safe_name = re.sub(r'[^a-zA-Z0-9_-]', '_', project_title.lower().replace(' ', '_'))
+        xml_path = self.output_dir / f"{safe_name}.fcpxml"
         
         # Calculate frame counts
         total_frames = sum(int(float(s.get("duration", 5.0)) * fps) for s in shots)
@@ -132,7 +134,8 @@ class DaVinciResolveIntegration:
         fps: int = 24,
     ) -> Path:
         """Generate CMX 3600 standard EDL for DaVinci Resolve and Avid interchange."""
-        edl_path = self.output_dir / f"{project_title.lower().replace(' ', '_')}.edl"
+        safe_name = re.sub(r'[^a-zA-Z0-9_-]', '_', project_title.lower().replace(' ', '_'))
+        edl_path = self.output_dir / f"{safe_name}.edl"
         lines = [
             f"TITLE:   {project_title.upper()}",
             "FCM:     NON-DROP FRAME",

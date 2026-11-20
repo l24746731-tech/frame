@@ -10,6 +10,7 @@ from __future__ import annotations
 import asyncio
 import json
 import logging
+import re
 import sqlite3
 import time
 import uuid
@@ -121,7 +122,8 @@ class ProductionSupervisor:
         8. Automated Quality Control (QC) inspection
         """
         project_id = f"prj_{uuid.uuid4().hex[:12]}"
-        slug = f"{project_name.lower().replace(' ', '_')}_{int(time.time())}"
+        safe_name = re.sub(r'[^a-zA-Z0-9_-]', '_', project_name.lower().replace(' ', '_'))
+        slug = f"{safe_name}_{int(time.time())}"
 
         self.conn.execute(
             """
