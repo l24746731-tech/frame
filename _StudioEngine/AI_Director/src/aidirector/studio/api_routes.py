@@ -7,6 +7,7 @@ shot-level regeneration, and QC reports to the web frontend and external callers
 from __future__ import annotations
 
 import asyncio
+import json
 import sqlite3
 from pathlib import Path
 from typing import Any, Dict, List, Optional
@@ -258,3 +259,119 @@ def get_media_stats(request: Request, conn: sqlite3.Connection = Depends(get_db)
         "total_video_duration_minutes": round(vid_dur / 60.0, 2),
         "estimated_proxy_storage_mb": est_proxy_mb,
     }
+
+
+@studio_router.get("/media-intelligence/stats")
+def get_intelligence_stats(request: Request, conn: sqlite3.Connection = Depends(get_db)) -> Dict[str, Any]:
+    """Return high-level media intelligence analysis metrics and distributions."""
+    row = conn.execute(
+        """
+        SELECT
+            count(*) as total_analyzed,
+            avg(composite_quality_score) as avg_quality,
+            avg(sharpness_laplacian) as avg_sharpness,
+            avg(mean_luminance) as avg_luminance,
+            sum(CASE WHEN quality_tier = 'excellent' THEN 1 ELSE 0 END) as tier_excellent,
+            sum(CASE WHEN quality_tier = 'good' THEN 1 ELSE 0 END) as tier_good,
+            sum(CASE WHEN quality_tier = 'fair' THEN 1 ELSE 0 END) as tier_fair,
+            sum(CASE WHEN quality_tier = 'poor' THEN 1 ELSE 0 END) as tier_poor,
+            sum(CASE WHEN aspect_ratio_type = 'landscape' THEN 1 ELSE 0 END) as aspect_landscape,
+            sum(CASE WHEN aspect_ratio_type = 'portrait' THEN 1 ELSE 0 END) as aspect_portrait,
+            sum(CASE WHEN aspect_ratio_type = 'square' THEN 1 ELSE 0 END) as aspect_square
+        FROM media_intelligence_analysis
+        """
+    ).fetchone()
+
+    total_dup_verified = conn.execute(
+        "SELECT count(*) FROM user_media_inventory WHERE is_verified_duplicate = 1"
+    ).fetchone()[0]
+
+    return {
+        "total_analyzed": row["total_analyzed"] or 0,
+        "avg_quality_score": round(row["avg_quality"] or 0.0, 3),
+        "avg_sharpness": round(row["avg_sharpness"] or 0.0, 2),
+        "avg_luminance": round(row["avg_luminance"] or 0.0, 2),
+        "quality_tiers": {
+            "excellent": row["tier_excellent"] or 0,
+            "good": row["tier_good"] or 0,
+            "fair": row["tier_fair"] or 0,
+            "poor": row["tier_poor"] or 0,
+        },
+        "aspect_ratios": {
+            "landscape": row["aspect_landscape"] or 0,
+            "portrait": row["aspect_portrait"] or 0,
+            "square": row["aspect_square"] or 0,
+        },
+        "verified_duplicates_count": total_dup_verified,
+    }
+
+
+@studio_router.get("/media-intelligence/assets")
+def get_analyzed_assets(
+    tier: Optional[str] = None,
+    framing: Optional[str] = None,
+    aspect: Optional[str] = None,
+    min_quality: float = 0.0,
+    limit: int = 50,
+    conn: sqlite3.Connection = Depends(get_db),
+) -> Dict[str, Any]:
+    """Query analyzed assets with filters for quality tier, framing and aspect ratio."""
+    clauses = ["composite_quality_score >= ?"]
+    params: List[Any] = [min_quality]
+
+    if tier:
+        clauses.append("quality_tier = ?")
+        params.append(tier)
+    if framing:
+        clauses.append("framing_scale = ?")
+        params.append(framing)
+    if aspect:
+        clauses.append("aspect_ratio_type = ?")
+        params.append(aspect)
+
+    query = f"""
+        SELECT
+            asset_id, file_path, media_kind,
+            sharpness_laplacian, sharpness_sobel,
+            mean_luminance, luminance_std,
+            highlight_clipping_ratio, shadow_clipping_ratio,
+            exposure_quality, aspect_ratio_type, aspect_ratio_val,
+            framing_scale, semantic_description, semantic_subjects_json,
+            lighting_mood, environment, composite_quality_score,
+            quality_tier, analysis_duration_seconds, model_used, analyzed_at
+        FROM media_intelligence_analysis
+        WHERE {' AND '.join(clauses)}
+        ORDER BY composite_quality_score DESC
+        LIMIT ?
+    """
+    params.append(limit)
+
+    rows = conn.execute(query, params).fetchall()
+    results = []
+    for r in rows:
+        results.append({
+            "asset_id": r["asset_id"],
+            "file_path": r["file_path"],
+            "media_kind": r["media_kind"],
+            "sharpness": r["sharpness_laplacian"],
+            "sobel": r["sharpness_sobel"],
+            "mean_luminance": r["mean_luminance"],
+            "highlight_clipping": r["highlight_clipping_ratio"],
+            "shadow_clipping": r["shadow_clipping_ratio"],
+            "exposure_quality": r["exposure_quality"],
+            "aspect_ratio_type": r["aspect_ratio_type"],
+            "aspect_ratio_val": r["aspect_ratio_val"],
+            "framing_scale": r["framing_scale"],
+            "description": r["semantic_description"],
+            "subjects": json.loads(r["semantic_subjects_json"]),
+            "lighting_mood": r["lighting_mood"],
+            "environment": r["environment"],
+            "quality_score": r["composite_quality_score"],
+            "quality_tier": r["quality_tier"],
+            "analysis_duration": r["analysis_duration_seconds"],
+            "model_used": r["model_used"],
+            "analyzed_at": r["analyzed_at"],
+        })
+
+    return {"assets": results, "count": len(results)}
+

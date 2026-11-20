@@ -180,6 +180,39 @@ STUDIO_MIGRATIONS = [
         exclusions_json TEXT NOT NULL DEFAULT '[]',
         scanned_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
+
+    CREATE TABLE IF NOT EXISTS media_intelligence_analysis (
+        asset_id TEXT PRIMARY KEY REFERENCES user_media_inventory(asset_id) ON DELETE CASCADE,
+        file_path TEXT NOT NULL,
+        media_kind TEXT NOT NULL,
+        sharpness_laplacian REAL NOT NULL DEFAULT 0.0,
+        sharpness_sobel REAL NOT NULL DEFAULT 0.0,
+        mean_luminance REAL NOT NULL DEFAULT 0.0,
+        luminance_std REAL NOT NULL DEFAULT 0.0,
+        highlight_clipping_ratio REAL NOT NULL DEFAULT 0.0,
+        shadow_clipping_ratio REAL NOT NULL DEFAULT 0.0,
+        exposure_quality REAL NOT NULL DEFAULT 0.0,
+        aspect_ratio_type TEXT NOT NULL DEFAULT 'landscape', -- landscape | portrait | square
+        aspect_ratio_val REAL NOT NULL DEFAULT 1.7778,
+        framing_scale TEXT NOT NULL DEFAULT 'wide', -- close-up | medium | wide | extreme wide
+        semantic_description TEXT NOT NULL DEFAULT '',
+        semantic_subjects_json TEXT NOT NULL DEFAULT '[]',
+        lighting_mood TEXT NOT NULL DEFAULT 'neutral',
+        environment TEXT NOT NULL DEFAULT 'unknown',
+        composite_quality_score REAL NOT NULL DEFAULT 0.0,
+        quality_tier TEXT NOT NULL DEFAULT 'fair', -- excellent | good | fair | poor
+        verified_full_sha256 TEXT,
+        is_verified_duplicate INTEGER NOT NULL DEFAULT 0,
+        video_sampled_frames_count INTEGER NOT NULL DEFAULT 1,
+        temporal_stability_score REAL NOT NULL DEFAULT 1.0,
+        analysis_duration_seconds REAL NOT NULL DEFAULT 0.0,
+        model_used TEXT NOT NULL DEFAULT 'none',
+        analyzed_at TEXT NOT NULL DEFAULT (datetime('now'))
+    );
+    CREATE INDEX IF NOT EXISTS idx_intel_tier ON media_intelligence_analysis(quality_tier);
+    CREATE INDEX IF NOT EXISTS idx_intel_score ON media_intelligence_analysis(composite_quality_score);
+    CREATE INDEX IF NOT EXISTS idx_intel_framing ON media_intelligence_analysis(framing_scale);
+    CREATE INDEX IF NOT EXISTS idx_intel_aspect ON media_intelligence_analysis(aspect_ratio_type);
     """
 ]
 
@@ -203,5 +236,12 @@ def init_studio_db(conn: sqlite3.Connection) -> None:
     shot_cols = {c[1] for c in conn.execute("PRAGMA table_info(storyboard_shots)").fetchall()}
     if "actual_method" not in shot_cols:
         conn.execute("ALTER TABLE storyboard_shots ADD COLUMN actual_method TEXT")
+
+    # Schema upgrades for media inventory duplicate verification
+    media_cols = {c[1] for c in conn.execute("PRAGMA table_info(user_media_inventory)").fetchall()}
+    if "is_verified_duplicate" not in media_cols:
+        conn.execute("ALTER TABLE user_media_inventory ADD COLUMN is_verified_duplicate INTEGER DEFAULT 0")
+    if "verified_full_sha256" not in media_cols:
+        conn.execute("ALTER TABLE user_media_inventory ADD COLUMN verified_full_sha256 TEXT")
 
     conn.commit()
