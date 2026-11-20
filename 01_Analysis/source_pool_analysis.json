@@ -1,0 +1,43 @@
+{
+  "exclusions": [
+    {
+      "name": ".trashed-1791092488-VID_20260901_124424130.mp4",
+      "reason": "Deleted on phone; operating system trash artifact (.trashed-* prefix)",
+      "duration": 8.956367,
+      "size_mb": 53.64
+    },
+    {
+      "name": ".trashed-1791092488-VID_20260903_193301714.mp4",
+      "reason": "Deleted on phone; operating system trash artifact (.trashed-* prefix)",
+      "duration": 20.289222,
+      "size_mb": 120.0
+    },
+    {
+      "name": ".trashed-1791092488-VID_20260903_195612696.mp4",
+      "reason": "Deleted on phone; operating system trash artifact (.trashed-* prefix)",
+      "duration": 137.888533,
+      "size_mb": 818.44
+    },
+    {
+      "name": "IMG_3287.MOV",
+      "reason": "Extreme rotation tag (-180 degrees); short duration (4.2s); excluded to prevent upside-down orientation artifact risk",
+      "duration": 4.2,
+      "size_mb": 4.77
+    }
+  ],
+  "valid_pool_count": 57,
+  "valid_pool_duration_seconds": 2651.98,
+  "fps_distribution": {
+    "30.0 fps (iPhone/Android standard)": 54,
+    "24.0 fps (Cinematic standard)": 1,
+    "120.0 fps (Slow-motion high frame rate)": 2
+  },
+  "vfr_distribution": {
+    "CFR (Constant)": 45,
+    "VFR (Variable)": 12
+  },
+  "resolution_distribution": {
+    "1920x1080": 50,
+    "3840x2160": 7
+  }
+}

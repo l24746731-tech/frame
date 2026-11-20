@@ -1,0 +1,97 @@
+[
+  {
+    "clip": "IMG_2984.MOV",
+    "category": "DolbyVision_HLG_Specific_Test",
+    "timestamp_sec": 15.0,
+    "raw_path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\color_tests\\DolbyVision_HLG_Specific_Test_raw.png",
+    "raw_stats": {
+      "mean": 136.7,
+      "std": 56.8,
+      "clipping_high": 0.23,
+      "clipping_low": 0.12
+    },
+    "tonemapped_path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\color_tests\\DolbyVision_HLG_Specific_Test_tonemapped.png",
+    "tonemapped_stats": {
+      "mean": 59.2,
+      "std": 32.1,
+      "clipping_high": 0.0,
+      "clipping_low": 0.47
+    }
+  },
+  {
+    "clip": "IMG_3045.MOV",
+    "category": "HLG_Bright_Sky",
+    "timestamp_sec": 14.0,
+    "raw_path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\color_tests\\HLG_Bright_Sky_raw.png",
+    "raw_stats": {
+      "mean": 111.7,
+      "std": 67.8,
+      "clipping_high": 0.6,
+      "clipping_low": 0.46
+    },
+    "tonemapped_path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\color_tests\\HLG_Bright_Sky_tonemapped.png",
+    "tonemapped_stats": {
+      "mean": 48.5,
+      "std": 36.6,
+      "clipping_high": 0.0,
+      "clipping_low": 2.4
+    }
+  },
+  {
+    "clip": "IMG_2996.MOV",
+    "category": "HLG_Shadow_Detail",
+    "timestamp_sec": 32.0,
+    "raw_path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\color_tests\\HLG_Shadow_Detail_raw.png",
+    "raw_stats": {
+      "mean": 150.6,
+      "std": 63.5,
+      "clipping_high": 0.0,
+      "clipping_low": 0.53
+    },
+    "tonemapped_path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\color_tests\\HLG_Shadow_Detail_tonemapped.png",
+    "tonemapped_stats": {
+      "mean": 67.9,
+      "std": 33.6,
+      "clipping_high": 0.0,
+      "clipping_low": 2.25
+    }
+  },
+  {
+    "clip": "IMG_3336.MOV",
+    "category": "HLG_Foliage_Water",
+    "timestamp_sec": 12.0,
+    "raw_path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\color_tests\\HLG_Foliage_Water_raw.png",
+    "raw_stats": {
+      "mean": 162.3,
+      "std": 65.4,
+      "clipping_high": 0.0,
+      "clipping_low": 0.0
+    },
+    "tonemapped_path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\color_tests\\HLG_Foliage_Water_tonemapped.png",
+    "tonemapped_stats": {
+      "mean": 77.9,
+      "std": 39.2,
+      "clipping_high": 0.0,
+      "clipping_low": 0.01
+    }
+  },
+  {
+    "clip": "VID_20260827_131115695.mp4",
+    "category": "SDR_4K_Reference",
+    "timestamp_sec": 4.0,
+    "raw_path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\color_tests\\SDR_4K_Reference_raw.png",
+    "raw_stats": {
+      "mean": 116.7,
+      "std": 32.0,
+      "clipping_high": 0.0,
+      "clipping_low": 0.0
+    },
+    "tonemapped_path": "C:\\davinci ai\\_VideoProductionStudio\\01_Analysis\\color_tests\\SDR_4K_Reference_tonemapped.png",
+    "tonemapped_stats": {
+      "mean": 116.6,
+      "std": 32.0,
+      "clipping_high": 0.0,
+      "clipping_low": 0.0
+    }
+  }
+]
