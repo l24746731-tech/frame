@@ -144,4 +144,16 @@ def init_studio_db(conn: sqlite3.Connection) -> None:
     conn.execute("PRAGMA busy_timeout = 10000")
     for migration in STUDIO_MIGRATIONS:
         conn.executescript(migration)
+
+    # Schema upgrades for generation method and execution provenance tracking
+    job_cols = {c[1] for c in conn.execute("PRAGMA table_info(studio_jobs)").fetchall()}
+    if "actual_method" not in job_cols:
+        conn.execute("ALTER TABLE studio_jobs ADD COLUMN actual_method TEXT")
+    if "metadata_json" not in job_cols:
+        conn.execute("ALTER TABLE studio_jobs ADD COLUMN metadata_json TEXT DEFAULT '{}'")
+
+    shot_cols = {c[1] for c in conn.execute("PRAGMA table_info(storyboard_shots)").fetchall()}
+    if "actual_method" not in shot_cols:
+        conn.execute("ALTER TABLE storyboard_shots ADD COLUMN actual_method TEXT")
+
     conn.commit()

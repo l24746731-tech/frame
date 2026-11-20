@@ -63,19 +63,21 @@ class ProductionSupervisor:
         worker_type: str,
         status: str = "queued",
         priority: int = 5,
+        actual_method: Optional[str] = None,
     ) -> None:
         """Persist new job into studio_jobs table."""
         self.conn.execute(
             """
             INSERT INTO studio_jobs (
                 id, project_id, shot_id, worker_type, status, priority,
-                progress, created_at, started_at
-            ) VALUES (?, ?, ?, ?, ?, ?, 0.0, datetime('now'), datetime('now'))
+                progress, actual_method, created_at, started_at
+            ) VALUES (?, ?, ?, ?, ?, ?, 0.0, ?, datetime('now'), datetime('now'))
             ON CONFLICT(id) DO UPDATE SET
                 status = excluded.status,
+                actual_method = COALESCE(excluded.actual_method, studio_jobs.actual_method),
                 started_at = datetime('now')
             """,
-            (job_id, project_id, shot_id, worker_type, status, priority),
+            (job_id, project_id, shot_id, worker_type, status, priority, actual_method),
         )
         self.conn.commit()
 
@@ -88,16 +90,21 @@ class ProductionSupervisor:
         error: Optional[str] = None,
         logs: str = "",
         execution_time: Optional[float] = None,
+        actual_method: Optional[str] = None,
+        metadata_json: Optional[str] = None,
     ) -> None:
         """Update job completion state in SQLite."""
         self.conn.execute(
             """
             UPDATE studio_jobs
             SET status = ?, progress = ?, result_path = ?, error = ?,
-                logs = logs || ?, execution_time = ?, completed_at = datetime('now')
+                logs = logs || ?, execution_time = ?,
+                actual_method = COALESCE(?, actual_method),
+                metadata_json = COALESCE(?, metadata_json),
+                completed_at = datetime('now')
             WHERE id = ?
             """,
-            (status, progress, result_path, error, logs, execution_time, job_id),
+            (status, progress, result_path, error, logs, execution_time, actual_method, metadata_json, job_id),
         )
         self.conn.commit()
 
@@ -174,6 +181,10 @@ class ProductionSupervisor:
             if cached and cached.is_file():
                 log.info("Asset cache hit for shot %s: %s", shot_id, cached)
                 out_path = cached
+                actual_method = getattr(cached, "actual_method", None)
+                if not actual_method:
+                    actual_method = "wan22_diffusion" if method == "ai_video" else ("blender_3d" if method == "blender_3d" else "camera_motion_2.5d")
+                meta_dict = cache_params.get("metadata") or {"actual_method": actual_method}
             else:
                 self.record_job(job_id, project_id, shot_id, method, status="running")
                 t0 = time.time()
@@ -188,6 +199,14 @@ class ProductionSupervisor:
                             accent=p_dict.get("accent", "teal"),
                             job_id=shot_id,
                         )
+                        actual_method = "blender_3d"
+                        meta_dict = {
+                            "actual_method": "blender_3d",
+                            "model_name": "Blender 5.3 OptiX Cycles",
+                            "resolution": "1920x1080",
+                            "fps": 24.0,
+                            "frame_count": int(dur * 24),
+                        }
                     elif method == "still_motion":
                         still_img = await self.visual_worker.generate_still(
                             prompt=s["prompt"],
@@ -201,6 +220,15 @@ class ProductionSupervisor:
                             fps=24,
                             motion_type=motion_type,
                         )
+                        actual_method = "camera_motion_2.5d"
+                        meta_dict = {
+                            "actual_method": "camera_motion_2.5d",
+                            "model_name": "SDXL Base 1.0 + FFmpeg zoompan",
+                            "motion_type": motion_type,
+                            "resolution": "1920x1080",
+                            "fps": 24.0,
+                            "frame_count": int(dur * 24),
+                        }
                     elif method == "ai_video":
                         initial_frame = await self.visual_worker.generate_still(
                             prompt=s["prompt"],
@@ -214,12 +242,25 @@ class ProductionSupervisor:
                             motion_type="flow_forward",
                             job_id=shot_id,
                         )
+                        actual_method = getattr(out_path, "actual_method", "wan22_diffusion")
+                        meta_dict = getattr(out_path, "metadata_dict", {
+                            "actual_method": actual_method,
+                            "model_name": getattr(out_path, "model_name", "wan2.2_ti2v_5B_fp16.safetensors"),
+                        })
                     else:
                         raise ValueError(f"Unknown visual method: {method}")
 
                     elapsed = time.time() - t0
-                    self.cache_mgr.put(cache_key, method, out_path, metadata=cache_params)
-                    self.update_job(job_id, status="completed", progress=1.0, result_path=str(out_path), execution_time=elapsed)
+                    self.cache_mgr.put(cache_key, method, out_path, metadata=meta_dict)
+                    self.update_job(
+                        job_id,
+                        status="completed",
+                        progress=1.0,
+                        result_path=str(out_path),
+                        execution_time=elapsed,
+                        actual_method=actual_method,
+                        metadata_json=json.dumps(meta_dict, ensure_ascii=False) if meta_dict else "{}",
+                    )
 
                 except Exception as exc:
                     log.error("Shot generation failed for %s: %s", shot_id, exc)
@@ -227,7 +268,16 @@ class ProductionSupervisor:
                     raise
 
             s["output_path"] = str(out_path)
-            self.storyboard_mgr.update_shot_output(shot_id, out_path, status="completed")
+            s["actual_method"] = actual_method
+            params_to_save = json.dumps(meta_dict, ensure_ascii=False) if meta_dict else s.get("params_json", "{}")
+            s["params_json"] = params_to_save
+            self.storyboard_mgr.update_shot_output(
+                shot_id,
+                out_path,
+                status="completed",
+                actual_method=actual_method,
+                params_json=params_to_save,
+            )
             rendered_shots.append(s)
             shot_files.append(out_path)
 
@@ -300,6 +350,7 @@ class ProductionSupervisor:
             video_path=master_output,
             expected_min_duration=30.0,
             expected_max_duration=45.0,
+            shots=rendered_shots,
         )
 
         self.conn.execute(

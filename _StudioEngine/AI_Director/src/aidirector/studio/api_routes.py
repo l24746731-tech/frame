@@ -96,12 +96,14 @@ def get_studio_project_details(project_id: str, conn: sqlite3.Connection = Depen
     bible = conn.execute("SELECT * FROM production_bibles WHERE project_id = ? ORDER BY version DESC LIMIT 1", (project_id,)).fetchone()
     shots = conn.execute("SELECT * FROM storyboard_shots WHERE project_id = ? ORDER BY scene_idx, shot_idx", (project_id,)).fetchall()
     qc = conn.execute("SELECT * FROM qc_reports WHERE project_id = ? ORDER BY created_at DESC LIMIT 1", (project_id,)).fetchone()
+    jobs = conn.execute("SELECT * FROM studio_jobs WHERE project_id = ? ORDER BY created_at", (project_id,)).fetchall()
 
     return {
         "project": dict(proj),
         "bible": dict(bible) if bible else None,
         "shots": [dict(s) for s in shots],
         "qc_report": dict(qc) if qc else None,
+        "jobs": [dict(j) for j in jobs],
     }
 
 

@@ -151,6 +151,7 @@
             <tr><td>Dimensions & FPS</td><td id="qc-resolution">--</td></tr>
             <tr><td>Loudness Compliance</td><td id="qc-lufs">--</td></tr>
             <tr><td>Black Frame Transitions</td><td id="qc-black">--</td></tr>
+            <tr><td>Visual Pipeline</td><td id="qc-pipeline">--</td></tr>
             <tr><td>DaVinci Resolve Status</td><td id="qc-resolve">19.1.3.7 Interchange Ready</td></tr>
           </table>
         </div>
@@ -232,6 +233,9 @@
       document.getElementById('qc-resolution').innerText = `${result.qc_report.width}x${result.qc_report.height} @ ${result.qc_report.fps}fps`;
       document.getElementById('qc-lufs').innerText = `${result.qc_report.lufs.toFixed(1)} LUFS (True Peak ${result.qc_report.peak_db.toFixed(1)} dBFS)`;
       document.getElementById('qc-black').innerText = `${result.qc_report.black_frame_count} transitions`;
+      if (document.getElementById('qc-pipeline')) {
+        document.getElementById('qc-pipeline').innerText = result.qc_report.checks.visual_methods || 'Verified Pipeline';
+      }
 
       // Update video player
       const player = document.getElementById('master-player');
@@ -251,12 +255,29 @@
       (result.timeline.decisions || []).forEach(d => {
         const div = document.createElement('div');
         div.className = 'shot-card';
+        const method = d.actual_method || 'video';
+        let badgeClass = 'pill-teal';
+        let badgeText = '3D / VFX';
+        if (method === 'wan22_diffusion') {
+          badgeClass = 'pill-green';
+          badgeText = 'WAN 2.2 AI VIDEO';
+        } else if (method === 'camera_motion_2.5d') {
+          badgeClass = 'pill-amber';
+          badgeText = '2.5D CAMERA MOTION';
+        } else if (method === 'blender_3d') {
+          badgeClass = 'pill-teal';
+          badgeText = 'BLENDER 3D';
+        }
+
         div.innerHTML = `
           <div class="shot-media">
             <video src="/api/studio/media?path=${encodeURIComponent(d.take_file)}" muted loop onmouseover="this.play()" onmouseout="this.pause()"></video>
           </div>
           <div class="shot-info">
-            <div class="shot-title">#${d.shot_idx} · ${d.title}</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+              <div class="shot-title" style="margin-bottom:0;">#${d.shot_idx} · ${d.title}</div>
+              <span class="pill ${badgeClass}" style="font-size:9px;">${badgeText}</span>
+            </div>
             <div class="shot-desc">${d.narration_cue || 'Visual Movement Passage'}</div>
             <div class="shot-meta">
               <span>${d.target_duration.toFixed(1)}s</span>

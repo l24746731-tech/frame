@@ -79,15 +79,25 @@ class StoryboardAndAnimaticManager:
             )
         self.conn.commit()
 
-    def update_shot_output(self, shot_id: str, output_path: Path, status: str = "completed") -> None:
-        """Update shot output path and generation status."""
+    def update_shot_output(
+        self,
+        shot_id: str,
+        output_path: Path,
+        status: str = "completed",
+        actual_method: Optional[str] = None,
+        params_json: Optional[str] = None,
+    ) -> None:
+        """Update shot output path, status, and actual generation method."""
         self.conn.execute(
             """
             UPDATE storyboard_shots
-            SET output_path = ?, status = ?, updated_at = datetime('now')
+            SET output_path = ?, status = ?,
+                actual_method = COALESCE(?, actual_method),
+                params_json = COALESCE(?, params_json),
+                updated_at = datetime('now')
             WHERE id = ?
             """,
-            (str(output_path), status, shot_id),
+            (str(output_path), status, actual_method, params_json, shot_id),
         )
         self.conn.commit()
 

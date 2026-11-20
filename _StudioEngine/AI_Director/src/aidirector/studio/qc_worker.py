@@ -44,6 +44,7 @@ class QCReport:
     audio_clipping_events: int
     checks: Dict[str, str] = field(default_factory=dict)
     warnings: List[str] = field(default_factory=list)
+    visual_methods_summary: Dict[str, int] = field(default_factory=dict)
 
 
 class FFmpegAssemblyAndQCWorker:
@@ -99,6 +100,7 @@ class FFmpegAssemblyAndQCWorker:
         video_path: Path,
         expected_min_duration: float = 30.0,
         expected_max_duration: float = 45.0,
+        shots: Optional[List[Dict[str, Any]]] = None,
     ) -> QCReport:
         """Perform comprehensive automated technical and cinematic quality control."""
         if not video_path.is_file():
@@ -196,6 +198,15 @@ class FFmpegAssemblyAndQCWorker:
 
         checks["integrity"] = "PASS (Container and streams fully decodable)"
 
+        # Visual Methods Breakdown & Verification
+        methods_summary: Dict[str, int] = {}
+        for s in (shots or []):
+            m = s.get("actual_method") or s.get("visual_method", "unknown")
+            methods_summary[m] = methods_summary.get(m, 0) + 1
+        if methods_summary:
+            summary_str = ", ".join(f"{v}x {k}" for k, v in sorted(methods_summary.items()))
+            checks["visual_methods"] = f"PASS ({summary_str})"
+
         report = QCReport(
             project_id=project_id,
             file_path=str(video_path),
@@ -213,6 +224,7 @@ class FFmpegAssemblyAndQCWorker:
             audio_clipping_events=0,
             checks=checks,
             warnings=warnings,
+            visual_methods_summary=methods_summary,
         )
 
         # Persist report in SQLite

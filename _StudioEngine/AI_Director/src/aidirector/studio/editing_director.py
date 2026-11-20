@@ -32,6 +32,7 @@ class EditDecision:
     narration_offset: float
     color_intent: str
     audio_ducking_required: bool
+    actual_method: str = "unknown"
 
 
 @dataclass
@@ -120,6 +121,7 @@ class AIEditingDirector:
                 narration_offset=narr_offset,
                 color_intent="Teal & Amber Film Profile (BT.709)",
                 audio_ducking_required=bool(narr),
+                actual_method=s.get("actual_method") or s.get("visual_method", "unknown"),
             )
             decisions.append(decision)
             accumulated_time += raw_dur
