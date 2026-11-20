@@ -1,0 +1,303 @@
+{
+  "phase": "Phase 1: Safe Media Scanner",
+  "scan_id": "scan_d1051e37cb7e",
+  "root_scanned": "C:\\davinci ai",
+  "performance": {
+    "duration_seconds": 61.45,
+    "total_files_examined": 3725
+  },
+  "inventory_counts": {
+    "total_indexed_media": 2222,
+    "videos": 853,
+    "images": 1270,
+    "audio": 99,
+    "total_media_size_mb": 28706.33,
+    "total_media_size_gb": 28.034
+  },
+  "exclusion_statistics": {
+    "total_excluded_items": 27,
+    "strictly_excluded_directories": [
+      ".aidirector",
+      ".git",
+      ".idea",
+      ".pytest_cache",
+      ".venv",
+      ".vscode",
+      "_Productions",
+      "_StudioEngine",
+      "__pycache__",
+      "_backups",
+      "build",
+      "checkpoints",
+      "database_backup_20261118",
+      "database_backup_20261119",
+      "diffusion_models",
+      "dist",
+      "models",
+      "node_modules",
+      "temp",
+      "text_encoders",
+      "tmp",
+      "vae"
+    ]
+  },
+  "duplicate_analysis": {
+    "total_duplicate_files": 399,
+    "total_duplicate_clusters": 245,
+    "duplicate_space_wasted_mb": 14583.86,
+    "top_duplicate_clusters": [
+      {
+        "partial_hash": "397304974b7b4aa471ed4223a9c8f34e1a3302ad80c353ddd8b777daa38bc748",
+        "file_count": 5,
+        "total_bytes": 2557570880,
+        "wasted_bytes": 2046056704,
+        "files": [
+          {
+            "asset_id": "ast_60d61d0a07d01a33",
+            "file_path": "C:\\davinci ai\\IMG_3045.MOV",
+            "file_size_bytes": 511514176,
+            "media_kind": "video",
+            "duration_seconds": 297.17
+          },
+          {
+            "asset_id": "ast_97befceb4f694fcf",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\01_Source_References\\Media\\IMG_3045.MOV",
+            "file_size_bytes": 511514176,
+            "media_kind": "video",
+            "duration_seconds": 297.17
+          },
+          {
+            "asset_id": "ast_9a074f4824708ff4",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_03_Monsoon_Miles\\imports\\videos\\IMG_3045.MOV",
+            "file_size_bytes": 511514176,
+            "media_kind": "video",
+            "duration_seconds": 297.17
+          },
+          {
+            "asset_id": "ast_8ce479377b775bdb",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_04_People_Places_Memories\\imports\\videos\\IMG_3045.MOV",
+            "file_size_bytes": 511514176,
+            "media_kind": "video",
+            "duration_seconds": 297.17
+          },
+          {
+            "asset_id": "ast_608da9524fb2b88d",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S06_Guwahati_City_Pulse\\imports\\videos\\IMG_3045.MOV",
+            "file_size_bytes": 511514176,
+            "media_kind": "video",
+            "duration_seconds": 297.17
+          }
+        ]
+      },
+      {
+        "partial_hash": "e43057e95690d5dc3f3b02fd5703d5526772281e187655b775d380ee2d9332ea",
+        "file_count": 6,
+        "total_bytes": 1631967894,
+        "wasted_bytes": 1359973245,
+        "files": [
+          {
+            "asset_id": "ast_0f4a8efa9a64a6f1",
+            "file_path": "C:\\davinci ai\\IMG_3063.MOV",
+            "file_size_bytes": 271994649,
+            "media_kind": "video",
+            "duration_seconds": 180.97
+          },
+          {
+            "asset_id": "ast_868d9cb49e646a9e",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\01_Source_References\\Media\\IMG_3063.MOV",
+            "file_size_bytes": 271994649,
+            "media_kind": "video",
+            "duration_seconds": 180.97
+          },
+          {
+            "asset_id": "ast_44bc79bef1a6eeed",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_03_Monsoon_Miles\\imports\\videos\\IMG_3063.MOV",
+            "file_size_bytes": 271994649,
+            "media_kind": "video",
+            "duration_seconds": 180.97
+          },
+          {
+            "asset_id": "ast_066ed8fc890edf5c",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_05_The_Quieter_Side\\imports\\videos\\IMG_3063.MOV",
+            "file_size_bytes": 271994649,
+            "media_kind": "video",
+            "duration_seconds": 180.97
+          },
+          {
+            "asset_id": "ast_d1f99002d6196fd2",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_3063.MOV",
+            "file_size_bytes": 271994649,
+            "media_kind": "video",
+            "duration_seconds": 180.97
+          },
+          {
+            "asset_id": "ast_cf0681fcca35c594",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3063.MOV",
+            "file_size_bytes": 271994649,
+            "media_kind": "video",
+            "duration_seconds": 180.97
+          }
+        ]
+      },
+      {
+        "partial_hash": "d33163036986c01d7f8eec5536077b882a2ceb38ea3ec31a61548d5df42a49ca",
+        "file_count": 6,
+        "total_bytes": 1567825914,
+        "wasted_bytes": 1306521595,
+        "files": [
+          {
+            "asset_id": "ast_697b925cf2f03abe",
+            "file_path": "C:\\davinci ai\\IMG_E3069.MOV",
+            "file_size_bytes": 261304319,
+            "media_kind": "video",
+            "duration_seconds": 183.433
+          },
+          {
+            "asset_id": "ast_778559c38d6bf9bd",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\01_Source_References\\Media\\IMG_E3069.MOV",
+            "file_size_bytes": 261304319,
+            "media_kind": "video",
+            "duration_seconds": 183.433
+          },
+          {
+            "asset_id": "ast_4c5ea4db87f4f821",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\IMG_E3069.MOV",
+            "file_size_bytes": 261304319,
+            "media_kind": "video",
+            "duration_seconds": 183.433
+          },
+          {
+            "asset_id": "ast_d7f14e0231f9856f",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_03_Monsoon_Miles\\imports\\videos\\IMG_E3069.MOV",
+            "file_size_bytes": 261304319,
+            "media_kind": "video",
+            "duration_seconds": 183.433
+          },
+          {
+            "asset_id": "ast_983e08c5cc9a2504",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S01_Meghalaya_in_Motion\\imports\\videos\\IMG_E3069.MOV",
+            "file_size_bytes": 261304319,
+            "media_kind": "video",
+            "duration_seconds": 183.433
+          },
+          {
+            "asset_id": "ast_8b4def05324d9c55",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_E3069.MOV",
+            "file_size_bytes": 261304319,
+            "media_kind": "video",
+            "duration_seconds": 183.433
+          }
+        ]
+      },
+      {
+        "partial_hash": "b3c5766c252803c778fa9d07c2628a0bfdc25d8677f04247332e58dcc4e01e5e",
+        "file_count": 6,
+        "total_bytes": 1304734008,
+        "wasted_bytes": 1087278340,
+        "files": [
+          {
+            "asset_id": "ast_9826d589e6b82f21",
+            "file_path": "C:\\davinci ai\\VID_20260824_235223085.mp4",
+            "file_size_bytes": 217455668,
+            "media_kind": "video",
+            "duration_seconds": 100.848
+          },
+          {
+            "asset_id": "ast_35b16e813b5fb0a6",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\01_Source_References\\Media\\VID_20260824_235223085.mp4",
+            "file_size_bytes": 217455668,
+            "media_kind": "video",
+            "duration_seconds": 100.848
+          },
+          {
+            "asset_id": "ast_729ceecb22c9e21d",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_01_The_Way_to_the_Clouds\\imports\\videos\\VID_20260824_235223085.mp4",
+            "file_size_bytes": 217455668,
+            "media_kind": "video",
+            "duration_seconds": 100.848
+          },
+          {
+            "asset_id": "ast_7a75a44178f42052",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S06_Guwahati_City_Pulse\\imports\\videos\\VID_20260824_235223085.mp4",
+            "file_size_bytes": 217455668,
+            "media_kind": "video",
+            "duration_seconds": 100.848
+          },
+          {
+            "asset_id": "ast_2ecec80900466fe0",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\_mcp_test\\imports\\videos\\intro.mp4",
+            "file_size_bytes": 217455668,
+            "media_kind": "video",
+            "duration_seconds": 100.848
+          },
+          {
+            "asset_id": "ast_83aa3a2604e9dd44",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\_mcp_test_texttrack\\imports\\videos\\a.mp4",
+            "file_size_bytes": 217455668,
+            "media_kind": "video",
+            "duration_seconds": 100.848
+          }
+        ]
+      },
+      {
+        "partial_hash": "57dfe8beea70b5ba6e1fb9d24d472b14b425233e0ea91d7c614a2c448ba1ed35",
+        "file_count": 5,
+        "total_bytes": 1199851450,
+        "wasted_bytes": 959881160,
+        "files": [
+          {
+            "asset_id": "ast_14799e4ce53aebcd",
+            "file_path": "C:\\davinci ai\\IMG_3329.MOV",
+            "file_size_bytes": 239970290,
+            "media_kind": "video",
+            "duration_seconds": 194.428
+          },
+          {
+            "asset_id": "ast_4993260b1fa855a1",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\Morning\\01_Source_References\\Media\\IMG_3329.MOV",
+            "file_size_bytes": 239970290,
+            "media_kind": "video",
+            "duration_seconds": 194.428
+          },
+          {
+            "asset_id": "ast_988183652e4415d6",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Long_03_Monsoon_Miles\\imports\\videos\\IMG_3329.MOV",
+            "file_size_bytes": 239970290,
+            "media_kind": "video",
+            "duration_seconds": 194.428
+          },
+          {
+            "asset_id": "ast_2933a6d44bd82b0f",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S03_The_Road_to_the_Hills\\imports\\videos\\IMG_3329.MOV",
+            "file_size_bytes": 239970290,
+            "media_kind": "video",
+            "duration_seconds": 194.428
+          },
+          {
+            "asset_id": "ast_bac570f0ed9cc78f",
+            "file_path": "C:\\davinci ai\\_VideoProductionStudio\\_MCP_Production\\MakeMyClip\\Short_S07_Monsoon_Mood\\imports\\videos\\IMG_3329.MOV",
+            "file_size_bytes": 239970290,
+            "media_kind": "video",
+            "duration_seconds": 194.428
+          }
+        ]
+      }
+    ]
+  },
+  "storage_consumption": {
+    "thumbnail_cache_bytes": 3424043,
+    "thumbnail_cache_mb": 3.27,
+    "thumbnail_cache_dir": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\workspace\\AI_Director\\cache\\thumbnails",
+    "database_size_mb": 3.87,
+    "database_path": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\workspace\\AI_Director\\media_memory.sqlite3",
+    "estimated_proxy_storage_mb": 4835.46
+  },
+  "health_and_errors": {
+    "corrupted_or_error_files": 4
+  },
+  "output_locations": {
+    "sqlite_table_inventory": "user_media_inventory",
+    "sqlite_table_runs": "media_scan_runs",
+    "thumbnail_cache": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\workspace\\AI_Director\\cache\\thumbnails"
+  }
+}

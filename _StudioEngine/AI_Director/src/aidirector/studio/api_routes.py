@@ -17,6 +17,7 @@ from pydantic import BaseModel, Field
 
 from .db import init_studio_db
 from .gpu_manager import GPUResourceManager
+from .media_scanner import SafeMediaScanner
 from .supervisor import ProductionSupervisor
 
 studio_router = APIRouter(prefix="/api/studio", tags=["studio"])
@@ -162,3 +163,98 @@ def get_job_status(job_token: str) -> Dict[str, Any]:
     if job_token not in _active_jobs:
         raise HTTPException(404, f"Job not found: {job_token}")
     return _active_jobs[job_token]
+
+
+class MediaScanRequest(BaseModel):
+    root_path: str = Field(default=r"C:\davinci ai")
+    custom_exclusions: Optional[List[str]] = Field(default=None)
+    generate_thumbnails: bool = Field(default=True)
+    max_thumbnails: int = Field(default=500)
+
+
+@studio_router.post("/media-library/scan")
+def trigger_media_scan(
+    req: MediaScanRequest,
+    request: Request,
+) -> Dict[str, Any]:
+    """Execute safe, read-only media scan over designated root directory."""
+    db_path = request.app.state.config.paths.db_path
+    scanner = SafeMediaScanner(db_path=Path(db_path))
+    summary = scanner.scan_directory(
+        root_path=Path(req.root_path),
+        custom_exclusions=req.custom_exclusions,
+        generate_thumbnails=req.generate_thumbnails,
+        max_thumbnails=req.max_thumbnails,
+    )
+    from dataclasses import asdict
+    return asdict(summary)
+
+
+@studio_router.get("/media-library/inventory")
+def get_media_inventory(
+    request: Request,
+    limit: int = 100,
+    offset: int = 0,
+    media_kind: Optional[str] = None,
+    search: Optional[str] = None,
+    duplicates_only: bool = False,
+) -> Dict[str, Any]:
+    """Paginate and search indexed media library."""
+    db_path = request.app.state.config.paths.db_path
+    return SafeMediaScanner.query_inventory(
+        db_path=Path(db_path),
+        limit=limit,
+        offset=offset,
+        media_kind=media_kind,
+        search=search,
+        duplicates_only=duplicates_only,
+    )
+
+
+@studio_router.get("/media-library/duplicates")
+def get_media_duplicates(request: Request) -> Dict[str, Any]:
+    """Identify duplicate clusters grouped by partial content hash."""
+    db_path = request.app.state.config.paths.db_path
+    groups = SafeMediaScanner.query_duplicate_groups(db_path=Path(db_path))
+    return {"duplicate_groups": groups, "total_duplicate_clusters": len(groups)}
+
+
+@studio_router.get("/media-library/stats")
+def get_media_stats(request: Request, conn: sqlite3.Connection = Depends(get_db)) -> Dict[str, Any]:
+    """Return high-level summary statistics of the media inventory."""
+    row = conn.execute(
+        """
+        SELECT
+            count(*) as total_assets,
+            sum(CASE WHEN media_kind = 'video' THEN 1 ELSE 0 END) as total_videos,
+            sum(CASE WHEN media_kind = 'image' THEN 1 ELSE 0 END) as total_images,
+            sum(CASE WHEN media_kind = 'audio' THEN 1 ELSE 0 END) as total_audio,
+            sum(file_size_bytes) as total_bytes,
+            sum(CASE WHEN is_duplicate = 1 THEN 1 ELSE 0 END) as total_duplicates,
+            sum(CASE WHEN is_duplicate = 1 THEN file_size_bytes ELSE 0 END) as duplicate_bytes,
+            sum(CASE WHEN is_corrupted = 1 THEN 1 ELSE 0 END) as total_corrupted,
+            sum(CASE WHEN media_kind = 'video' THEN duration_seconds ELSE 0 END) as total_video_duration_seconds
+        FROM user_media_inventory
+        """
+    ).fetchone()
+    
+    total_bytes = row["total_bytes"] or 0
+    dup_bytes = row["duplicate_bytes"] or 0
+    vid_dur = row["total_video_duration_seconds"] or 0.0
+    
+    # 540p proxy estimation: ~15 MB per minute
+    est_proxy_mb = round((vid_dur / 60.0) * 15.0, 2)
+    
+    return {
+        "total_assets": row["total_assets"],
+        "total_videos": row["total_videos"],
+        "total_images": row["total_images"],
+        "total_audio": row["total_audio"],
+        "total_size_mb": round(total_bytes / (1024 * 1024), 2),
+        "total_size_gb": round(total_bytes / (1024 * 1024 * 1024), 3),
+        "total_duplicates": row["total_duplicates"],
+        "duplicate_size_mb": round(dup_bytes / (1024 * 1024), 2),
+        "total_corrupted": row["total_corrupted"],
+        "total_video_duration_minutes": round(vid_dur / 60.0, 2),
+        "estimated_proxy_storage_mb": est_proxy_mb,
+    }

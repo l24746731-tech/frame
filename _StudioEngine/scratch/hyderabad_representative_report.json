@@ -1,0 +1,28 @@
+{
+  "project": "HYDERABAD: THE RISE",
+  "project_id": "prj_hyderabad_rise",
+  "shot_a": {
+    "title": "Rudra Arrival at MGBS in Rain",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\scratch\\hyderabad_renders\\clip_hyd_rep_01_wan.mp4",
+    "actual_method": "wan22_diffusion",
+    "model_name": "wan2.2_ti2v_5B_fp16.safetensors",
+    "quantization": "fp8_e4m3fn",
+    "resolution": "1920x1080",
+    "frames": 96,
+    "temporal_diffusion_verified": true,
+    "variance_ratio": 162.98169723170378
+  },
+  "shot_b": {
+    "title": "Hyderabad The Rise 3D Title Genesis",
+    "path": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\scratch\\hyderabad_renders\\blender_hyd_rep_02_blender.mp4",
+    "actual_method": "blender_3d",
+    "engine": "Blender 5.3 EEVEE / Cycles",
+    "resolution": "1920x1080",
+    "frames": 96
+  },
+  "gpu_telemetry": {
+    "vram_free_mb": 4785,
+    "vram_used_mb": 3107,
+    "active_lease": null
+  }
+}

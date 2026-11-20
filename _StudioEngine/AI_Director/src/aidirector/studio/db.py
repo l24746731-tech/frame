@@ -132,6 +132,54 @@ STUDIO_MIGRATIONS = [
         created_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
     CREATE INDEX IF NOT EXISTS idx_qc_project ON qc_reports(project_id);
+
+    CREATE TABLE IF NOT EXISTS user_media_inventory (
+        asset_id TEXT PRIMARY KEY,
+        file_path TEXT NOT NULL UNIQUE,
+        file_name TEXT NOT NULL,
+        file_extension TEXT NOT NULL,
+        media_kind TEXT NOT NULL, -- video | image | audio
+        file_size_bytes INTEGER NOT NULL,
+        partial_hash TEXT NOT NULL,
+        is_duplicate INTEGER NOT NULL DEFAULT 0,
+        duplicate_of_id TEXT REFERENCES user_media_inventory(asset_id),
+        duration_seconds REAL,
+        width INTEGER,
+        height INTEGER,
+        fps REAL,
+        video_codec TEXT,
+        audio_codec TEXT,
+        audio_channels INTEGER,
+        created_timestamp TEXT,
+        modified_timestamp TEXT,
+        scanned_at TEXT NOT NULL DEFAULT (datetime('now')),
+        thumbnail_path TEXT,
+        proxy_path TEXT,
+        is_corrupted INTEGER NOT NULL DEFAULT 0,
+        error_message TEXT,
+        metadata_json TEXT NOT NULL DEFAULT '{}'
+    );
+    CREATE INDEX IF NOT EXISTS idx_media_kind ON user_media_inventory(media_kind);
+    CREATE INDEX IF NOT EXISTS idx_media_hash ON user_media_inventory(partial_hash);
+    CREATE INDEX IF NOT EXISTS idx_media_dup ON user_media_inventory(is_duplicate);
+
+    CREATE TABLE IF NOT EXISTS media_scan_runs (
+        scan_id TEXT PRIMARY KEY,
+        root_path TEXT NOT NULL,
+        total_files_scanned INTEGER NOT NULL,
+        total_indexed INTEGER NOT NULL,
+        total_videos INTEGER NOT NULL,
+        total_images INTEGER NOT NULL,
+        total_audio INTEGER NOT NULL,
+        total_size_bytes INTEGER NOT NULL,
+        total_duplicates INTEGER NOT NULL,
+        total_duplicate_bytes INTEGER NOT NULL,
+        total_excluded_items INTEGER NOT NULL,
+        total_errors INTEGER NOT NULL,
+        duration_seconds REAL NOT NULL,
+        exclusions_json TEXT NOT NULL DEFAULT '[]',
+        scanned_at TEXT NOT NULL DEFAULT (datetime('now'))
+    );
     """
 ]
 
