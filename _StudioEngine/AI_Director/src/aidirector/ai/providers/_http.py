@@ -12,11 +12,52 @@ import mimetypes
 import re
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 import httpx
 
 from ...config import ModelEndpointConfig
 from ...errors import ProviderError
+
+
+def is_local_ollama(cfg: ModelEndpointConfig) -> bool:
+    """True only for the user's loopback Ollama OpenAI-compatible endpoint."""
+    if not cfg.base_url:
+        return False
+    try:
+        parsed = urlsplit(cfg.base_url)
+        return (
+            parsed.scheme in {"http", "https"}
+            and parsed.hostname in {"127.0.0.1", "localhost", "::1"}
+            and parsed.port == 11434
+        )
+    except ValueError:
+        return False
+
+
+async def unload_ollama_model(cfg: ModelEndpointConfig) -> None:
+    """Release an Ollama model's VRAM immediately after its AI Director phase."""
+    if not is_local_ollama(cfg):
+        return
+    parsed = urlsplit(cfg.base_url or "")
+    base_url = f"{parsed.scheme}://{parsed.netloc}"
+    try:
+        async with httpx.AsyncClient(base_url=base_url, timeout=20.0) as client:
+            response = await client.post(
+                "/api/generate",
+                json={
+                    "model": cfg.model,
+                    "prompt": "",
+                    "stream": False,
+                    "keep_alive": 0,
+                },
+            )
+            if response.status_code >= 400:
+                raise ProviderError(
+                    f"Ollama model unload HTTP {response.status_code}: {response.text[:300]}"
+                )
+    except httpx.HTTPError as exc:
+        raise ProviderError(f"could not release local Ollama model {cfg.model}: {exc}") from exc
 
 
 def make_client(cfg: ModelEndpointConfig, timeout: float = 600.0) -> httpx.AsyncClient:
@@ -96,16 +137,40 @@ def extract_json_object(text: str) -> dict[str, Any]:
     This is schema-repair plumbing (fenced blocks, surrounding prose), not
     free-text parsing of meaning — meaning always goes through pydantic
     validation afterwards (AGENT.md §28).
+
+    The function extracts the first valid JSON object it can find;
+    it does NOT reconstruct or guess at missing fields.
     """
+
     candidates: list[str] = []
     stripped = text.strip()
+
+    # 1. Pure JSON at the start
     if stripped.startswith("{"):
         candidates.append(stripped)
-    candidates.extend(m.group(1) for m in _JSON_BLOCK.finditer(text))
+
+    # 2. Fenced JSON blocks (```json ... ``` or ``` ... ```
+    for m in _JSON_BLOCK.finditer(text):
+        block = m.group(1).strip()
+        if block.startswith("{"):
+            candidates.append(block)
+
+    # 3. Standalone JSON: earliest { ... } pair that parses as a dict
     start = text.find("{")
     end = text.rfind("}")
     if start != -1 and end > start:
-        candidates.append(text[start : end + 1])
+        candidate = text[start : end + 1]
+        # Only add if it has a reasonable chance of being valid;
+        # json.loads will reject truly malformed strings.
+        try:
+            obj = json.loads(candidate)
+            if isinstance(obj, dict):
+                candidates.append(candidate)
+        except json.JSONDecodeError:
+            pass  # not a valid dict — skip, don't invent a partial recovery
+
+    # 4. Prose-surrounded JSON: find the smallest valid dict candidate
+    #    by trying each candidate and preferring the one that parses cleanly.
 
     last_error: Exception | None = None
     for candidate in candidates:
@@ -116,4 +181,8 @@ def extract_json_object(text: str) -> dict[str, Any]:
             continue
         if isinstance(obj, dict):
             return obj
-    raise ProviderError(f"no JSON object found in model output: {last_error}")
+
+    # Classification: help the caller understand why we failed
+    if last_error is not None:
+        raise ProviderError(f"no JSON object found in model output: {last_error}")
+    raise ProviderError("no JSON object found in model output")

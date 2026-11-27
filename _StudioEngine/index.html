@@ -132,10 +132,24 @@ let rows=[['DaVinci Resolve',d.resolve_version],['Resolve MCP',d.resolve_mcp_ins
 document.getElementById('diag').innerHTML=rows.map(x=>'<div class="item"><span class="muted">'+x[0]+'</span><span>'+x[1]+'</span></div>').join('');
 let mods=[['ComfyUI Core',d.comfyui_installed],['VideoHelperSuite',d.videosuite_ready],['KJ Nodes',d.kjnodes_ready],['Qwen3.5 4B Vision',d.vision_model_ready],['SDXL Base 1.0',d.sdxl_base_ready],['Wan 2.2 5B',d.wan_models_ready?'Ready':('Downloading · '+(d.wan_downloaded_gb||0).toFixed(2)+' / 18.15 GB')],['Real-ESRGAN','Installed · 2x GPU test passed'],['faster-whisper / PySceneDetect',d.analysis_packages_ready]];
 document.getElementById('models').innerHTML=mods.map(x=>'<div class="item"><span>'+x[0]+'</span><span class="'+(x[1]===true?'status':'muted')+'">'+(x[1]===true?'● Ready':(x[1]===false?'Not ready':x[1]))+'</span></div>').join('');
-let running=Object.values(d.jobs||{}).filter(j=>j.status==='running');
-if(running.length){log(running.map(j=>j.name+' · PID '+j.pid+'\nLog: '+j.log).join('\n\n'));document.getElementById('progress').style.width='55%'}
+  let running=Object.values(d.jobs||{}).filter(j=>j.status==='running');
+  const runningNames=new Set(running.map(j=>j.name));
+  const jobButtons={'runAnalysis':'analysis','runVision':'vision','transcribe':'transcription','buildEdl':'edl','upscalePhotos':'photo_upscale','runQuality':'quality_reframe'};
+  for(const [btn,name] of Object.entries(jobButtons)){
+    const el=document.getElementById(btn);
+    if(el){
+      if(!el.dataset.origText) el.dataset.origText=el.textContent;
+      el.disabled=runningNames.has(name);
+      el.title=runningNames.has(name)?'実行中のため一時的に無効です':'' ;
+    }
+  }
+  if(running.length){log(running.map(j=>j.name+' · PID '+j.pid+'\nLog: '+j.log).join('\n\n'));document.getElementById('progress').style.width='55%'}
 else if(d.last_analysis){log('Last analysis: '+d.last_analysis.asset_count+' assets / '+d.last_analysis.scene_count+' scenes\nReport: '+d.last_analysis.manifest+'\nContact sheet: '+d.last_analysis.contact_sheet);document.getElementById('progress').style.width='100%'}
 if(d.last_analysis?.contact_sheet)document.getElementById('preview').innerHTML='<img src="/api/contact-sheet?t='+Date.now()+'">';
 }catch(e){log('Dashboard API unavailable: '+e)}}
-refresh();setInterval(refresh,3000);
+let dashTimer=null;
+function dashTick(){ if(document.visibilityState!=='hidden'){ try{refresh();}catch(e){/* already logged inside refresh */} } }
+dashTick();
+dashTimer=setInterval(dashTick,3000);
+document.addEventListener('visibilitychange',dashTick);
 </script></body></html>

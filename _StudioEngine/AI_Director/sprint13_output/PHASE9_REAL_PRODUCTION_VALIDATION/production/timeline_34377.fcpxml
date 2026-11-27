@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.10">
+  <resources>
+    <format id="r1" name="FFVideoFormat_30" frameDuration="1/30s" width="1920" height="1080" />
+    <asset id="r2" name="" start="0s" hasVideo="1" hasAudio="1" format="r1">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/AI_Director" />
+    </asset>
+    <asset id="r3" name="sprint9_demo.mp4" start="0s" hasVideo="0" hasAudio="1" duration="1350/30s">
+      <media-rep kind="original-media" src="file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/AI_Director/sprint9_output/sprint9_demo.mp4" />
+    </asset>
+  </resources>
+  <library>
+    <event name="AI Director">
+      <project name="Mountain journey travel film">
+        <sequence format="r1" duration="1164/30s" tcStart="0s">
+          <spine>
+            <asset-clip ref="r2" name="" offset="0/30s" start="0/30s" duration="150/30s" format="r1">
+              <note>[act_1] Selected for opening role</note>
+              <asset-clip ref="r3" name="sprint9_demo.mp4" lane="-1" offset="0/30s" start="0s" duration="1164/30s" audioRole="music">
+                <adjust-volume amount="-7.9588dB" />
+                <note>[BGM] Background music (fade/ducking applied in preview only)</note>
+              </asset-clip>
+            </asset-clip>
+            <asset-clip ref="r2" name="" offset="150/30s" start="0/30s" duration="150/30s" format="r1">
+              <note>[act_1] Selected for journey role</note>
+            </asset-clip>
+            <asset-clip ref="r2" name="" offset="300/30s" start="0/30s" duration="90/30s" format="r1">
+              <note>[act_2] Selected for development role</note>
+            </asset-clip>
+            <asset-clip ref="r2" name="" offset="390/30s" start="0/30s" duration="90/30s" format="r1">
+              <note>[act_2] Selected for highlight role</note>
+            </asset-clip>
+            <asset-clip ref="r2" name="" offset="480/30s" start="0/30s" duration="90/30s" format="r1">
+              <note>[act_2] Selected for detail role</note>
+            </asset-clip>
+            <asset-clip ref="r2" name="" offset="570/30s" start="0/30s" duration="179/30s" format="r1">
+              <note>[act_3] Selected for scenic role</note>
+            </asset-clip>
+            <asset-clip ref="r2" name="" offset="749/30s" start="0/30s" duration="176/30s" format="r1">
+              <note>[act_3] Selected for audio role</note>
+            </asset-clip>
+            <asset-clip ref="r2" name="" offset="924/30s" start="0/30s" duration="240/30s" format="r1">
+              <note>[act_4] Selected for ending role</note>
+            </asset-clip>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

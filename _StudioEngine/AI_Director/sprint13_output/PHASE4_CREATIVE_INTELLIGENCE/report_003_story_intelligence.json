@@ -1,0 +1,20 @@
+{
+  "report_id": "PHASE4-RPT-003",
+  "title": "Story Intelligence Report",
+  "generated": "2026-11-27T08:58:42.537140",
+  "status": "complete",
+  "narrative_arc": "hero_journey",
+  "theme": "Journey and discovery: journey through the mountains",
+  "core_message": "The protagonist transforms through experience",
+  "pacing_guidance": "start moderate building, build to peak, rewarding resolution",
+  "brief_alignment": 0.33,
+  "narrative_values_detected": [
+    "mood_cool"
+  ],
+  "scene_roles": {
+    "scene_1": "establishing",
+    "scene_2": "transition"
+  },
+  "recommendations_count": 5,
+  "rationale": "Narrative structure adapted to travel film project type with hero journey arc"
+}

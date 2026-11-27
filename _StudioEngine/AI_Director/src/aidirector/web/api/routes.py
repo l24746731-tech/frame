@@ -390,6 +390,14 @@ def segment_frame(
             raise HTTPException(500, f"frame extraction failed: {exc}") from exc
     if not out.is_file():
         raise HTTPException(404, "no frame at requested time")
+    # Keep the per-asset scrub cache bounded so prolonged scrubbing cannot
+    # grow the disk without limit; old buckets are evicted first.
+    try:
+        cached = sorted(cache_dir.glob("*.jpg"), key=lambda p: p.stat().st_mtime)
+        while len(cached) > 192:
+            cached.pop(0).unlink()
+    except Exception:
+        pass
     return FileResponse(out, media_type="image/jpeg")
 
 

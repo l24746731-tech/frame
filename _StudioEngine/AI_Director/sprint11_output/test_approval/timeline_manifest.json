@@ -1,0 +1,53 @@
+{
+  "project_id": "proj_4720",
+  "title": "Create a cinematic travel film from my footage.",
+  "objective": "Create a cinematic travel film from my footage.",
+  "fps": 30,
+  "resolution": [
+    2560,
+    1080
+  ],
+  "aspect_ratio": "2.35:1",
+  "target_duration": 60.0,
+  "actual_duration": 16.1,
+  "duration_status": "SOURCE_LIMITED",
+  "limitations": [
+    "EDL proposal only; this is not an NLE-native timeline yet.",
+    "Shot ranking is technical-only; VLM semantic review is not included."
+  ],
+  "clips": [
+    {
+      "index": 1,
+      "source_path": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\01_Intermediates\\shot_01.mov",
+      "source_in": 0.0,
+      "source_out": 5.0,
+      "duration": 5.0,
+      "timeline_start": 0.0,
+      "timeline_end": 5.0,
+      "story_beat": "opening",
+      "technical_score": 0.2
+    },
+    {
+      "index": 2,
+      "source_path": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\01_Intermediates\\shot_05.mov",
+      "source_in": 0.0,
+      "source_out": 5.3,
+      "duration": 5.3,
+      "timeline_start": 5.0,
+      "timeline_end": 10.3,
+      "story_beat": "establishing",
+      "technical_score": 0.2
+    },
+    {
+      "index": 3,
+      "source_path": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\01_Intermediates\\shot_10.mov",
+      "source_in": 0.0,
+      "source_out": 5.8,
+      "duration": 5.8,
+      "timeline_start": 10.3,
+      "timeline_end": 16.1,
+      "story_beat": "highlight",
+      "technical_score": 0.2
+    }
+  ]
+}

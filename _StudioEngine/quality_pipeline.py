@@ -141,6 +141,9 @@ def output_filter(meta,src,target,preset,focal_x,stabilize,lut):
     fps=max(24,min(60,fps))
     lutf=lut_path_filter(lut)
     quality=base_quality(meta,preset,stabilize)
+    # setparams writes Rec.709 frame properties into the encoder's H.264 VUI;
+    # output flags alone were insufficient in the installed FFmpeg 9 build.
+    rec709="setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709"
     hdr_transfer=str(meta.get("color_transfer") or "").lower()
     is_hdr=hdr_transfer in ("arib-std-b67","smpte2084")
     tone_map=("zscale=t=linear:npl=100,tonemap=tonemap=hable:desat=0,"
@@ -159,7 +162,7 @@ def output_filter(meta,src,target,preset,focal_x,stabilize,lut):
                   "scale=1080:1920:flags=lanczos")
         else:
             crop="scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920"
-        vf=f"{tone_map}{crop},{quality},fps={fps},setsar=1,format=yuv420p"
+        vf=f"{tone_map}{crop},{quality},{rec709},fps={fps},setsar=1,format=yuv420p"
         return "vf",vf,fps,badrot
     # Landscape: retain vertical imagery whole, with a blurred darkened duplicate as the background.
     if is_portrait:
@@ -167,10 +170,10 @@ def output_filter(meta,src,target,preset,focal_x,stabilize,lut):
             f"[bg0]scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,"
             f"crop=1920:1080,gblur=sigma=32,eq=brightness=-0.23[bg];"
             f"[fg0]scale=1920:1080:force_original_aspect_ratio=decrease:flags=lanczos[fg];"
-            f"[bg][fg]overlay=(W-w)/2:(H-h)/2,{lutf}{quality},fps={fps},setsar=1,format=yuv420p[v]")
+            f"[bg][fg]overlay=(W-w)/2:(H-h)/2,{lutf}{quality},{rec709},fps={fps},setsar=1,format=yuv420p[v]")
         # LUT/grade apply after composite; keep background and foreground aligned.
         return "filter_complex",fc,fps,badrot
-    vf=f"{tone_map}scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,{lutf}{quality},fps={fps},setsar=1,format=yuv420p"
+    vf=f"{tone_map}scale=1920:1080:force_original_aspect_ratio=increase:flags=lanczos,crop=1920:1080,{lutf}{quality},{rec709},fps={fps},setsar=1,format=yuv420p"
     return "vf",vf,fps,badrot
 
 def encode(src,dest,target,preset,stabilize,lut):
@@ -268,8 +271,13 @@ def main():
     report_path=out/"Quality_Reframe_Report.json"
     report_path.write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding="utf-8")
     write_log(f"COMPLETE successes={sum(1 for x in reports if x.get('full_decode_pass'))} failures={sum(1 for x in reports if x.get('status')=='FAILED')} report={report_path}")
-    print(json.dumps({"report":str(report_path),"successes":sum(1 for x in reports if x.get("full_decode_pass")),
-                      "failures":sum(1 for x in reports if x.get("status")=="FAILED"),"outputs":[x.get("output") for x in reports if x.get("full_decode_pass")]},indent=2),flush=True)
+    successes=sum(1 for x in reports if x.get("full_decode_pass"))
+    failures=sum(1 for x in reports if x.get("status")=="FAILED")
+    print(json.dumps({"report":str(report_path),"successes":successes,
+                      "failures":failures,"outputs":[x.get("output") for x in reports if x.get("full_decode_pass")]},indent=2),flush=True)
+    # A completed batch with failed outputs is not a successful process exit.
+    if failures:
+        raise SystemExit(2)
 
 if __name__=="__main__":
     try: main()

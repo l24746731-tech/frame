@@ -1,0 +1,288 @@
+{
+  "OTIO_SCHEMA": "Timeline.1",
+  "name": "Mountain journey travel film",
+  "tracks": {
+    "OTIO_SCHEMA": "Stack.1",
+    "name": "tracks",
+    "children": [
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "name": "V1",
+        "kind": "Video",
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 150
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/AI_Director"
+            },
+            "markers": [],
+            "metadata": {
+              "aidirector": {
+                "segment_id": "seg_000",
+                "story_beat": "act_1",
+                "reason": "Selected for opening role"
+              }
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 150
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/AI_Director"
+            },
+            "markers": [],
+            "metadata": {
+              "aidirector": {
+                "segment_id": "seg_001",
+                "story_beat": "act_1",
+                "reason": "Selected for journey role"
+              }
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 90
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/AI_Director"
+            },
+            "markers": [],
+            "metadata": {
+              "aidirector": {
+                "segment_id": "seg_002",
+                "story_beat": "act_2",
+                "reason": "Selected for development role"
+              }
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 90
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/AI_Director"
+            },
+            "markers": [],
+            "metadata": {
+              "aidirector": {
+                "segment_id": "seg_003",
+                "story_beat": "act_2",
+                "reason": "Selected for highlight role"
+              }
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 90
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/AI_Director"
+            },
+            "markers": [],
+            "metadata": {
+              "aidirector": {
+                "segment_id": "seg_004",
+                "story_beat": "act_2",
+                "reason": "Selected for detail role"
+              }
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 179
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/AI_Director"
+            },
+            "markers": [],
+            "metadata": {
+              "aidirector": {
+                "segment_id": "seg_005",
+                "story_beat": "act_3",
+                "reason": "Selected for scenic role"
+              }
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 176
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/AI_Director"
+            },
+            "markers": [],
+            "metadata": {
+              "aidirector": {
+                "segment_id": "seg_006",
+                "story_beat": "act_3",
+                "reason": "Selected for audio role"
+              }
+            }
+          },
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 240
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/AI_Director"
+            },
+            "markers": [],
+            "metadata": {
+              "aidirector": {
+                "segment_id": "seg_007",
+                "story_beat": "act_4",
+                "reason": "Selected for ending role"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "OTIO_SCHEMA": "Track.1",
+        "name": "A1 Music",
+        "kind": "Audio",
+        "children": [
+          {
+            "OTIO_SCHEMA": "Clip.2",
+            "name": "sprint9_demo.mp4",
+            "source_range": {
+              "OTIO_SCHEMA": "TimeRange.1",
+              "start_time": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 0
+              },
+              "duration": {
+                "OTIO_SCHEMA": "RationalTime.1",
+                "rate": 30.0,
+                "value": 1164
+              }
+            },
+            "media_reference": {
+              "OTIO_SCHEMA": "ExternalReference.1",
+              "target_url": "file:///C:/davinci%20ai/_VideoProductionStudio/_StudioEngine/AI_Director/sprint9_output/sprint9_demo.mp4"
+            },
+            "markers": [],
+            "metadata": {
+              "aidirector": {
+                "role": "music",
+                "gain_db": -7.958800173440752,
+                "fade_in": 2.0,
+                "fade_out": 3.0,
+                "ducking": true,
+                "reason": "Background music"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

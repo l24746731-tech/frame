@@ -1,0 +1,35 @@
+{
+  "sprint": 10,
+  "title": "Professional Colour Grading, HDR Workflows and Cinematic Finishing",
+  "date": "2026-11-26 22:49",
+  "source_footage": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\01_Intermediates\\shot_01.mov",
+  "outputs": {
+    "final_sdr": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint10_output\\final_sdr.mp4",
+    "cinematic_grade": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint10_output\\cinematic_grade.mp4",
+    "lut_applied": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint10_output\\lut_applied.mp4",
+    "lut_file": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint10_output\\cinematic_look.cube"
+  },
+  "colour_analysis": {
+    "overall_score": 0.588,
+    "grade": "C - Fair"
+  },
+  "hdr_detection": {
+    "status": "success",
+    "is_genuine_hdr": false,
+    "hdr_format": null,
+    "color_transfer": "iec61966-2-1",
+    "color_primaries": "bt709",
+    "color_space": "unknown",
+    "bit_depth": "10",
+    "pix_fmt": "yuv422p10le",
+    "recommendation": "Use SDR workflow (source is SDR)"
+  },
+  "shot_matching": {
+    "shots_matched": 3
+  },
+  "processing_time_seconds": 15.57,
+  "hardware": {
+    "gpu": "NVIDIA RTX 5070 Laptop, 8GB VRAM",
+    "ram": "24GB"
+  }
+}

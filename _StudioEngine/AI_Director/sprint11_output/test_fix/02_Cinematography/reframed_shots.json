@@ -1,0 +1,46 @@
+{
+  "count": 3,
+  "target_resolution": [
+    2560,
+    1080
+  ],
+  "fps": 30,
+  "clips": [
+    {
+      "index": 1,
+      "source_path": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\01_Intermediates\\shot_01.mov",
+      "source_in": 0.0,
+      "source_out": 5.0,
+      "duration": 5.0,
+      "timeline_start": 0.0,
+      "timeline_end": 5.0,
+      "story_beat": "opening",
+      "technical_score": 0.2,
+      "render_path": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\test_fix\\02_Cinematography\\shots\\shot_001_reframed.mp4"
+    },
+    {
+      "index": 2,
+      "source_path": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\01_Intermediates\\shot_05.mov",
+      "source_in": 0.0,
+      "source_out": 5.3,
+      "duration": 5.3,
+      "timeline_start": 5.0,
+      "timeline_end": 10.3,
+      "story_beat": "establishing",
+      "technical_score": 0.2,
+      "render_path": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\test_fix\\02_Cinematography\\shots\\shot_002_reframed.mp4"
+    },
+    {
+      "index": 3,
+      "source_path": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\01_Intermediates\\shot_10.mov",
+      "source_in": 0.0,
+      "source_out": 5.8,
+      "duration": 5.8,
+      "timeline_start": 10.3,
+      "timeline_end": 16.1,
+      "story_beat": "highlight",
+      "technical_score": 0.2,
+      "render_path": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\test_fix\\02_Cinematography\\shots\\shot_003_reframed.mp4"
+    }
+  ]
+}

@@ -45,23 +45,22 @@ class DaVinciResolveIntegration:
         except Exception:
             pass
 
-        if is_process_running and RESOLVE_SCRIPT_MODULE.is_dir():
-            if str(RESOLVE_SCRIPT_MODULE) not in sys.path:
-                sys.path.insert(0, str(RESOLVE_SCRIPT_MODULE))
-            try:
-                import DaVinciResolveScript as dvr
-                resolve = dvr.scriptapp("Resolve")
-                if resolve is not None:
-                    scripting_available = True
-            except Exception:
-                pass
-
+        # Do not import Blackmagic's native DaVinciResolveScript extension in
+        # the AI Director process. Resolve 19 ships a version-specific native
+        # module; loading it into an unsupported Python ABI can terminate the
+        # interpreter with an access violation (not a catchable Python error).
+        # The in-process API is therefore reported as unprobed. Live scripting
+        # should be exercised through the separate Resolve MCP bridge, while
+        # FCPXML/OTIO/EDL interchange remains available independently.
         return {
             "installed_version": self.resolve_version,
-            "executable_found": True,
+            "executable_found": Path(
+                r"C:\Program Files\Blackmagic Design\DaVinci Resolve\Resolve.exe"
+            ).is_file(),
             "process_running": is_process_running,
             "scripting_api_active": scripting_available,
-            "interchange_support": ["FCPXML", "OTIO", "EDL", "DRP"],
+            "scripting_api_probe": "not_attempted_native_abi_safe_mode",
+            "interchange_support": ["FCPXML", "OTIO", "EDL"],
             "fallback_engine": "FFmpeg Master Pipeline",
         }
 

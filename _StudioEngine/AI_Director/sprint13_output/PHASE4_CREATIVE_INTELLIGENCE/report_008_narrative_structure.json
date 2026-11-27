@@ -1,0 +1,22 @@
+{
+  "report_id": "PHASE4-RPT-008",
+  "title": "Narrative Structure Report",
+  "generated": "2026-11-27T08:58:42.539140",
+  "status": "complete",
+  "narrative_arc": "hero_journey",
+  "arc_description": "The hero's journey: ordinary world, call to adventure, trials, transformation, return",
+  "act_breaks": [
+    0.3,
+    0.6,
+    1.0
+  ],
+  "theme": "Journey and discovery: journey through the mountains",
+  "core_message": "The protagonist transforms through experience",
+  "emotional_peaks": [
+    0.2,
+    0.5,
+    0.8
+  ],
+  "pacing_guidance": "start moderate building, build to peak, rewarding resolution",
+  "alignment_with_brief": "Moderate - arc matches travel_film project type"
+}

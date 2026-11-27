@@ -1,0 +1,58 @@
+{
+  "method": "profile_template_not_llm",
+  "objective": "Create a cinematic travel film from my footage.",
+  "creative_style": "Cinematic Travel Film",
+  "beats": [
+    {
+      "source_path": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\01_Intermediates\\shot_01.mov",
+      "source_name": "shot_01.mov",
+      "source_in": 0.0,
+      "source_out": 5.0,
+      "duration": 5.0,
+      "sample_timestamp": 2.5,
+      "technical_score": 0.2,
+      "score_method": "opencv_laplacian_luma_clipping",
+      "score_reasons": [],
+      "score_warnings": [
+        "no sharpness data",
+        "no luma data",
+        "no VLM concept detected"
+      ],
+      "story_beat": "opening"
+    },
+    {
+      "source_path": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\01_Intermediates\\shot_05.mov",
+      "source_name": "shot_05.mov",
+      "source_in": 0.0,
+      "source_out": 5.3,
+      "duration": 5.3,
+      "sample_timestamp": 2.65,
+      "technical_score": 0.2,
+      "score_method": "opencv_laplacian_luma_clipping",
+      "score_reasons": [],
+      "score_warnings": [
+        "no sharpness data",
+        "no luma data",
+        "no VLM concept detected"
+      ],
+      "story_beat": "establishing"
+    },
+    {
+      "source_path": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\01_Intermediates\\shot_10.mov",
+      "source_name": "shot_10.mov",
+      "source_in": 0.0,
+      "source_out": 5.8,
+      "duration": 5.8,
+      "sample_timestamp": 2.9,
+      "technical_score": 0.2,
+      "score_method": "opencv_laplacian_luma_clipping",
+      "score_reasons": [],
+      "score_warnings": [
+        "no sharpness data",
+        "no luma data",
+        "no VLM concept detected"
+      ],
+      "story_beat": "highlight"
+    }
+  ]
+}

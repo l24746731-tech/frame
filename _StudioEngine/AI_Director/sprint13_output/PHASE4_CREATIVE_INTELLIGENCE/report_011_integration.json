@@ -1,0 +1,19 @@
+{
+  "report_id": "PHASE4-RPT-011",
+  "title": "UnifiedProductionDirector Integration Readiness Report",
+  "generated": "2026-11-27T08:58:42.540140",
+  "status": "pending_integration",
+  "integration_status": "not_integrated",
+  "integration_targets": [
+    "production_orchestrator.py - 14-stage DAG orchestrator",
+    "director_sprint11.py - UnifiedProductionDirector",
+    "director_sprint11.py - Production execution engine"
+  ],
+  "required_adaptations": [
+    "Map creative intelligence output to production director decision format",
+    "Integrate shot selection recommendations into timeline editing workflow",
+    "Map narrative structure to sequence-level metadata",
+    "Support model_analysis_available flag in metadata operations"
+  ],
+  "estimated_effort": "2-3 days for basic integration, 1-2 weeks for full workflow integration"
+}

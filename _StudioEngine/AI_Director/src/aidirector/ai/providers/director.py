@@ -13,7 +13,13 @@ from ...config import ModelEndpointConfig
 from ...errors import ProviderError, StructuredOutputError
 from ...logging import get_logger
 from ..schemas import Message
-from ._http import chat_completion, extract_json_object, make_client
+from ._http import (
+    chat_completion,
+    extract_json_object,
+    is_local_ollama,
+    make_client,
+    unload_ollama_model,
+)
 
 log = get_logger("provider.director")
 
@@ -54,7 +60,9 @@ class OpenAICompatibleDirectorProvider:
         self._cfg = cfg
         self._client: httpx.AsyncClient | None = None
         self.name = f"openai-compatible:{cfg.model}"
-        self.gpu_resident = False  # remote server owns the VRAM
+        # Treat the loopback Ollama server as part of this workstation's
+        # single-GPU runtime; only genuinely remote HTTP providers are non-resident.
+        self.gpu_resident = is_local_ollama(cfg)
 
     async def load(self) -> None:
         self._client = make_client(self._cfg)
@@ -63,6 +71,8 @@ class OpenAICompatibleDirectorProvider:
         if self._client is not None:
             await self._client.aclose()
             self._client = None
+        if self.gpu_resident:
+            await unload_ollama_model(self._cfg)
 
     async def generate_structured(
         self,
@@ -92,16 +102,15 @@ class OpenAICompatibleDirectorProvider:
                     self._client,
                     self._cfg.model,
                     chat,
-                    response_format=response_format if attempt == 1 else None,
+                    response_format=response_format,
                     max_tokens=max_tokens,
                 )
             except Exception as exc:
-                # Some servers reject json_schema response_format; retry
-                # without it before giving up.
-                if attempt == 1:
-                    log.debug("json_schema response_format failed (%s); retrying plain", exc)
-                    last_error = exc
-                    continue
+                last_error = exc
+                log.warning(
+                    "chat completion failed (attempt %d/%d): %s",
+                    attempt, _MAX_ATTEMPTS, exc,
+                )
                 raise
 
             try:
@@ -118,9 +127,10 @@ class OpenAICompatibleDirectorProvider:
                     {
                         "role": "user",
                         "content": (
-                            "The previous response failed validation with this error:\n"
+                            "The previous response failed schema validation with this error:\n"
                             f"{exc}\n"
-                            "Return ONLY the corrected JSON object."
+                            "Return ONLY the corrected JSON object, fixing every field. "
+                            "Do not add any prose, commentary, or explanation."
                         ),
                     }
                 )
@@ -256,9 +266,10 @@ class TransformersDirectorProvider:
                     {
                         "role": "user",
                         "content": (
-                            "The previous response failed validation with this error:\n"
+                            "The previous response failed schema validation with this error:\n"
                             f"{exc}\n"
-                            "Return ONLY the corrected JSON object."
+                            "Return ONLY the corrected JSON object, fixing every field. "
+                            "Do not add any prose, commentary, or explanation."
                         ),
                     }
                 )

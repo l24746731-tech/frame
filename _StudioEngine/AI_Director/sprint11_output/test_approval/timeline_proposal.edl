@@ -1,0 +1,11 @@
+TITLE: Create a cinematic travel film from my footage.
+FCM: NON-DROP FRAME
+
+0001 AX000001 V C 00:00:00:00 00:00:05:00 00:00:00:00 00:00:05:00
+* FROM CLIP NAME: C:\davinci ai\_VideoProductionStudio\03_Production\The_Way_to_the_Clouds\01_Intermediates\shot_01.mov
+
+0002 AX000002 V C 00:00:00:00 00:00:05:09 00:00:05:00 00:00:10:09
+* FROM CLIP NAME: C:\davinci ai\_VideoProductionStudio\03_Production\The_Way_to_the_Clouds\01_Intermediates\shot_05.mov
+
+0003 AX000003 V C 00:00:00:00 00:00:05:24 00:00:10:09 00:00:16:03
+* FROM CLIP NAME: C:\davinci ai\_VideoProductionStudio\03_Production\The_Way_to_the_Clouds\01_Intermediates\shot_10.mov

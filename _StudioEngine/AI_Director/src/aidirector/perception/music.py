@@ -144,7 +144,11 @@ async def analyze_music_library(
     # that record — a failed component is retried on the next run.
     completed: dict[str, int] = {record.id: 0 for _t, record in pending}
     describe_enabled = config.models.music_understanding.provider != "none"
-    required = 3 + (1 if describe_enabled else 0)
+    clap_enabled = config.models.music_embedding.provider != "none"
+    # Required stages are DSP + vocals, plus only the explicitly enabled
+    # CLAP and audio-LLM components. Disabled optional models must not leave
+    # music records permanently partial or trigger repeated download attempts.
+    required = 2 + (1 if clap_enabled else 0) + (1 if describe_enabled else 0)
 
     # 2. M1 — deterministic DSP features (CPU).
     try:
@@ -167,43 +171,46 @@ async def analyze_music_library(
     except Exception as exc:
         log.warning("music feature extraction skipped: %s", exc)
 
-    # 3. M2 — CLAP embedding + zero-shot tags.
-    try:
-        flat_tags = [
-            (category, tag)
-            for category, tags in TAG_VOCABULARY.items()
-            for tag in tags
-        ]
-        tag_vectors = await ai.music_text_embed(
-            [_TAG_TEMPLATE.format(tag=tag) for _, tag in flat_tags]
-        )
-        label = ai.provider_name("music_embedding")
-        for i, (track, record) in enumerate(pending):
-            tick(i, "タグ付け (CLAP)", track.file_name)
-            start, dur = _excerpt_window(track.duration, _CLAP_SECONDS)
-            wav = _decode_excerpt(
-                track.path, cache_dir / f"{record.id}_clap.wav",
-                sample_rate=_CLAP_RATE, start=start, duration=dur,
+    if clap_enabled:
+        try:
+            flat_tags = [
+                (category, tag)
+                for category, tags in TAG_VOCABULARY.items()
+                for tag in tags
+            ]
+            tag_vectors = await ai.music_text_embed(
+                [_TAG_TEMPLATE.format(tag=tag) for _, tag in flat_tags]
             )
-            try:
-                audio_embedding = await ai.embed_audio(wav)
-                memory.save_embedding(
-                    "music", record.id, "audio",
-                    audio_embedding.model, audio_embedding.vector,
+            label = ai.provider_name("music_embedding")
+            for i, (track, record) in enumerate(pending):
+                tick(i, "タグ付け (CLAP)", track.file_name)
+                start, dur = _excerpt_window(track.duration, _CLAP_SECONDS)
+                wav = _decode_excerpt(
+                    track.path, cache_dir / f"{record.id}_clap.wav",
+                    sample_rate=_CLAP_RATE, start=start, duration=dur,
                 )
-                record.tags = score_tags(
-                    audio_embedding.vector, flat_tags,
-                    [e.vector for e in tag_vectors],
-                )
-                record.provenance["tags"] = label
-                memory.save_music_track(record)
-                completed[record.id] += 1
-            finally:
-                wav.unlink(missing_ok=True)
-    except Exception as exc:
-        log.warning("music tagging (CLAP) skipped: %s", exc)
-    finally:
-        await ai.runtime.release("music_embedding")
+                try:
+                    audio_embedding = await ai.embed_audio(wav)
+                    memory.save_embedding(
+                        "music", record.id, "audio",
+                        audio_embedding.model, audio_embedding.vector,
+                    )
+                    record.tags = score_tags(
+                        audio_embedding.vector, flat_tags,
+                        [e.vector for e in tag_vectors],
+                    )
+                    record.provenance["tags"] = label
+                    memory.save_music_track(record)
+                    completed[record.id] += 1
+                finally:
+                    wav.unlink(missing_ok=True)
+        except Exception as exc:
+            log.warning("music tagging (CLAP) skipped: %s", exc)
+        finally:
+            await ai.runtime.release("music_embedding")
+
+    else:
+        log.info("music: CLAP tagging disabled by local model configuration")
 
     # 4. M3 — lyrics / vocal detection (whisper reads the file directly).
     try:

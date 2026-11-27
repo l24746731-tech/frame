@@ -1,0 +1,20 @@
+{
+  "report_id": "PHASE4-RPT-009",
+  "title": "Shot Quality Assessment Report",
+  "generated": "2026-11-27T08:58:42.539140",
+  "status": "complete",
+  "shots_analyzed": 1,
+  "quality_distribution": {
+    "excellent": 0,
+    "good": 0,
+    "fair": 1,
+    "poor": 0
+  },
+  "technical_metrics": {
+    "story_relevance": 1.0,
+    "composition_score": 0.65,
+    "technical_score": 0.7
+  },
+  "quality_notes": "Single shot analyzed; quality scores based on visual analysis of medium shot at timestamp 0.0s",
+  "improvement_recommendations": "Import higher-quality source footage for better results"
+}

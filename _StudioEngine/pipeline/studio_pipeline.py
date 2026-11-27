@@ -114,7 +114,6 @@ def analyse(args):
     frames.mkdir(parents=True, exist_ok=True); thumbs.mkdir(parents=True, exist_ok=True)
     paths = sorted((p for p in source.rglob("*") if p.is_file() and p.suffix.lower() in VIDEO_EXT | PHOTO_EXT
                     and not any(part.startswith(".") for part in p.relative_to(ROOT).parts)
-                    and "_VideoProductionStudio" not in p.relative_to(ROOT).parts
                     and "_StudioEngine" not in p.parts), key=lambda p: str(p).lower())
     assets, scenes, tiles = [], [], []
     for i, path in enumerate(paths, 1):
@@ -170,6 +169,8 @@ def analyse(args):
               "hashes_enabled": bool(args.hash)}
     (out / "studio_report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     print(json.dumps(report, indent=2), flush=True)
+    if report["errors"]:
+        raise SystemExit(2)
 def describe(args):
     scan = latest_scan()
     if not scan: raise RuntimeError("Run media analysis first; no scan catalog exists.")
@@ -179,7 +180,7 @@ def describe(args):
     try:
         with urllib.request.urlopen("http://127.0.0.1:11434/api/tags", timeout=5) as r: tags = [m.get("name","") for m in json.loads(r.read()) .get("models", [])]
     except Exception as exc: raise RuntimeError(f"Ollama is not reachable at 127.0.0.1:11434: {exc}")
-    if not any(x.startswith(args.model) for x in tags): raise RuntimeError(f"Local model {args.model} is not available yet. Ollama tags: {tags}")
+    if args.model not in tags: raise RuntimeError(f"Exact local model {args.model} is not installed. Available models: {tags}")
     scenes = catalog.get("scenes", [])[:args.max_scenes]
     results = []
     for idx, scene in enumerate(scenes, 1):
@@ -263,19 +264,32 @@ def build_edl(args):
                           "orientation":"9:16" if name=="vertical_social" else "16:9",
                           "ai_generated":False})
             cursor += outpoint-inpoint
+        actual_duration=round(cursor,3)
+        shortfall=round(max(0.0,float(args.seconds)-actual_duration),3)
         variants[name]={"name":name,"description":profile["purpose"],"target_duration_s":args.seconds,
-                        "actual_duration_s":round(cursor,3),"frame_rate":24,"aspect_ratio":"9:16" if name=="vertical_social" else "16:9",
+                        "actual_duration_s":actual_duration,"duration_shortfall_s":shortfall,
+                        "duration_status":"TARGET_MET" if shortfall <= 0.5 else "SOURCE_LIMITED",
+                        "frame_rate":24,"aspect_ratio":"9:16" if name=="vertical_social" else "16:9",
                         "write_status":"PROPOSAL_ONLY_NOT_APPLIED","clips":clips}
     out=WORK/"edl"/nowstamp(); out.mkdir(parents=True,exist_ok=True)
+    all_clips=[c for variant in variants.values() for c in variant["clips"]]
     result={"created_at":datetime.now().isoformat(timespec="seconds"),"source_scan":str(scan),
             "source_media_immutable":True,"variants":variants,
-            "validation":{"source_exists":all(Path(c["source"]).is_file() for v in variants.values() for c in v["clips"]),
-                          "time_ranges_valid":all(c["source_out_s"]>c["source_in_s"] for v in variants.values() for c in v["clips"]),
-                          "timeline_nonnegative":all(c["timeline_start_s"]>=0 for v in variants.values() for c in v["clips"])}}
+            "validation":{"has_source_scenes":bool(raw),
+                          "all_variants_have_clips":all(bool(v["clips"]) for v in variants.values()),
+                          "source_exists":bool(all_clips) and all(Path(c["source"]).is_file() for c in all_clips),
+                          "time_ranges_valid":bool(all_clips) and all(c["source_out_s"]>c["source_in_s"] for c in all_clips),
+                          "timeline_nonnegative":bool(all_clips) and all(c["timeline_start_s"]>=0 for c in all_clips)}}
     target=out/"edit_decisions.json"; target.write_text(json.dumps(result,indent=2,ensure_ascii=False),encoding="utf-8")
     latest=WORK/"latest_edl.json"; latest.write_text(json.dumps({"path":str(target),"created_at":result["created_at"]},indent=2),encoding="utf-8")
-    print(json.dumps({"path":str(target),"variants":{k:len(v["clips"]) for k,v in variants.items()},
-                      "validation":result["validation"]},indent=2),flush=True)
+    summary={"path":str(target),
+             "variants":{k:{"clips":len(v["clips"]),"actual_duration_s":v["actual_duration_s"],
+                            "duration_shortfall_s":v["duration_shortfall_s"],"duration_status":v["duration_status"]}
+                         for k,v in variants.items()},
+             "validation":result["validation"]}
+    print(json.dumps(summary,indent=2),flush=True)
+    if not all(result["validation"].values()):
+        raise SystemExit(2)
 def qc(args):
     folder=Path(args.source).resolve()
     if not inside(folder) or not folder.is_dir(): raise ValueError("QC folder must be inside C:\\davinci ai.")
@@ -302,8 +316,11 @@ def qc(args):
             "files_checked":len(rows),"readable_count":sum(bool(x.get("readable")) for x in rows),
             "decode_failures":sum(x.get("decode_ok") is False for x in rows),"checks":rows}
     (out/"qc_report.json").write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding="utf-8")
-    print(json.dumps({"path":str(out/"qc_report.json"),"files_checked":len(rows),
-                      "readable_count":report["readable_count"],"decode_failures":report["decode_failures"]},indent=2),flush=True)
+    summary={"path":str(out/"qc_report.json"),"files_checked":len(rows),
+             "readable_count":report["readable_count"],"decode_failures":report["decode_failures"]}
+    print(json.dumps(summary,indent=2),flush=True)
+    if not files or report["readable_count"] != len(files) or report["decode_failures"]:
+        raise SystemExit(2)
 def photo_upscale(args):
     source=Path(args.source).resolve()
     if not inside(source) or not source.is_dir():
@@ -316,7 +333,6 @@ def photo_upscale(args):
     out.mkdir(parents=True,exist_ok=True); temp.mkdir(parents=True,exist_ok=True)
     paths=sorted(p for p in source.rglob("*") if p.is_file() and p.suffix.lower() in PHOTO_EXT
                  and not any(part.startswith(".") for part in p.relative_to(ROOT).parts)
-                 and "_VideoProductionStudio" not in p.relative_to(ROOT).parts
                  and "_StudioEngine" not in p.parts)
     if args.limit>0: paths=paths[:args.limit]
     try:
@@ -332,7 +348,7 @@ def photo_upscale(args):
                 prepared=temp/f"{i:04d}_{path.stem}.jpg"
                 img.save(prepared,quality=96,subsampling=0)
                 w,h=img.size
-            dest=out/f"{i:04d}_{path.stem}_2x.png"
+            dest=out/f"{i:04d}_{path.stem}_{args.scale}x.png"
             cmd=[str(exe),"-i",str(prepared),"-o",str(dest),"-n","realesrgan-x4plus",
                  "-s",str(args.scale),"-t","512","-g",str(args.gpu)]
             result=run(cmd,900)
@@ -354,10 +370,29 @@ def photo_upscale(args):
     target=out/"photo_upscale_manifest.json"
     target.write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding="utf-8")
     print(json.dumps({"manifest":str(target),"completed":report["completed"],"failed":report["failed"]},indent=2),flush=True)
+    if not paths or report["failed"]:
+        raise SystemExit(2)
 
 
 def transcribe(args):
     from faster_whisper import WhisperModel
+    import av
+
+    # faster-whisper 1.2.1 still passes metadata_errors to av.open(), but
+    # PyAV 19 removed that keyword. Apply a process-local compatibility shim
+    # (this CLI process exits after the transcription batch; no package change).
+    try:
+        av_major = int(str(av.__version__).split(".", 1)[0])
+    except (AttributeError, ValueError):
+        av_major = 0
+    if av_major >= 19:
+        _av_open_original = av.open
+        def _av_open_compatible(file, *open_args, **open_kwargs):
+            open_kwargs.pop("metadata_errors", None)
+            open_kwargs.pop("metadata_encoding", None)
+            return _av_open_original(file, *open_args, **open_kwargs)
+        av.open = _av_open_compatible
+
     source = Path(args.source).resolve()
     if not inside(source):
         raise ValueError("Source must be inside C:\\davinci ai.")
@@ -365,13 +400,18 @@ def transcribe(args):
         raise ValueError("Source folder does not exist.")
     extensions = VIDEO_EXT | {".mp3", ".wav", ".m4a", ".aac", ".flac", ".ogg", ".opus"}
     paths = sorted((x for x in source.rglob("*") if x.is_file() and x.suffix.lower() in extensions
-                    and "_VideoProductionStudio" not in x.parts and not any(y.startswith(".") for y in x.relative_to(ROOT).parts)),
+                    and "_StudioEngine" not in x.parts and not any(y.startswith(".") for y in x.relative_to(ROOT).parts)),
                    key=lambda x: str(x).lower())
     if not paths:
         raise RuntimeError("No supported video/audio sources found.")
-    threads = max(2, (os.cpu_count() or 4) // 2)
-    print(f"Loading faster-whisper {args.model} on CPU int8 ({threads} threads)", flush=True)
-    model = WhisperModel(args.model, device="cpu", compute_type="int8", cpu_threads=threads)
+    if args.limit > 0:
+        paths = paths[:args.limit]
+    threads = min(8, max(2, (os.cpu_count() or 4) // 2))
+    print(f"Loading cached faster-whisper {args.model} on CPU int8 ({threads} threads; offline-only)", flush=True)
+    # Never trigger an implicit Hugging Face download from a Studio action.
+    # The selected model must already exist in the local cache.
+    model = WhisperModel(args.model, device="cpu", compute_type="int8",
+                         cpu_threads=threads, num_workers=1, local_files_only=True)
     output = WORK / "transcripts" / nowstamp()
     output.mkdir(parents=True, exist_ok=True)
     results = []
@@ -407,19 +447,22 @@ def transcribe(args):
                                   "model": args.model, "device": "cpu", "compute_type": "int8",
                                   "language_requested": args.language, "files": results}, indent=2,
                                  ensure_ascii=False), encoding="utf-8")
+    completed = sum(x.get("status") == "complete" for x in results)
+    errors = sum(x.get("status") == "error" for x in results)
     print(json.dumps({"path": str(target), "files": len(results),
-                      "completed": sum(x.get("status") == "complete" for x in results),
-                      "errors": sum(x.get("status") == "error" for x in results)}, indent=2), flush=True)
+                      "completed": completed, "errors": errors}, indent=2), flush=True)
+    if errors:
+        raise SystemExit(2)
 
 def main():
     p=argparse.ArgumentParser(description="Non-destructive local video/photo studio pipeline")
     sub=p.add_subparsers(dest="command",required=True)
-    a=sub.add_parser("analyze"); a.add_argument("--source",default=str(ROOT)); a.add_argument("--hash",action="store_true"); a.add_argument("--max-scenes-per-video",type=int,default=12); a.set_defaults(func=analyse)
+    a=sub.add_parser("analyze"); a.add_argument("--source",required=True); a.add_argument("--hash",action="store_true"); a.add_argument("--max-scenes-per-video",type=int,default=12); a.set_defaults(func=analyse)
     v=sub.add_parser("vision"); v.add_argument("--model",default="qwen3.5:4b"); v.add_argument("--max-scenes",type=int,default=80); v.set_defaults(func=describe)
     e=sub.add_parser("edl"); e.add_argument("--seconds",type=float,default=180); e.set_defaults(func=build_edl)
     q=sub.add_parser("qc"); q.add_argument("--source",required=True); q.add_argument("--deep",action="store_true"); q.set_defaults(func=qc)
-    t=sub.add_parser("transcribe"); t.add_argument("--source",default=str(ROOT)); t.add_argument("--model",default="base"); t.add_argument("--language",default="auto"); t.add_argument("--limit",type=int,default=0); t.set_defaults(func=transcribe)
-    u=sub.add_parser("upscale"); u.add_argument("--source",default=str(ROOT)); u.add_argument("--limit",type=int,default=6); u.add_argument("--scale",type=int,choices=[2,3,4],default=2); u.add_argument("--gpu",type=int,default=1); u.set_defaults(func=photo_upscale)
+    t=sub.add_parser("transcribe"); t.add_argument("--source",required=True); t.add_argument("--model",default="base"); t.add_argument("--language",default="auto"); t.add_argument("--limit",type=int,default=0); t.set_defaults(func=transcribe)
+    u=sub.add_parser("upscale"); u.add_argument("--source",required=True); u.add_argument("--limit",type=int,default=6); u.add_argument("--scale",type=int,choices=[2,3,4],default=2); u.add_argument("--gpu",type=int,default=1); u.set_defaults(func=photo_upscale)
     args=p.parse_args(); args.func(args)
 if __name__=="__main__":
     try: main()

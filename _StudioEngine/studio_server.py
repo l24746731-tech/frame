@@ -1,8 +1,10 @@
 from __future__ import annotations
-import json, os, shutil, subprocess, sys, threading, urllib.request, urllib.error, webbrowser
+import json, os, re, shutil, subprocess, sys, threading, traceback, urllib.request, urllib.error, webbrowser
 from pathlib import Path
 from datetime import datetime
+from urllib.parse import urlsplit
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
+from gpu_job_scheduler import try_acquire_gpu_lease
 
 ROOT=Path(r"C:\davinci ai").resolve()
 ENGINE=ROOT/"_VideoProductionStudio"/"_StudioEngine"
@@ -56,8 +58,11 @@ def job_rows():
             else:
                 status="completed" if rc==0 else "failed"
                 j["exit_code"]=rc
+                lease=j.pop("gpu_lease",None)
+                if lease is not None:
+                    lease.release()
             j["status"]=status
-        rows[key]={k:v for k,v in j.items() if k!="process"}
+        rows[key]={k:v for k,v in j.items() if k not in ("process","gpu_lease")}
     return rows
 
 def status():
@@ -67,8 +72,8 @@ def status():
     if prior.exists():
         try: existing=json.loads(prior.read_text(encoding="utf-8"))
         except Exception: pass
-    deliverables=ROOT/"_VideoProductionStudio"/"06_Exports"
-    if not deliverables.exists(): deliverables=ROOT/"_VideoProductionStudio"/"08_Deliverables"
+    deliverables=ROOT/"_VideoProductionStudio"/"08_Deliverables"
+    if not deliverables.exists(): deliverables=ROOT/"_VideoProductionStudio"/"06_Exports"
     exports=sum(1 for p in deliverables.rglob("*") if p.is_file() and p.suffix.lower()==".mp4") if deliverables.exists() else 0
     comfy=local_json("http://127.0.0.1:8188/system_stats",3)
     tags=ollama_tags()
@@ -95,7 +100,7 @@ def status():
             "total_gb":round(disk.total/1e9,1),"resolve_version":"19.1.3.7 (installed; no project connected)",
             "resolve_touched":False,"resolve_mcp_installed":resolve_mcp_version is not None,
             "resolve_mcp_version":resolve_mcp_version,"resolve_mcp_registered_in_cowork":False,
-            "sdxl_base_ready":sdxl_bytes>=6.8*1024**3,"sdxl_base_bytes":sdxl_bytes,
+            "sdxl_base_ready":sdxl_bytes>=6_900_000_000,"sdxl_base_bytes":sdxl_bytes,
             "existing_analysis":{k:existing.get(k) for k in ("asset_count","video_count","photo_count","total_video_duration_min")},
             "existing_mp4_exports":exports,
             "v3_final_exports":sum(1 for folder in (V3_EXPORT_ROOT/"Longform_16x9_Final",V3_EXPORT_ROOT/"Shorts_9x16_Final") for p in folder.glob("*.mp4") if p.is_file()),
@@ -104,10 +109,10 @@ def status():
             "v3_package_url":"/download/v3-package" if V3_PACKAGE.is_file() else None,"comfyui_installed":COMFY_MAIN.exists(),
             "comfyui_running":bool(comfy),"comfyui_version":(comfy or {}).get("system",{}).get("comfyui_version"),
             "comfyui_stats":(comfy or {}).get("devices",[]),"wan_models_ready":wan_ready,"wan_model_details":wan_details,"wan_downloaded_gb":round(sum(x["bytes"] for x in wan_details.values())/1e9,2),"videosuite_ready":(COMFY/"custom_nodes"/"ComfyUI-VideoHelperSuite").exists(),"kjnodes_ready":(COMFY/"custom_nodes"/"ComfyUI-KJNodes").exists(),"manager_blocked":True,"ollama_online":bool(tags),
-            "ollama_models":tags,"vision_model_ready":any(x.startswith("qwen3.5:4b") or x.startswith("qwen3-vl:4b") for x in tags),
+            "ollama_models":tags,"vision_model_ready":any(x.split(":")[0] in {"qwen3.5"} and x.split(":")[1].startswith(("4b", "9b")) for x in tags),
             "analysis_packages_ready":packages,"quality_pipeline_ready":QUALITY_PIPELINE.is_file(),
             "video2x_installed":(ENGINE/"tools"/"Video2X"/"runtime"/"video2x.exe").is_file(),
-            "blender_installed":(ENGINE/"tools"/"Blender"/"runtime"/"blender-5.2.4-windows-x64"/"blender.exe").is_file(),
+            "blender_installed":Path(r"C:\Tools\Obscura\VideoProductionStudio\tools\blender-5.2.4-lts\blender-5.2.4-windows-x64\blender.exe").is_file(),
             "yunet_model_ready":(ENGINE/"models"/"face_detection_yunet_2023mar.onnx").is_file(),"last_analysis":latest,"jobs":jobs,
             "pipeline_path":str(PIPELINE),"workspace":str(WORK),"port":PORT}
 
@@ -121,17 +126,28 @@ def confined_folder(value):
 def start_job(name, args):
     WORK.mkdir(parents=True,exist_ok=True); (WORK/"logs").mkdir(parents=True,exist_ok=True)
     with lock:
+        job_rows()  # release leases for any processes that finished since the last status poll
         old=state["jobs"].get(name)
         if old and old.get("process") and old["process"].poll() is None:
             raise RuntimeError(f"{name} is already running.")
+        gpu_lease=None
+        if name in {"analysis","vision","photo_upscale","edl"}:
+            gpu_lease=try_acquire_gpu_lease(f"Studio:{name}")
+            if gpu_lease is None:
+                raise RuntimeError("Another local AI/ComfyUI job currently owns the shared GPU lease. Retry after it finishes.")
         log=WORK/"logs"/f"{name}_{datetime.now().strftime('%Y%m%d_%H%M%S')}.log"
         stream=log.open("w",encoding="utf-8")
         cmd=[str(STUDIO_PYTHON),str(PIPELINE),*args]
         flags=getattr(subprocess,"CREATE_NO_WINDOW",0)
-        proc=subprocess.Popen(cmd,cwd=str(ENGINE),stdout=stream,stderr=subprocess.STDOUT,
-                              creationflags=flags,stdin=subprocess.DEVNULL)
+        try:
+            proc=subprocess.Popen(cmd,cwd=str(ENGINE),stdout=stream,stderr=subprocess.STDOUT,
+                                  creationflags=flags,stdin=subprocess.DEVNULL)
+        except Exception:
+            stream.close()
+            if gpu_lease is not None: gpu_lease.release()
+            raise
         state["jobs"][name]={"name":name,"pid":proc.pid,"log":str(log),"started_at":datetime.now().isoformat(timespec="seconds"),
-                             "status":"running","process":proc,"command":cmd}
+                             "status":"running","process":proc,"command":cmd,"gpu_lease":gpu_lease}
         return {"started":True,"name":name,"pid":proc.pid,"log":str(log)}
 
 def start_quality_job(args):
@@ -152,25 +168,96 @@ def start_quality_job(args):
              "process":proc,"command":cmd}
         return {"started":True,"name":name,"pid":proc.pid,"log":str(log)}
 
+def _release_comfy_lease_when_idle(lease):
+    # Retain the lease until ComfyUI reports an empty queue for 3 consecutive polls.
+    # If ComfyUI itself stops, no inference can continue and the lease is released.
+    import time
+    idle_polls=0
+    deadline=time.time()+4*60*60
+    try:
+        while time.time()<deadline:
+            queue=local_json("http://127.0.0.1:8188/queue",5)
+            if queue is None:
+                if local_json("http://127.0.0.1:8188/system_stats",3) is None:
+                    return
+                idle_polls=0
+            elif queue.get("queue_running") or queue.get("queue_pending"):
+                idle_polls=0
+            else:
+                idle_polls+=1
+                if idle_polls>=3:
+                    return
+            time.sleep(3)
+    finally:
+        lease.release()
+
+
 def submit_comfy(workflow):
-    body=json.dumps({"prompt":workflow,"client_id":"FRAME-STUDIO"}).encode("utf-8")
-    req=urllib.request.Request("http://127.0.0.1:8188/prompt",data=body,
-        headers={"Content-Type":"application/json"},method="POST")
-    with urllib.request.urlopen(req,timeout=30) as r:
-        return json.loads(r.read().decode("utf-8"))
+    lease=try_acquire_gpu_lease("ComfyUI:workflow")
+    if lease is None:
+        raise RuntimeError("Another local AI/ComfyUI job currently owns the shared GPU lease. Retry after it finishes.")
+    try:
+        # Recheck after acquiring the lease to close the check-then-submit race.
+        if comfy_queue_busy():
+            raise RuntimeError("ComfyUI already has queued/running work; refusing to submit a competing GPU job.")
+        body=json.dumps({"prompt":workflow,"client_id":"FRAME-STUDIO"}).encode("utf-8")
+        req=urllib.request.Request("http://127.0.0.1:8188/prompt",data=body,
+            headers={"Content-Type":"application/json"},method="POST")
+        with urllib.request.urlopen(req,timeout=30) as r:
+            result=json.loads(r.read().decode("utf-8"))
+        threading.Thread(target=_release_comfy_lease_when_idle,args=(lease,),daemon=True,
+                         name="FRAME-Comfy-GPU-Lease").start()
+        return result
+    except Exception:
+        lease.release()
+        raise
 
 def comfy_queue_busy():
-    q=local_json("http://127.0.0.1:8188/queue",3) or {}
+    # Fail closed: an unreachable queue must not be mistaken for an idle GPU.
+    q=local_json("http://127.0.0.1:8188/queue",3)
+    if q is None:
+        return True
     return bool(q.get("queue_running") or q.get("queue_pending"))
 
 class Handler(BaseHTTPRequestHandler):
+    MAX_POST_BYTES = 1_000_000
+    TRUSTED_HOSTS = {"127.0.0.1:8777", "localhost:8777"}
+
     def log_message(self,*a): pass
+
+    def validate_request_origin(self):
+        # Loopback binding alone does not prevent DNS-rebinding/browser attacks.
+        # Accept only this dashboard's explicit loopback host/origin.
+        host = (self.headers.get("Host") or "").strip().lower()
+        if host not in self.TRUSTED_HOSTS:
+            self.send_json({"error": "Untrusted Host header."}, 403)
+            return False
+        origin = (self.headers.get("Origin") or "").strip()
+        if origin:
+            if origin.lower() == "null":
+                self.send_json({"error": "Opaque Origin requests are not allowed."}, 403)
+                return False
+            try:
+                parsed = urlsplit(origin)
+                if parsed.scheme != "http" or parsed.netloc.lower() not in self.TRUSTED_HOSTS:
+                    self.send_json({"error": "Cross-origin request blocked."}, 403)
+                    return False
+            except ValueError:
+                self.send_json({"error": "Invalid Origin header."}, 403)
+                return False
+        fetch_site = (self.headers.get("Sec-Fetch-Site") or "").lower()
+        if fetch_site == "cross-site":
+            self.send_json({"error": "Cross-site request blocked."}, 403)
+            return False
+        return True
     def send_json(self,obj,code=200):
         b=json.dumps(obj,ensure_ascii=False,default=str).encode("utf-8")
         self.send_response(code); self.send_header("Content-Type","application/json; charset=utf-8")
         self.send_header("Content-Length",str(len(b))); self.send_header("Cache-Control","no-store")
         self.end_headers(); self.wfile.write(b)
     def do_GET(self):
+        if not self.validate_request_origin():
+            return
         downloads = {
             "/download/v3-package": V3_PACKAGE,
             "/download/v3-report": V3_REPORT,
@@ -193,14 +280,31 @@ class Handler(BaseHTTPRequestHandler):
                 pass
             return
         if self.path=="/api/status": return self.send_json(status())
+        if self.path=="/api/comfy-queue":
+            queue=local_json("http://127.0.0.1:8188/queue",5)
+            if queue is None:
+                return self.send_json({"error":"ComfyUI queue is unavailable."},503)
+            return self.send_json({
+                "running":queue.get("queue_running",[]),
+                "pending":queue.get("queue_pending",[]),
+                "running_count":len(queue.get("queue_running",[])),
+                "pending_count":len(queue.get("queue_pending",[])),
+                "busy":bool(queue.get("queue_running") or queue.get("queue_pending")),
+            })
         if self.path.startswith("/api/comfy-prompt/"):
             prompt_id=self.path.split("/api/comfy-prompt/",1)[1].split("?",1)[0]
-            if not prompt_id or "/" in prompt_id: return self.send_json({"error":"A valid ComfyUI prompt id is required."},400)
+            if not re.fullmatch(r"[0-9a-fA-F-]{36}", prompt_id):
+                return self.send_json({"error":"A valid ComfyUI UUID prompt id is required."},400)
             history=local_json("http://127.0.0.1:8188/history/"+prompt_id,8)
             if history is None: return self.send_json({"error":"ComfyUI history is not available."},503)
             return self.send_json(history)
-        if self.path.startswith("/api/contact-sheet"):
-            d=latest_report() or {}; p=Path(d.get("contact_sheet") or "")
+        if self.path.split("?",1)[0]=="/api/contact-sheet":
+            d=latest_report() or {}
+            try:
+                p=Path(d.get("contact_sheet") or "").resolve()
+                p.relative_to(WORK.resolve())
+            except (ValueError, OSError):
+                return self.send_json({"error":"Contact sheet path is outside the Studio workspace."},403)
             if p.is_file():
                 b=p.read_bytes(); self.send_response(200); self.send_header("Content-Type","image/jpeg")
                 self.send_header("Content-Length",str(len(b))); self.end_headers(); self.wfile.write(b); return
@@ -214,8 +318,23 @@ class Handler(BaseHTTPRequestHandler):
             self.send_header("Content-Length",str(len(b))); self.end_headers(); self.wfile.write(b); return
         return self.send_json({"error":"Not found"},404)
     def do_POST(self):
-        try: data=json.loads(self.rfile.read(int(self.headers.get("Content-Length",0)) or 0) or b"{}")
-        except Exception: return self.send_json({"error":"Invalid JSON"},400)
+        if not self.validate_request_origin():
+            return
+        try:
+            content_length = int(self.headers.get("Content-Length", "0") or "0")
+        except (TypeError, ValueError):
+            return self.send_json({"error": "Invalid Content-Length."}, 400)
+        if content_length < 0:
+            return self.send_json({"error": "Invalid Content-Length."}, 400)
+        if content_length > self.MAX_POST_BYTES:
+            return self.send_json({"error": "Request body exceeds the 1 MB limit."}, 413)
+        try:
+            raw_body = self.rfile.read(content_length) if content_length else b"{}"
+            data = json.loads(raw_body)
+            if not isinstance(data, dict):
+                return self.send_json({"error": "JSON request body must be an object."}, 400)
+        except (UnicodeDecodeError, json.JSONDecodeError, ValueError):
+            return self.send_json({"error": "Invalid JSON"}, 400)
         try:
             if self.path=="/api/quality-render":
                 p=Path(str(data.get("path",str(ROOT)))).resolve()
@@ -238,24 +357,45 @@ class Handler(BaseHTTPRequestHandler):
                 result.update({"output":str(output),"targets":targets,"preset":preset,"limit":limit})
                 return self.send_json(result,202)
             if self.path=="/api/analyze-media":
-                p=confined_folder(data.get("path",str(ROOT)))
-                result=start_job("analysis",["analyze","--source",str(p),"--max-scenes-per-video",str(int(data.get("max_scenes_per_video",12)))])
+                if not data.get("path"):
+                    return self.send_json({"error":"A source folder path is required."},400)
+                p=confined_folder(data["path"])
+                max_scenes=int(data.get("max_scenes_per_video",12))
+                if not 1 <= max_scenes <= 40:
+                    return self.send_json({"error":"max_scenes_per_video must be between 1 and 40."},400)
+                result=start_job("analysis",["analyze","--source",str(p),"--max-scenes-per-video",str(max_scenes)])
                 return self.send_json(result,202)
             if self.path=="/api/run-vision":
                 if not status()["vision_model_ready"]: return self.send_json({"error":"A supported local vision model is not available. qwen3.5:4b is the configured default."},409)
-                q=local_json("http://127.0.0.1:8188/queue",3) or {}
-                if q.get("queue_running"): return self.send_json({"error":"ComfyUI is processing a generation. Wait until its queue is empty to protect VRAM."},409)
-                result=start_job("vision",["vision","--model",data.get("model","qwen3.5:4b"),
-                                           "--max-scenes",str(int(data.get("max_scenes",80)))])
+                model=str(data.get("model","qwen3.5:4b")).strip()
+                if model not in {"qwen3.5:4b","qwen3.5:9b"} or model not in ollama_tags():
+                    return self.send_json({"error":"Choose an already-installed local Qwen3.5 model (4b or 9b); remote/model downloads are disabled."},400)
+                max_scenes=int(data.get("max_scenes",80))
+                if not 1 <= max_scenes <= 200:
+                    return self.send_json({"error":"max_scenes must be between 1 and 200."},400)
+                if comfy_queue_busy(): return self.send_json({"error":"ComfyUI queue is unavailable or has running/pending work. Refusing a competing GPU job."},409)
+                result=start_job("vision",["vision","--model",model,"--max-scenes",str(max_scenes)])
                 return self.send_json(result,202)
             if self.path=="/api/transcribe":
-                p=confined_folder(data.get("path",str(ROOT)))
+                if not data.get("path"):
+                    return self.send_json({"error":"A source folder path is required."},400)
+                p=confined_folder(data["path"])
+                model=str(data.get("model","base")).strip()
+                if model != "base":
+                    return self.send_json({"error":"Only the verified, cached 'base' Whisper model is enabled in the local-only pipeline."},400)
+                limit=int(data.get("limit",10))
+                if not 1 <= limit <= 40:
+                    return self.send_json({"error":"Transcript batch limit must be between 1 and 40 files."},400)
                 result=start_job("transcription",["transcribe","--source",str(p),
-                                                  "--model",data.get("model","base"),
-                                                  "--language",data.get("language","auto")])
+                                                  "--model",model,
+                                                  "--language",str(data.get("language","auto")),
+                                                  "--limit",str(limit)])
                 return self.send_json(result,202)
             if self.path=="/api/build-edl":
-                result=start_job("edl",["edl","--seconds",str(float(data.get("seconds",180)))])
+                seconds=float(data.get("seconds",180))
+                if not 10 <= seconds <= 1800:
+                    return self.send_json({"error":"EDL duration must be between 10 and 1800 seconds."},400)
+                result=start_job("edl",["edl","--seconds",str(seconds)])
                 return self.send_json(result,202)
             if self.path=="/api/run-qc":
                 p=confined_folder(data.get("path",str(ROOT/"_VideoProductionStudio"/"08_Deliverables")))
@@ -263,12 +403,13 @@ class Handler(BaseHTTPRequestHandler):
                 if data.get("deep"): args.append("--deep")
                 return self.send_json(start_job("qc",args),202)
             if self.path=="/api/photo-upscale":
-                p=confined_folder(data.get("path",str(ROOT)))
+                if not data.get("path"):
+                    return self.send_json({"error":"A photo source folder path is required."},400)
+                p=confined_folder(data["path"])
                 limit=max(1,min(40,int(data.get("limit",6))))
                 scale=int(data.get("scale",2))
                 if scale not in (2,3,4): return self.send_json({"error":"Scale must be 2, 3 or 4."},400)
-                q=local_json("http://127.0.0.1:8188/queue",3) or {}
-                if q.get("queue_running"): return self.send_json({"error":"ComfyUI queue is active. Wait to avoid GPU contention."},409)
+                if comfy_queue_busy(): return self.send_json({"error":"ComfyUI queue is unavailable or has running/pending work. Refusing a competing GPU job."},409)
                 return self.send_json(start_job("photo_upscale",["upscale","--source",str(p),"--limit",str(limit),"--scale",str(scale),"--gpu","1"]),202)
             if self.path=="/api/generate-image":
                 if not status().get("sdxl_base_ready"): return self.send_json({"error":"SDXL Base model is still downloading or is not yet validated."},409)
@@ -359,8 +500,18 @@ class Handler(BaseHTTPRequestHandler):
                 os.startfile(str(WORK))
                 return self.send_json({"opened":True,"path":str(WORK)})
             return self.send_json({"error":"Not found"},404)
-        except Exception as exc:
+        except (ValueError, TypeError) as exc:
             return self.send_json({"error":f"{type(exc).__name__}: {exc}"},400)
+        except Exception as exc:
+            try:
+                log=WORK/"logs"/"studio_server_errors.log"
+                log.parent.mkdir(parents=True,exist_ok=True)
+                with log.open("a",encoding="utf-8") as stream:
+                    stream.write(f"\\n[{datetime.now().astimezone().isoformat(timespec='seconds')}] {self.command} {self.path}\\n")
+                    traceback.print_exc(file=stream)
+            except Exception:
+                pass
+            return self.send_json({"error":"Internal Studio error. See workspace/logs/studio_server_errors.log."},500)
 
 if __name__=="__main__":
     WORK.mkdir(parents=True,exist_ok=True)

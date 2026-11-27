@@ -1,0 +1,28 @@
+{
+  "report_id": "PHASE4-RPT-007",
+  "title": "Creative Brief Validity Report",
+  "generated": "2026-11-27T08:58:42.538140",
+  "status": "complete",
+  "brief_validity": {
+    "is_valid": true,
+    "mandatory_fields_present": [
+      "project_type",
+      "subject",
+      "story_core"
+    ],
+    "missing_fields": [],
+    "validation_errors": []
+  },
+  "field_classification": {
+    "project_type": "mandatory (user-provided)",
+    "subject": "mandatory (user-provided)",
+    "story_core": "mandatory (user-provided)",
+    "intended_audience": "optional",
+    "emotional_direction": "optional",
+    "visual_style": "ai_suggested if not provided",
+    "aspect_ratio": "optional",
+    "target_duration": "optional",
+    "pacing": "optional"
+  },
+  "user_approval_required": "Fields marked mandatory must not be overridden without explicit user approval"
+}

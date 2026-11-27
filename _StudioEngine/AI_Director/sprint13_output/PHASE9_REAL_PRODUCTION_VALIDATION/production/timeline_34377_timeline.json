@@ -1,0 +1,1078 @@
+{
+  "timeline_id": "timeline_34377",
+  "project_id": "project_5044",
+  "name": "Mountain journey travel film",
+  "settings": {
+    "resolution": "1920x1080",
+    "frame_rate": 30.0,
+    "aspect_ratio": "16:9",
+    "duration": 38.812,
+    "target_duration": 45.0,
+    "actual_duration": 38.812,
+    "source_limited": true,
+    "source_limited_note": "Available source provides 35.9s but target duration is 45.0s. Timeline will be 35.9s (80% of target)."
+  },
+  "tracks": {
+    "video": [
+      {
+        "track_id": "V1",
+        "track_type": "video",
+        "name": "Main footage",
+        "clip_count": 8
+      },
+      {
+        "track_id": "V2",
+        "track_type": "video",
+        "name": "Overlays",
+        "clip_count": 0
+      },
+      {
+        "track_id": "V3",
+        "track_type": "video",
+        "name": "Titles and graphics",
+        "clip_count": 0
+      },
+      {
+        "track_id": "V4",
+        "track_type": "video",
+        "name": "Additional cinematic elements",
+        "clip_count": 0
+      }
+    ],
+    "audio": [
+      {
+        "track_id": "A1",
+        "track_type": "audio",
+        "name": "Original footage audio",
+        "clip_count": 0
+      },
+      {
+        "track_id": "A2",
+        "track_type": "audio",
+        "name": "Background music",
+        "clip_count": 0
+      },
+      {
+        "track_id": "A3",
+        "track_type": "audio",
+        "name": "Environmental ambience",
+        "clip_count": 0
+      },
+      {
+        "track_id": "A4",
+        "track_type": "audio",
+        "name": "Sound effects",
+        "clip_count": 0
+      },
+      {
+        "track_id": "A5",
+        "track_type": "audio",
+        "name": "Voice-over",
+        "clip_count": 0
+      }
+    ]
+  },
+  "clip_placements": [
+    {
+      "clip_index": 0,
+      "segment_id": "seg_000",
+      "original_path": "",
+      "proxy_path": null,
+      "source_in": 0.0,
+      "source_out": 5.0,
+      "timeline_start": 0.0,
+      "timeline_end": 5.0,
+      "duration": 5.0,
+      "story_beat": "act_1",
+      "reason": "Selected for opening role",
+      "priority": "recommended",
+      "playback_speed": 1.0,
+      "track_id": "V1",
+      "transition_type": "cross_dissolve",
+      "transition_duration": 1.0,
+      "caption_text": "",
+      "caption_duration": 0.0,
+      "audio_mode": "original",
+      "audio_gain_db": 0.0,
+      "effects": []
+    },
+    {
+      "clip_index": 1,
+      "segment_id": "seg_001",
+      "original_path": "",
+      "proxy_path": null,
+      "source_in": 0.0,
+      "source_out": 5.0,
+      "timeline_start": 5.0,
+      "timeline_end": 10.0,
+      "duration": 5.0,
+      "story_beat": "act_1",
+      "reason": "Selected for journey role",
+      "priority": "recommended",
+      "playback_speed": 1.0,
+      "track_id": "V1",
+      "transition_type": "cross_dissolve",
+      "transition_duration": 1.0,
+      "caption_text": "",
+      "caption_duration": 0.0,
+      "audio_mode": "original",
+      "audio_gain_db": 0.0,
+      "effects": []
+    },
+    {
+      "clip_index": 2,
+      "segment_id": "seg_002",
+      "original_path": "",
+      "proxy_path": null,
+      "source_in": 0.0,
+      "source_out": 3.0,
+      "timeline_start": 10.0,
+      "timeline_end": 13.0,
+      "duration": 3.0,
+      "story_beat": "act_2",
+      "reason": "Selected for development role",
+      "priority": "recommended",
+      "playback_speed": 1.0,
+      "track_id": "V1",
+      "transition_type": "cross_dissolve",
+      "transition_duration": 1.0,
+      "caption_text": "",
+      "caption_duration": 0.0,
+      "audio_mode": "original",
+      "audio_gain_db": 0.0,
+      "effects": []
+    },
+    {
+      "clip_index": 3,
+      "segment_id": "seg_003",
+      "original_path": "",
+      "proxy_path": null,
+      "source_in": 0.0,
+      "source_out": 3.0,
+      "timeline_start": 13.0,
+      "timeline_end": 16.0,
+      "duration": 3.0,
+      "story_beat": "act_2",
+      "reason": "Selected for highlight role",
+      "priority": "recommended",
+      "playback_speed": 1.0,
+      "track_id": "V1",
+      "transition_type": "cross_dissolve",
+      "transition_duration": 1.0,
+      "caption_text": "",
+      "caption_duration": 0.0,
+      "audio_mode": "original",
+      "audio_gain_db": 0.0,
+      "effects": []
+    },
+    {
+      "clip_index": 4,
+      "segment_id": "seg_004",
+      "original_path": "",
+      "proxy_path": null,
+      "source_in": 0.0,
+      "source_out": 3.0,
+      "timeline_start": 16.0,
+      "timeline_end": 19.0,
+      "duration": 3.0,
+      "story_beat": "act_2",
+      "reason": "Selected for detail role",
+      "priority": "recommended",
+      "playback_speed": 1.0,
+      "track_id": "V1",
+      "transition_type": "cross_dissolve",
+      "transition_duration": 1.0,
+      "caption_text": "",
+      "caption_duration": 0.0,
+      "audio_mode": "original",
+      "audio_gain_db": 0.0,
+      "effects": []
+    },
+    {
+      "clip_index": 5,
+      "segment_id": "seg_005",
+      "original_path": "",
+      "proxy_path": null,
+      "source_in": 0.0,
+      "source_out": 5.963,
+      "timeline_start": 19.0,
+      "timeline_end": 24.963,
+      "duration": 5.963,
+      "story_beat": "act_3",
+      "reason": "Selected for scenic role",
+      "priority": "recommended",
+      "playback_speed": 1.0,
+      "track_id": "V1",
+      "transition_type": "cross_dissolve",
+      "transition_duration": 1.0,
+      "caption_text": "",
+      "caption_duration": 0.0,
+      "audio_mode": "original",
+      "audio_gain_db": 0.0,
+      "effects": []
+    },
+    {
+      "clip_index": 6,
+      "segment_id": "seg_006",
+      "original_path": "",
+      "proxy_path": null,
+      "source_in": 0.0,
+      "source_out": 5.85,
+      "timeline_start": 24.962,
+      "timeline_end": 30.811999999999998,
+      "duration": 5.85,
+      "story_beat": "act_3",
+      "reason": "Selected for audio role",
+      "priority": "recommended",
+      "playback_speed": 1.0,
+      "track_id": "V1",
+      "transition_type": "fade_out",
+      "transition_duration": 1.0,
+      "caption_text": "",
+      "caption_duration": 0.0,
+      "audio_mode": "original",
+      "audio_gain_db": 0.0,
+      "effects": []
+    },
+    {
+      "clip_index": 7,
+      "segment_id": "seg_007",
+      "original_path": "",
+      "proxy_path": null,
+      "source_in": 0.0,
+      "source_out": 8.0,
+      "timeline_start": 30.812,
+      "timeline_end": 38.812,
+      "duration": 8.0,
+      "story_beat": "act_4",
+      "reason": "Selected for ending role",
+      "priority": "recommended",
+      "playback_speed": 1.0,
+      "track_id": "V1",
+      "transition_type": "fade_out",
+      "transition_duration": 1.0,
+      "caption_text": "",
+      "caption_duration": 0.0,
+      "audio_mode": "original",
+      "audio_gain_db": 0.0,
+      "effects": []
+    }
+  ],
+  "audio_placements": [
+    {
+      "audio_id": "audio_bgm",
+      "audio_type": "music",
+      "track_id": "A2",
+      "source_path": "sprint9_output\\sprint9_demo.mp4",
+      "source_in": 0.0,
+      "source_out": 9.0,
+      "timeline_start": 0.0,
+      "timeline_duration": 45.0,
+      "volume": 0.4,
+      "fade_in": 2.0,
+      "fade_out": 3.0,
+      "ducking": true,
+      "sync_reference": "timeline_0",
+      "reason": "Background music"
+    },
+    {
+      "audio_id": "audio_ambience",
+      "audio_type": "ambience",
+      "track_id": "A3",
+      "source_path": "",
+      "source_in": 0.0,
+      "source_out": 45.0,
+      "timeline_start": 0.0,
+      "timeline_duration": 45.0,
+      "volume": 0.2,
+      "fade_in": 0.0,
+      "fade_out": 0.0,
+      "ducking": false,
+      "sync_reference": "timeline_0",
+      "reason": "Environmental ambience"
+    }
+  ],
+  "transitions": [
+    {
+      "transition_id": "trans_000",
+      "transition_type": "cross_dissolve",
+      "from_clip_index": 0,
+      "to_clip_index": 1,
+      "start_time": 4.0,
+      "duration": 1.0,
+      "from_clip_end": 5.0,
+      "to_clip_start": 0.0,
+      "parameters": {
+        "duration": 1.0,
+        "ease": "linear"
+      },
+      "priority": "recommended",
+      "reason": "Smooth cross dissolve from act_1 to act_1",
+      "status": "PLANNED"
+    },
+    {
+      "transition_id": "trans_001",
+      "transition_type": "cross_dissolve",
+      "from_clip_index": 1,
+      "to_clip_index": 2,
+      "start_time": 9.0,
+      "duration": 1.0,
+      "from_clip_end": 5.0,
+      "to_clip_start": 0.0,
+      "parameters": {
+        "duration": 1.0,
+        "ease": "linear"
+      },
+      "priority": "recommended",
+      "reason": "Smooth cross dissolve from act_1 to act_2",
+      "status": "PLANNED"
+    },
+    {
+      "transition_id": "trans_002",
+      "transition_type": "cross_dissolve",
+      "from_clip_index": 2,
+      "to_clip_index": 3,
+      "start_time": 12.0,
+      "duration": 1.0,
+      "from_clip_end": 3.0,
+      "to_clip_start": 0.0,
+      "parameters": {
+        "duration": 1.0,
+        "ease": "linear"
+      },
+      "priority": "recommended",
+      "reason": "Smooth cross dissolve from act_2 to act_2",
+      "status": "PLANNED"
+    },
+    {
+      "transition_id": "trans_003",
+      "transition_type": "cross_dissolve",
+      "from_clip_index": 3,
+      "to_clip_index": 4,
+      "start_time": 15.0,
+      "duration": 1.0,
+      "from_clip_end": 3.0,
+      "to_clip_start": 0.0,
+      "parameters": {
+        "duration": 1.0,
+        "ease": "linear"
+      },
+      "priority": "recommended",
+      "reason": "Smooth cross dissolve from act_2 to act_2",
+      "status": "PLANNED"
+    },
+    {
+      "transition_id": "trans_004",
+      "transition_type": "cross_dissolve",
+      "from_clip_index": 4,
+      "to_clip_index": 5,
+      "start_time": 18.0,
+      "duration": 1.0,
+      "from_clip_end": 3.0,
+      "to_clip_start": 0.0,
+      "parameters": {
+        "duration": 1.0,
+        "ease": "linear"
+      },
+      "priority": "recommended",
+      "reason": "Smooth cross dissolve from act_2 to act_3",
+      "status": "PLANNED"
+    },
+    {
+      "transition_id": "trans_005",
+      "transition_type": "cross_dissolve",
+      "from_clip_index": 5,
+      "to_clip_index": 6,
+      "start_time": 23.963,
+      "duration": 1.0,
+      "from_clip_end": 5.963,
+      "to_clip_start": 0.0,
+      "parameters": {
+        "duration": 1.0,
+        "ease": "linear"
+      },
+      "priority": "recommended",
+      "reason": "Smooth cross dissolve from act_3 to act_3",
+      "status": "PLANNED"
+    },
+    {
+      "transition_id": "trans_006",
+      "transition_type": "fade_out",
+      "from_clip_index": 6,
+      "to_clip_index": 7,
+      "start_time": 29.811999999999998,
+      "duration": 1.0,
+      "from_clip_end": 5.85,
+      "to_clip_start": 0.0,
+      "parameters": {
+        "duration": 1.0
+      },
+      "priority": "recommended",
+      "reason": "Fade out at end of seg_006",
+      "status": "PLANNED"
+    },
+    {
+      "transition_id": "trans_fade_out",
+      "transition_type": "fade_out",
+      "from_clip_index": 7,
+      "to_clip_index": null,
+      "start_time": 37.812,
+      "duration": 1.0,
+      "from_clip_end": 8.0,
+      "to_clip_start": 8.0,
+      "parameters": {
+        "fade_type": "out",
+        "color": "black"
+      },
+      "priority": "optional",
+      "reason": "Closing fade-out to black",
+      "status": "PLANNED"
+    }
+  ],
+  "titles": [
+    {
+      "title_id": "title_opening",
+      "content": "Mountain Journey",
+      "track_id": "V3",
+      "timeline_start": 0.0,
+      "duration": 3.0,
+      "entry_animation": "fade",
+      "exit_animation": "fade",
+      "position": "center",
+      "scale": 1.0,
+      "font_family": "serif",
+      "font_size": 48,
+      "font_color": "#FFFFFF",
+      "alignment": "center",
+      "margin": 25.0,
+      "safe_frame": true,
+      "reason": "Opening title from creative brief"
+    },
+    {
+      "title_id": "title_end",
+      "content": "Mountain Journey",
+      "track_id": "V3",
+      "timeline_start": 35.812,
+      "duration": 3.0,
+      "entry_animation": "fade",
+      "exit_animation": "fade",
+      "position": "center",
+      "scale": 1.0,
+      "font_family": "serif",
+      "font_size": 48,
+      "font_color": "#FFFFFF",
+      "alignment": "center",
+      "margin": 25.0,
+      "safe_frame": true,
+      "reason": "End credits"
+    },
+    {
+      "graphic_id": "graphic_end_credits",
+      "graphic_type": "end_credits",
+      "track_id": "V3",
+      "timeline_start": 35.812,
+      "duration": 3.0,
+      "position": "center",
+      "safe_frame": true,
+      "content": "End Credits",
+      "reason": "End credits graphic"
+    },
+    {
+      "graphic_id": "graphic_logo",
+      "graphic_type": "logo",
+      "track_id": "V2",
+      "timeline_start": 0.0,
+      "duration": 38.812,
+      "position": "top_right",
+      "safe_frame": true,
+      "content": "[Logo]",
+      "reason": "Channel logo placeholder"
+    }
+  ],
+  "effects": [
+    {
+      "effect_id": "light_leak_0",
+      "effect_type": "light_leak",
+      "target_type": "clip",
+      "target_id": "0",
+      "start_frame": 0,
+      "end_frame": 60,
+      "parameters": {
+        "intensity": 0.2,
+        "color": "warm",
+        "position": "center"
+      },
+      "required_capability": "overlay",
+      "execution_method": "blend_overlay",
+      "fallback": "none",
+      "processing_cost": "low",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "lens_flare_1",
+      "effect_type": "lens_flare",
+      "target_type": "clip",
+      "target_id": "1",
+      "start_frame": 150,
+      "end_frame": 300,
+      "parameters": {
+        "intensity": 0.15,
+        "position": "highlight",
+        "type": "optical",
+        "color": "white"
+      },
+      "required_capability": "optical_flare",
+      "execution_method": "lens_flare_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "cinematic_overlay_7",
+      "effect_type": "vintage",
+      "target_type": "clip",
+      "target_id": "7",
+      "start_frame": 908,
+      "end_frame": 1076,
+      "parameters": {
+        "intensity": 0.15,
+        "color": "sepia",
+        "opacity": 0.4
+      },
+      "required_capability": "color_overlay",
+      "execution_method": "blend_overlay",
+      "fallback": "none",
+      "processing_cost": "low",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_0",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "0",
+      "start_frame": 0,
+      "end_frame": 150,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_1",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "1",
+      "start_frame": 150,
+      "end_frame": 300,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_2",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "2",
+      "start_frame": 300,
+      "end_frame": 390,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_3",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "3",
+      "start_frame": 390,
+      "end_frame": 480,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_4",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "4",
+      "start_frame": 480,
+      "end_frame": 570,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_5",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "5",
+      "start_frame": 570,
+      "end_frame": 739,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_6",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "6",
+      "start_frame": 739,
+      "end_frame": 908,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_7",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "7",
+      "start_frame": 908,
+      "end_frame": 1076,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "light_leak_0_0",
+      "effect_type": "light_leak",
+      "target_type": "clip",
+      "target_id": "0",
+      "start_frame": 0,
+      "end_frame": 60,
+      "parameters": {
+        "intensity": 0.2,
+        "color": "warm",
+        "position": "center",
+        "duration": 2.0,
+        "fade_in": 0.5,
+        "fade_out": 0.5
+      },
+      "required_capability": "overlay_blend",
+      "execution_method": "blend_overlay_filter",
+      "fallback": "none",
+      "processing_cost": "low",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "lens_flare_1_0",
+      "effect_type": "lens_flare",
+      "target_type": "clip",
+      "target_id": "1",
+      "start_frame": 150,
+      "end_frame": 300,
+      "parameters": {
+        "intensity": 0.15,
+        "position": "highlight",
+        "type": "optical",
+        "color": "white",
+        "zoom": 1.0
+      },
+      "required_capability": "optical_flare",
+      "execution_method": "lens_flare_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "cinematic_overlay_7_0",
+      "effect_type": "vintage",
+      "target_type": "clip",
+      "target_id": "7",
+      "start_frame": 924,
+      "end_frame": 1164,
+      "parameters": {
+        "intensity": 0.15,
+        "color": "sepia",
+        "opacity": 0.4,
+        "duration": -1,
+        "start_time": 0.0
+      },
+      "required_capability": "color_overlay",
+      "execution_method": "blend_overlay_filter",
+      "fallback": "none",
+      "processing_cost": "low",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_0",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "0",
+      "start_frame": 0,
+      "end_frame": 150,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward",
+        "quality": "high"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_1",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "1",
+      "start_frame": 150,
+      "end_frame": 300,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward",
+        "quality": "high"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_2",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "2",
+      "start_frame": 300,
+      "end_frame": 390,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward",
+        "quality": "high"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_3",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "3",
+      "start_frame": 390,
+      "end_frame": 480,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward",
+        "quality": "high"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_4",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "4",
+      "start_frame": 480,
+      "end_frame": 570,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward",
+        "quality": "high"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_5",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "5",
+      "start_frame": 570,
+      "end_frame": 749,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward",
+        "quality": "high"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_6",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "6",
+      "start_frame": 749,
+      "end_frame": 924,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward",
+        "quality": "high"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "motion_blur_7",
+      "effect_type": "motion_blur",
+      "target_type": "clip",
+      "target_id": "7",
+      "start_frame": 924,
+      "end_frame": 1164,
+      "parameters": {
+        "shutter_angle": 180.0,
+        "blur_length": 1.0,
+        "direction": "forward",
+        "quality": "high"
+      },
+      "required_capability": "motion_blur",
+      "execution_method": "motion_blur_filter",
+      "fallback": "none",
+      "processing_cost": "medium",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "parallax_0",
+      "effect_type": "parallax",
+      "target_type": "clip",
+      "target_id": "0",
+      "start_frame": 0,
+      "end_frame": 150,
+      "parameters": {
+        "depth_factor": 1.1,
+        "horizontal_speed": 1.0,
+        "vertical_speed": 1.0,
+        "center_x": 0.5,
+        "center_y": 0.5
+      },
+      "required_capability": "parallax_composite",
+      "execution_method": "parallax_filter",
+      "fallback": "none",
+      "processing_cost": "high",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "parallax_1",
+      "effect_type": "parallax",
+      "target_type": "clip",
+      "target_id": "1",
+      "start_frame": 150,
+      "end_frame": 300,
+      "parameters": {
+        "depth_factor": 1.1,
+        "horizontal_speed": 1.0,
+        "vertical_speed": 1.0,
+        "center_x": 0.5,
+        "center_y": 0.5
+      },
+      "required_capability": "parallax_composite",
+      "execution_method": "parallax_filter",
+      "fallback": "none",
+      "processing_cost": "high",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "parallax_2",
+      "effect_type": "parallax",
+      "target_type": "clip",
+      "target_id": "2",
+      "start_frame": 300,
+      "end_frame": 390,
+      "parameters": {
+        "depth_factor": 1.1,
+        "horizontal_speed": 1.0,
+        "vertical_speed": 1.0,
+        "center_x": 0.5,
+        "center_y": 0.5
+      },
+      "required_capability": "parallax_composite",
+      "execution_method": "parallax_filter",
+      "fallback": "none",
+      "processing_cost": "high",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "parallax_3",
+      "effect_type": "parallax",
+      "target_type": "clip",
+      "target_id": "3",
+      "start_frame": 390,
+      "end_frame": 480,
+      "parameters": {
+        "depth_factor": 1.1,
+        "horizontal_speed": 1.0,
+        "vertical_speed": 1.0,
+        "center_x": 0.5,
+        "center_y": 0.5
+      },
+      "required_capability": "parallax_composite",
+      "execution_method": "parallax_filter",
+      "fallback": "none",
+      "processing_cost": "high",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "parallax_4",
+      "effect_type": "parallax",
+      "target_type": "clip",
+      "target_id": "4",
+      "start_frame": 480,
+      "end_frame": 570,
+      "parameters": {
+        "depth_factor": 1.1,
+        "horizontal_speed": 1.0,
+        "vertical_speed": 1.0,
+        "center_x": 0.5,
+        "center_y": 0.5
+      },
+      "required_capability": "parallax_composite",
+      "execution_method": "parallax_filter",
+      "fallback": "none",
+      "processing_cost": "high",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "parallax_5",
+      "effect_type": "parallax",
+      "target_type": "clip",
+      "target_id": "5",
+      "start_frame": 570,
+      "end_frame": 749,
+      "parameters": {
+        "depth_factor": 1.1,
+        "horizontal_speed": 1.0,
+        "vertical_speed": 1.0,
+        "center_x": 0.5,
+        "center_y": 0.5
+      },
+      "required_capability": "parallax_composite",
+      "execution_method": "parallax_filter",
+      "fallback": "none",
+      "processing_cost": "high",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "parallax_6",
+      "effect_type": "parallax",
+      "target_type": "clip",
+      "target_id": "6",
+      "start_frame": 749,
+      "end_frame": 924,
+      "parameters": {
+        "depth_factor": 1.1,
+        "horizontal_speed": 1.0,
+        "vertical_speed": 1.0,
+        "center_x": 0.5,
+        "center_y": 0.5
+      },
+      "required_capability": "parallax_composite",
+      "execution_method": "parallax_filter",
+      "fallback": "none",
+      "processing_cost": "high",
+      "status": "PLANNED"
+    },
+    {
+      "effect_id": "parallax_7",
+      "effect_type": "parallax",
+      "target_type": "clip",
+      "target_id": "7",
+      "start_frame": 924,
+      "end_frame": 1164,
+      "parameters": {
+        "depth_factor": 1.1,
+        "horizontal_speed": 1.0,
+        "vertical_speed": 1.0,
+        "center_x": 0.5,
+        "center_y": 0.5
+      },
+      "required_capability": "parallax_composite",
+      "execution_method": "parallax_filter",
+      "fallback": "none",
+      "processing_cost": "high",
+      "status": "PLANNED"
+    }
+  ],
+  "keyframes": [],
+  "audio_automation": [],
+  "validation": {
+    "status": "PENDING",
+    "report": null
+  },
+  "metadata": {
+    "creative_brief_id": "brief_phase9",
+    "story_structure_id": "story_phase9",
+    "generation_method": "timeline_engine",
+    "created_at": ""
+  }
+}

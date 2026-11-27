@@ -178,6 +178,26 @@ async def test_cache_survives_rename(music_dir, config, memory, mock_ai, tmp_pat
     assert record.file_name == "renamed_song.wav"  # path metadata refreshed
 
 
+async def test_analyze_library_without_optional_clap(music_dir, config, memory, mock_ai):
+    """Disabled CLAP must not download a model or leave tracks permanently partial."""
+    config.models.music_embedding.provider = "none"
+
+    count = await analyze_music_library(music_dir, config, memory, mock_ai)
+    assert count == 2
+
+    track = memory.get_music_track(music_track_id(music_dir / "calm_theme.wav"))
+    assert track is not None and track.analyzed_at
+    assert track.features.get("backend") == "librosa"
+    assert track.tags == []
+
+    clap = mock_ai.runtime._overrides["music_embedding"]
+    assert clap.audio_calls == 0 and clap.text_calls == 0
+
+    # A repeat run is fully cached and does not re-enter the disabled stage.
+    assert await analyze_music_library(music_dir, config, memory, mock_ai) == 0
+    assert clap.audio_calls == 0 and clap.text_calls == 0
+
+
 # ---------------------------------------------------------------------------
 # Selection integration
 

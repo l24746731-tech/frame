@@ -1,0 +1,43 @@
+{
+  "project_id": "proj_1652",
+  "title": "Create a cinematic travel film from my footage. Se",
+  "objective": "Create a cinematic travel film from my footage. Select the best shots, create a compelling story, use cinematic camera movements, apply professional colour grading, add animated titles, synchronize transitions to music and produce a polished final video.",
+  "creative_style": "Cinematic Travel Film",
+  "profile": "cinematic_travel",
+  "target_duration": 16.0,
+  "aspect_ratio": "16:9",
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "shot_selection_strategy": "story_aware",
+  "pacing": "moderate",
+  "camera_movements": [
+    "subtle_dolly",
+    "slow_pan"
+  ],
+  "visual_effects": [],
+  "colour_treatment": "warm",
+  "graphics": [
+    "opening_title",
+    "lower_third",
+    "credits"
+  ],
+  "music_style": "ambient",
+  "transitions": [
+    "cross_dissolve",
+    "fade_black"
+  ],
+  "output_format": "mp4",
+  "quality_requirements": {
+    "min_quality_score": 0.6,
+    "target_resolution": [
+      2560,
+      1080
+    ],
+    "target_fps": 30
+  },
+  "duration_limitation": "Source footage provides 16.1s total; 60s target not achievable with available clips",
+  "recommended_action": "Use additional footage or reduce target duration to 16s"
+}

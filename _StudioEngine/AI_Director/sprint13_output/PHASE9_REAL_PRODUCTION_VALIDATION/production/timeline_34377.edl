@@ -1,0 +1,38 @@
+TITLE: Mountain journey travel film
+FCM: NON-DROP FRAME
+
+001  AX       V     C        00:00:00:00 00:00:05:00 00:00:00:00 00:00:05:00
+* FROM CLIP NAME: 
+* COMMENT: [act_1] Selected for opening role
+
+002  AX       V     C        00:00:00:00 00:00:05:00 00:00:05:00 00:00:10:00
+* FROM CLIP NAME: 
+* COMMENT: [act_1] Selected for journey role
+
+003  AX       V     C        00:00:00:00 00:00:03:00 00:00:10:00 00:00:13:00
+* FROM CLIP NAME: 
+* COMMENT: [act_2] Selected for development role
+
+004  AX       V     C        00:00:00:00 00:00:03:00 00:00:13:00 00:00:16:00
+* FROM CLIP NAME: 
+* COMMENT: [act_2] Selected for highlight role
+
+005  AX       V     C        00:00:00:00 00:00:03:00 00:00:16:00 00:00:19:00
+* FROM CLIP NAME: 
+* COMMENT: [act_2] Selected for detail role
+
+006  AX       V     C        00:00:00:00 00:00:05:29 00:00:19:00 00:00:24:29
+* FROM CLIP NAME: 
+* COMMENT: [act_3] Selected for scenic role
+
+007  AX       V     C        00:00:00:00 00:00:05:26 00:00:24:29 00:00:30:24
+* FROM CLIP NAME: 
+* COMMENT: [act_3] Selected for audio role
+
+008  AX       V     C        00:00:00:00 00:00:08:00 00:00:30:24 00:00:38:24
+* FROM CLIP NAME: 
+* COMMENT: [act_4] Selected for ending role
+
+* BGM CLIP NAME: sprint9_demo.mp4
+* BGM GAIN: -7.9588 DB
+* BGM REASON: Background music

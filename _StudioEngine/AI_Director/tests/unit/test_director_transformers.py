@@ -95,7 +95,7 @@ async def test_generate_structured_repairs_invalid_output():
     # The failed attempt and the validation error are fed back.
     assert calls[1][-2]["role"] == "assistant"
     assert calls[1][-1]["role"] == "user"
-    assert "failed validation" in calls[1][-1]["content"]
+    assert "failed schema validation" in calls[1][-1]["content"]
 
 
 async def test_generate_structured_gives_up_after_max_attempts():

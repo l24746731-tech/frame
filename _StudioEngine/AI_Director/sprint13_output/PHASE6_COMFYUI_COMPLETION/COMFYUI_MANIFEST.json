@@ -1,0 +1,24 @@
+{
+  "component": "ComfyUI",
+  "status": "ACCEPTED",
+  "installation_path": "C:/davinci ai/_VideoProductionStudio/_StudioEngine/ComfyUI/",
+  "version": "0.45.0",
+  "python": "3.11",
+  "pytorch": "2.14.1+cu130",
+  "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "vram_total_gb": 8.52,
+  "models": [
+    {
+      "name": "SDXL Base 1.0",
+      "file": "sd_xl_base_1.0.safetensors",
+      "size_gb": 6.46,
+      "license": "OpenRAIL++-M"
+    }
+  ],
+  "api_endpoint": "http://127.0.0.1:8188",
+  "test_result": "PASS",
+  "generation_verified": true,
+  "output_file": "ComfyUI/output/FRAME_TEST_00001_.png",
+  "output_dimensions": "512x512",
+  "output_format": "PNG"
+}

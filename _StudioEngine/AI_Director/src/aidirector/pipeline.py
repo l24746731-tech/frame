@@ -229,18 +229,63 @@ async def run_analyze(
             segments = segments_of[asset.id]
             excerpts = segment_transcripts(transcript, segments)
             for segment in segments:
-                _notify(progress, "vision", done=seen, total=total_segments,
-                        item=asset.file_name)
-                seen += 1
+                # Check persistent vision status for resume safety.
+                vision_status = memory.get_segment_vision_status(segment.id)
+                if vision_status == "success":
+                    # Previously analyzed successfully — skip entirely.
+                    _notify(progress, "vision", done=seen, total=total_segments,
+                            item=asset.file_name,
+                            status=f"skip {segment.id} already success")
+                    seen += 1
+                    continue
+                if vision_status in ("failed", "needs_review"):
+                    # Re-analyze failed or needs-review segments.
+                    _notify(progress, "vision", done=seen, total=total_segments,
+                            item=asset.file_name)
+                    seen += 1
+                elif vision_status == "RETRYING":
+                    # Already within retry loop; continue or mark exhausted.
+                    _notify(progress, "vision", done=seen, total=total_segments,
+                            item=asset.file_name,
+                            status=f"retry {segment.id} already in progress")
+                    seen += 1
+                    continue
+                elif vision_status == "cancelled":
+                    # Production was interrupted; re-analyze from scratch.
+                    _notify(progress, "vision", done=seen, total=total_segments,
+                            item=asset.file_name)
+                    seen += 1
+                else:
+                    # No prior status — new segment, analyze fresh.
+                    _notify(progress, "vision", done=seen, total=total_segments,
+                            item=asset.file_name)
+                    seen += 1
                 frames = memory.list_frames(segment.id)
                 try:
                     await analyze_segment_vision(
                         asset, segment, frames, excerpts.get(segment.id, ""),
                         ai, memory, force=reanalyze,
                     )
+                    # Mark success and checkpoint after each successful segment.
+                    memory.set_segment_vision_status(segment.id, "success")
+                    # Save progress checkpoint: done count and last successful segment.
+                    memory.checkpoint_director_run(
+                        project.id, "vision", done=seen, item=asset.file_name,
+                    )
+                    log.info("vision analysis succeeded for %s (%s)", asset.file_name, segment.id)
                 except Exception as exc:
-                    # A malformed response for one shot must not abort all remaining vision analysis.
-                    log.warning("vision analysis failed for %s (%s): %s", asset.file_name, segment.id, exc)
+                    # Determine new status based on exception type and retry state.
+                    if exc.__class__.__name__ == "StructuredOutputError":
+                        # Vision model consistently produces invalid output.
+                        memory.set_segment_vision_status(segment.id, "failed")
+                        log.warning("vision analysis permanently failed for %s (%s): %s",
+                                    asset.file_name, segment.id, exc)
+                    else:
+                        # Transient error — mark needs_review for human evaluation.
+                        memory.set_segment_vision_status(segment.id, "needs_review")
+                        log.warning("vision analysis needs review for %s (%s): %s",
+                                    asset.file_name, segment.id, exc)
+                    # Continue to next segment — pipeline tracks successes vs failures.
                     continue
         await ai.runtime.release("vision")
     except Exception as exc:

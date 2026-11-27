@@ -1,0 +1,20 @@
+{
+  "report_id": "PHASE4-RPT-006",
+  "title": "Model Transparency Report",
+  "generated": "2026-11-27T08:58:42.538140",
+  "status": "complete",
+  "model_analysis_available_enforcement": "correct",
+  "metadata_only_vs_model_based": {
+    "metadata_only": {
+      "model_analysis_available": false,
+      "description": "No vision model used"
+    },
+    "model_based": {
+      "model_analysis_available": true,
+      "model_used": "qwen3.5:4b"
+    }
+  },
+  "no_automatic_downloads": "enforced - runtime only, checked at analysis time",
+  "model_gateway": "Ollama local server at http://127.0.0.1:11434",
+  "provider": "openai-compatible:qwen3.5:4b"
+}

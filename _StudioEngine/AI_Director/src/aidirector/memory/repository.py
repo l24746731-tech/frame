@@ -263,6 +263,54 @@ class MediaMemory:
             boundary_reasons=json.loads(r["boundary_reasons_json"]),
         )
 
+    def get_segment_vision_status(self, segment_id: str) -> str | None:
+        row = self.conn.execute(
+            "SELECT vision_status FROM segment_vision_status WHERE segment_id = ?",
+            (segment_id,),
+        ).fetchone()
+        if not row:
+            return None
+        return row["vision_status"]
+
+    def set_segment_vision_status(self, segment_id: str, status: str) -> None:
+        self.conn.execute(
+            """
+            INSERT INTO segment_vision_status (segment_id, vision_status)
+            VALUES (?, ?)
+            ON CONFLICT(segment_id) DO UPDATE SET vision_status = excluded.vision_status,
+                updated_at = datetime('now')
+            """,
+            (segment_id, status),
+        )
+        self.conn.commit()
+
+    def checkpoint_director_run(self, project_id: str, phase: str, done: int, item: str | None = None) -> None:
+        self.conn.execute(
+            """
+            INSERT INTO director_checkpoints (project_id, phase, done, item, created_at)
+            VALUES (?, ?, ?, ?, datetime('now'))
+            ON CONFLICT(project_id, phase) DO UPDATE SET
+                done = excluded.done, item = excluded.item, created_at = datetime('now')
+            """,
+            (project_id, phase, done, item),
+        )
+        self.conn.commit()
+
+    def list_director_checkpoints(self, project_id: str) -> list[dict]:
+        rows = self.conn.execute(
+            """
+            SELECT project_id, phase, done, item, created_at FROM director_checkpoints
+            WHERE project_id = ?
+            ORDER BY created_at DESC LIMIT 1
+            """,
+            (project_id,),
+        ).fetchall()
+        return [
+            {"project_id": r["project_id"], "phase": r["phase"],
+             "done": r["done"], "item": r["item"], "created_at": r["created_at"]}
+            for r in rows
+        ]
+
     def list_project_segments(self, project_id: str) -> list[SegmentRecord]:
         # Chronological where recording times exist (ISO strings sort
         # lexicographically); file name is the fallback ordering.

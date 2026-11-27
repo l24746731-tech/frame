@@ -1,0 +1,24 @@
+{
+  "report_id": "PHASE4-RPT-002",
+  "title": "Visual Analysis Report",
+  "generated": "2026-11-27T08:58:42.537140",
+  "status": "complete",
+  "model_analysis_available": true,
+  "model_used": "qwen3.5:4b (Ollama local)",
+  "analysis_results": {
+    "description": "A solid blue screen with no visible content, subjects, or action.",
+    "shot_type": "Medium shot",
+    "lighting": "Unknown lighting",
+    "visual_mood": "cool",
+    "dominant_colours": [],
+    "confidence": 0.8,
+    "provenance": [
+      {
+        "step": "vision_model_analysis",
+        "tool": "qwen3.5-vl",
+        "model_analysis_available": true
+      }
+    ]
+  },
+  "transparency_notes": "model_analysis_available flag correctly set to True when model analysis performed, False when degraded to metadata-only"
+}

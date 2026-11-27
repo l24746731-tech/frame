@@ -110,8 +110,7 @@ class StoryboardAndAnimaticManager:
         """Render a fast, lightweight animatic preview MP4 for pacing verification."""
         target = output_file or (self.output_dir / f"animatic_{project_id}.mp4")
 
-        concat_txt = self.output_dir / f"animatic_concat_{project_id}.txt"
-        lines = [f"file '{str(sf.resolve()).replace('\\', '/')}'" for sf in shot_files]
+        lines = [str(sf.resolve()).replace('\\', '/') for sf in shot_files]
         concat_txt.write_text("\n".join(lines), encoding="utf-8")
 
         cmd = [

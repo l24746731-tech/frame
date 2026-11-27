@@ -1,0 +1,42 @@
+{
+  "sprint": 9,
+  "title": "Advanced Motion Graphics, Transitions and Sound Design",
+  "date": "2026-11-26 22:36",
+  "output_file": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint9_output\\sprint9_demo.mp4",
+  "file_size_bytes": 177803,
+  "video_info": {
+    "resolution": "1920x1080",
+    "fps": "30/1",
+    "codec": "h264",
+    "duration": "9.000000",
+    "has_audio": true,
+    "audio_codec": "aac",
+    "audio_channels": 2,
+    "audio_sample_rate": "48000"
+  },
+  "processing_time_seconds": 10.88,
+  "components": {
+    "motion_graphics": {
+      "title": "success",
+      "lower_third": "success",
+      "kinetic_typography": "success",
+      "credits": "success"
+    },
+    "transitions": {
+      "clip_count": 3,
+      "transition_type": "cross_dissolve"
+    },
+    "audio": {
+      "analysis": "success",
+      "normalization": "success"
+    },
+    "ai_director": {
+      "status": "completed",
+      "operations": 6
+    }
+  },
+  "hardware": {
+    "gpu": "NVIDIA RTX 5070 Laptop, 8GB VRAM",
+    "ram": "24GB"
+  }
+}

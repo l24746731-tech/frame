@@ -1,0 +1,43 @@
+{
+  "project_id": "proj_8038",
+  "method": "ffprobe + FFmpeg scdet + OpenCV Laplacian/luma/clipping (no VLM)",
+  "assets": [
+    {
+      "path": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\01_Intermediates\\shot_01.mov",
+      "name": "shot_01.mov",
+      "duration": 5.0,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "video_codec": "prores",
+      "has_audio": true,
+      "scene_break_count": 0,
+      "candidate_shots": 1
+    },
+    {
+      "path": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\01_Intermediates\\shot_05.mov",
+      "name": "shot_05.mov",
+      "duration": 5.3,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "video_codec": "prores",
+      "has_audio": true,
+      "scene_break_count": 0,
+      "candidate_shots": 1
+    },
+    {
+      "path": "C:\\davinci ai\\_VideoProductionStudio\\03_Production\\The_Way_to_the_Clouds\\01_Intermediates\\shot_10.mov",
+      "name": "shot_10.mov",
+      "duration": 5.8,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "video_codec": "prores",
+      "has_audio": true,
+      "scene_break_count": 0,
+      "candidate_shots": 1
+    }
+  ],
+  "candidate_shot_count": 3
+}

@@ -1,0 +1,146 @@
+{
+  "project_id": "proj_1652",
+  "brief": "Create a cinematic travel film from my footage. Select the best shots, create a compelling story, use cinematic camera movements, apply professional colour grading, add animated titles, synchronize transitions to music and produce a polished final video.",
+  "profile": "cinematic_travel",
+  "footage": [
+    "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\shot_01.mp4",
+    "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\shot_05.mp4",
+    "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\shot_10.mp4"
+  ],
+  "stages": [
+    {
+      "name": "media_analysis",
+      "description": "Analyze media library",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 0.13399410247802734,
+      "outputs": {}
+    },
+    {
+      "name": "shot_selection",
+      "description": "Select best shots",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 0.0,
+      "outputs": {}
+    },
+    {
+      "name": "story_structure",
+      "description": "Build story structure",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 0.0,
+      "outputs": {}
+    },
+    {
+      "name": "timeline_compilation",
+      "description": "Compile timeline",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 0.0,
+      "outputs": {}
+    },
+    {
+      "name": "cinematography",
+      "description": "Apply cinematography",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 0.0,
+      "outputs": {}
+    },
+    {
+      "name": "vfx",
+      "description": "Apply VFX",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 0.0,
+      "outputs": {}
+    },
+    {
+      "name": "colour_grading",
+      "description": "Apply colour grading",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 0.0,
+      "outputs": {}
+    },
+    {
+      "name": "motion_graphics",
+      "description": "Add motion graphics",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 0.0,
+      "outputs": {}
+    },
+    {
+      "name": "transitions",
+      "description": "Apply transitions",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 0.0,
+      "outputs": {}
+    },
+    {
+      "name": "sound_design",
+      "description": "Design audio",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 0.0,
+      "outputs": {}
+    },
+    {
+      "name": "rendering",
+      "description": "Render final video",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 1.22719407081604,
+      "outputs": {
+        "final_video": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output/final_cinematic.mp4"
+      }
+    },
+    {
+      "name": "quality_control",
+      "description": "Quality control",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 0.0,
+      "outputs": {}
+    },
+    {
+      "name": "preview",
+      "description": "Generate preview",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 0.0,
+      "outputs": {}
+    },
+    {
+      "name": "export",
+      "description": "Export final deliverable",
+      "status": "SUCCEEDED",
+      "progress": 1.0,
+      "error": null,
+      "duration": 0.0,
+      "outputs": {}
+    }
+  ],
+  "outputs": {
+    "final_video": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\final_cinematic.mp4",
+    "opening_title": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\opening_title.mp4",
+    "lower_third": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\lower_third.mp4",
+    "audio": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\normalized_audio.wav"
+  }
+}

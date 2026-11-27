@@ -628,10 +628,12 @@ function renderMusicCard(){
     </div>`;
   const q = k => div.querySelector(`[data-k="${k}"]`);
   q("mEnabled").onchange = e => { m.enabled = e.target.checked; setDirty(true); };
+  let gainCommit = null;
   q("mGain").oninput = e => {
     m.gain_db = parseFloat(e.target.value);
-    q("mGainVal").textContent = `${m.gain_db} dB`;
-    setDirty(true);
+    q("mGainVal").textContent = `${m.gain_db} dB`;   // immediate visual feedback
+    clearTimeout(gainCommit);
+    gainCommit = setTimeout(() => setDirty(true), 200);  // debounced plan commit
   };
   q("mDuck").onchange = e => { m.ducking = e.target.checked; setDirty(true); };
   q("mChange").onclick = openMusicLibrary;
@@ -959,7 +961,9 @@ async function loadMemory(){
 // --- save / render ---------------------------------------------------
 
 $("saveBtn").onclick = async () => {
+  if ($("saveBtn").disabled) return;   // prevent duplicate submissions
   try{
+    $("saveBtn").disabled = true;
     note("保存中…");
     const body = { clips: plan.clips.map(c=>c.clip), music: plan.music, feedback };
     const res = await api(`/api/plans/${planId}/save`, {
@@ -970,6 +974,7 @@ $("saveBtn").onclick = async () => {
     await loadProject();
     await loadPlan(res.plan_id);
   }catch(e){ note(""); alert("保存できません:\n" + e.message); }
+  finally { $("saveBtn").disabled = false; }
 };
 
 // --- rename ------------------------------------------------------------
@@ -1329,7 +1334,9 @@ $("exportSel").onchange = () => {
 };
 
 $("renderBtn").onclick = async () => {
+  if ($("renderBtn").disabled) return;   // prevent duplicate submissions
   if(dirty && !confirm("未保存の変更はレンダリングに反映されません。現在の保存済みプランでレンダリングしますか?")) return;
+  $("renderBtn").disabled = true;
   await api(`/api/plans/${planId}/render`, {method:"POST"});
   pollRender();
 };
@@ -1338,10 +1345,17 @@ function pollRender(){
   clearTimeout(pollTimer);
   $("renderState").textContent = "レンダリング中…";
   const tick = async () => {
-    const st = await api(`/api/plans/${planId}/render/status`);
+    let st;
+    try { st = await api(`/api/plans/${planId}/render/status`); }
+    catch (err) {
+      $("renderState").textContent = "サーバーとの接続を切断しました。再試行中…";
+      $("renderBtn").disabled = false;
+      pollTimer = setTimeout(tick, 3000);
+      return;
+    }
     if(st.status === "running"){ pollTimer = setTimeout(tick, 2000); return; }
-    if(st.status === "failed"){ $("renderState").textContent = "失敗: " + st.error; return; }
-    if(st.status === "done"){ updatePreviewLink(true); }
+    if(st.status === "failed"){ $("renderState").textContent = "失敗: " + st.error; $("renderBtn").disabled = false; return; }
+    if(st.status === "done"){ $("renderBtn").disabled = false; updatePreviewLink(true); }
   };
   tick();
 }
@@ -1422,6 +1436,8 @@ function initCreate(projects){
       $("createPanel").classList.add("open");
       $("jobError").textContent = "前回の作成が失敗しています:\n" + (st.error || "不明なエラー");
     }
+  }).catch(()=>{
+    $("status").textContent = "AI Director サーバーに接続できません。";
   }).catch(()=>{});
 }
 
@@ -1486,6 +1502,11 @@ async function startCreate(){
     canvas: $("cfCanvas").value,
   };
   if(!body.footage_path){ alert("素材パスを入力してください"); return; }
+  const badge = $("runBadge");
+  if(badge.classList.contains("on")){
+    alert("作成ジョブが実行中です。完了するまでお待ちください。");   // no duplicate submissions
+    return;
+  }
   try{
     await api("/api/create", {
       method:"POST", headers:{"Content-Type":"application/json"},
@@ -1518,7 +1539,15 @@ function renderPhases(current){
 function pollCreate(){
   clearTimeout(createPolling);
   const tick = async () => {
-    const st = await api("/api/create/status");
+    let st;
+    try {
+      st = await api("/api/create/status");
+      $("status").textContent = "";   // connection restored
+    } catch (err) {
+      $("status").textContent = "サーバーとの接続を切断しました。再接続を試行しています…";
+      createPolling = setTimeout(tick, 3000);
+      return;
+    }
     renderPhases(st.phase);
     const pr = st.progress;
     const box = $("phaseProgress");

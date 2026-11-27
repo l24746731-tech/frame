@@ -1,0 +1,5 @@
+{
+  "grade_filter": "eq=contrast=1.04:saturation=0.88:gamma=1.03,colorbalance=rs=0.025:gs=0.006:bs=-0.025",
+  "output_colour_space": "BT.709 SDR",
+  "clips": 3
+}

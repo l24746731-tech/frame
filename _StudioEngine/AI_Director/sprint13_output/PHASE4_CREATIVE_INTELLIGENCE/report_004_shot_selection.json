@@ -1,0 +1,25 @@
+{
+  "report_id": "PHASE4-RPT-004",
+  "title": "Shot Selection Intelligence Report",
+  "generated": "2026-11-27T08:58:42.537140",
+  "status": "complete",
+  "total_shots_analyzed": 1,
+  "mandatory_selections": 1,
+  "recommended_selections": 1,
+  "shot_ranking": [
+    {
+      "rank": 1,
+      "scene_id": "scene_001",
+      "story_relevance": 1.0,
+      "quality": "fair",
+      "composition_score": 0.65,
+      "narrative_value": "landmark"
+    }
+  ],
+  "key_recommendations": [
+    "Opening shot: scene_001 (establishing shot, top story relevance)",
+    "Key narrative moment at 0.0s",
+    "Shot type diversity: Establishing shot, Medium shot"
+  ],
+  "quality_assessment": "1 high-quality shot analyzed (EXCELLENT technical quality)"
+}

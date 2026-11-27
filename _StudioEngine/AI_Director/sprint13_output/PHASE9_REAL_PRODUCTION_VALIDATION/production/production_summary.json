@@ -1,0 +1,17 @@
+{
+  "timeline_id": "timeline_34377",
+  "duration": 38.812,
+  "clip_count": 8,
+  "video_tracks": 4,
+  "audio_tracks": 5,
+  "transitions": 8,
+  "titles": 4,
+  "effects": 30,
+  "validation_status": "PENDING",
+  "exports": {
+    "json": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377_timeline.json",
+    "edl": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377.edl",
+    "fcpxml": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377.fcpxml",
+    "otio": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377.otio"
+  }
+}

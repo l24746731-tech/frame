@@ -17,7 +17,14 @@ from ...config import ModelEndpointConfig
 from ...errors import ProviderError, StructuredOutputError
 from ...logging import get_logger
 from ..schemas import ImageInput, VisionAnalysis, VisionContext
-from ._http import chat_completion, extract_json_object, image_to_data_url, make_client
+from ._http import (
+    chat_completion,
+    extract_json_object,
+    image_to_data_url,
+    is_local_ollama,
+    make_client,
+    unload_ollama_model,
+)
 
 log = get_logger("provider.vision")
 
@@ -68,7 +75,9 @@ class OpenAICompatibleVisionProvider:
         self._client: httpx.AsyncClient | None = None
         self.name = f"openai-compatible:{cfg.model}"
         self.prompt_version = _PROMPT_VERSION
-        self.gpu_resident = False
+        # Local Ollama is an external process, but it still occupies this
+        # machine's only GPU. Remote HTTP endpoints remain non-resident.
+        self.gpu_resident = is_local_ollama(cfg)
 
     async def load(self) -> None:
         self._client = make_client(self._cfg)
@@ -77,6 +86,8 @@ class OpenAICompatibleVisionProvider:
         if self._client is not None:
             await self._client.aclose()
             self._client = None
+        if self.gpu_resident:
+            await unload_ollama_model(self._cfg)
 
     async def analyze_segment(
         self, images: list[ImageInput], context: VisionContext

@@ -1,0 +1,112 @@
+{
+  "sprint": 10,
+  "status": "completed",
+  "outputs_verified": {
+    "final_sdr": true,
+    "cinematic_grade": true,
+    "lut_applied": true,
+    "lut_file": true
+  },
+  "colour_qc": {
+    "overall_score": 0.403,
+    "metrics": {
+      "exposure_consistency": {
+        "consistency_score": 0.41,
+        "avg_deviation": 0.1179,
+        "max_deviation": 0.234,
+        "frames_analyzed": 3,
+        "status": "poor"
+      },
+      "wb_consistency": {
+        "consistency_score": 0.0,
+        "avg_deviation": 0.3555,
+        "frames_analyzed": 3,
+        "status": "poor"
+      },
+      "skin_tone_consistency": {
+        "consistency_score": 0.646,
+        "avg_skin_score": 0.6,
+        "std_skin_score": 0.177,
+        "frames_with_skin": 3,
+        "frames_analyzed": 3,
+        "status": "fair"
+      },
+      "highlight_clipping": {
+        "score": 1.0,
+        "avg_clipping_ratio": 0.0,
+        "max_clipping_ratio": 0.0,
+        "frames_with_clipping": 0,
+        "total_frames": 3,
+        "status": "excellent"
+      },
+      "shadow_detail": {
+        "score": 0.239,
+        "avg_crushed_ratio": 0.038,
+        "max_crushed_ratio": 0.0944,
+        "frames_with_crushing": 2,
+        "total_frames": 3,
+        "status": "poor"
+      },
+      "saturation_consistency": {
+        "consistency_score": 0.227,
+        "avg_deviation": 0.1545,
+        "reference_saturation": 0.533,
+        "frames_analyzed": 3,
+        "status": "poor"
+      },
+      "shot_matching": {
+        "before_consistency": 0.0,
+        "after_consistency": 0.0,
+        "improvement": 0.0,
+        "improved": false,
+        "status": "no_improvement"
+      },
+      "temporal_colour": {
+        "consistency_score": 0.0,
+        "avg_frame_change": 59.41,
+        "max_frame_change": 59.66,
+        "std_frame_change": 0.24,
+        "flicker_frames": 0,
+        "flicker_ratio": 0.0,
+        "drift_magnitude": 5.49,
+        "drift_score": 0.0,
+        "status": "poor"
+      },
+      "hdr_sdr_integrity": {
+        "score": 0.8,
+        "min_value": 0,
+        "max_value": 255,
+        "target_space": "rec709",
+        "all_in_range": false,
+        "frames_analyzed": 3,
+        "status": "good"
+      }
+    },
+    "grades": {
+      "exposure": "poor",
+      "white_balance": "poor",
+      "skin_tone": "fair",
+      "highlights": "excellent",
+      "shadows": "poor",
+      "saturation": "poor",
+      "shot_matching": "no_improvement",
+      "temporal": "poor",
+      "hdr_sdr": "good"
+    },
+    "recommendations": [
+      "Improve shot matching for better project consistency"
+    ],
+    "status": "fair"
+  },
+  "hdr_verification": {
+    "status": "success",
+    "is_genuine_hdr": false,
+    "hdr_format": null,
+    "color_transfer": "iec61966-2-1",
+    "color_primaries": "bt709",
+    "color_space": "unknown",
+    "bit_depth": "10",
+    "pix_fmt": "yuv422p10le",
+    "recommendation": "Use SDR workflow (source is SDR)"
+  }
+}

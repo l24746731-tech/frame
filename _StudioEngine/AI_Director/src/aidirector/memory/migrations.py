@@ -132,16 +132,35 @@ _MIGRATIONS: list[str] = [
         id INTEGER PRIMARY KEY AUTOINCREMENT,
         plan_id TEXT NOT NULL REFERENCES edit_plans(id),
         decision_idx INTEGER,
-        action TEXT NOT NULL,             -- accept | reject | trim | extend | shorten | reorder | replace
+        action TEXT NOT NULL,             -- accept | reject | trim | extend | shorten | reorder | replace | analyze | review
         reason TEXT,
         created_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
     """,
-    # v2 — user-editable display name for edit plans
+    # v2 — per-segment vision analysis status (AGENT.md §66/§78)
+    """
+    CREATE TABLE IF NOT EXISTS segment_vision_status (
+        segment_id TEXT PRIMARY KEY REFERENCES segments(id),
+        vision_status TEXT NOT NULL DEFAULT 'failed',     -- success | RETRYING | failed | needs_review | cancelled
+        updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+    );
+    """,
+    # v3 — director run checkpoints for resume / checkpoint-based progress (AGENT.md §78)
+    """
+    CREATE TABLE IF NOT EXISTS director_checkpoints (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        project_id TEXT NOT NULL REFERENCES projects(id),
+        phase TEXT NOT NULL,              -- ingest | speech | vision | embedding | director
+        done INTEGER NOT NULL,            -- number of segments/completed items
+        item TEXT,                        -- last item processed
+        created_at TEXT NOT NULL DEFAULT (datetime('now'))
+    );
+    """,
+    # v4 — user-editable display name for edit plans
     """
     ALTER TABLE edit_plans ADD COLUMN name TEXT;
     """,
-    # v3 — global music-library analysis cache, keyed by content hash so it
+    # v5 — global music-library analysis cache, keyed by content hash so it
     # survives renames and is shared across projects. CLAP vectors live in
     # the embeddings table (owner_type='music', owner_id=music_tracks.id).
     """
@@ -160,17 +179,107 @@ _MIGRATIONS: list[str] = [
         created_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
     """,
+    # v6 — repair schema drift from pre-existing FRAME Studio builds. Some
+    # earlier releases created these tables outside the versioned migration
+    # sequence, while schema_version advanced. Keep this migration additive.
+    """
+    CREATE TABLE IF NOT EXISTS segment_vision_status (
+        segment_id TEXT NOT NULL REFERENCES segments(id),
+        vision_status TEXT NOT NULL DEFAULT 'failed',
+        updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+    );
+
+    CREATE TABLE IF NOT EXISTS director_checkpoints (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        project_id TEXT NOT NULL REFERENCES projects(id),
+        phase TEXT NOT NULL,
+        done INTEGER NOT NULL,
+        item TEXT,
+        created_at TEXT NOT NULL DEFAULT (datetime('now'))
+    );
+
+    DELETE FROM segment_vision_status AS older
+    WHERE EXISTS (
+        SELECT 1 FROM segment_vision_status AS newer
+        WHERE newer.segment_id = older.segment_id
+          AND (
+            COALESCE(newer.updated_at, '') > COALESCE(older.updated_at, '')
+            OR (
+              COALESCE(newer.updated_at, '') = COALESCE(older.updated_at, '')
+              AND newer.rowid > older.rowid
+            )
+          )
+    );
+
+    DELETE FROM director_checkpoints AS older
+    WHERE EXISTS (
+        SELECT 1 FROM director_checkpoints AS newer
+        WHERE newer.project_id = older.project_id
+          AND newer.phase = older.phase
+          AND (
+            COALESCE(newer.created_at, '') > COALESCE(older.created_at, '')
+            OR (
+              COALESCE(newer.created_at, '') = COALESCE(older.created_at, '')
+              AND newer.rowid > older.rowid
+            )
+          )
+    );
+
+    CREATE UNIQUE INDEX IF NOT EXISTS idx_segment_vision_status_segment_id
+        ON segment_vision_status(segment_id);
+    CREATE UNIQUE INDEX IF NOT EXISTS idx_director_checkpoints_project_phase
+        ON director_checkpoints(project_id, phase);
+    """,
 ]
 
 
+def _table_exists(conn: sqlite3.Connection, table: str) -> bool:
+    row = conn.execute(
+        "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = ?",
+        (table,),
+    ).fetchone()
+    return row is not None
+
+
+def _column_exists(conn: sqlite3.Connection, table: str, column: str) -> bool:
+    if not _table_exists(conn, table):
+        return False
+    return any(row["name"] == column for row in conn.execute(
+        f"PRAGMA table_info({table})"
+    ))
+
+
 def apply_migrations(conn: sqlite3.Connection) -> None:
+    """Apply numbered migrations and tolerate known legacy schema drift.
+
+    FRAME Studio has had additive features introduced by separate sprints.
+    Older databases can therefore contain a column/table before the matching
+    migration number was recorded. Treat those objects as already applied,
+    then use v6 to repair the missing reliability tables/indexes.
+    """
     conn.execute(
         "CREATE TABLE IF NOT EXISTS schema_version (version INTEGER NOT NULL)"
     )
     row = conn.execute("SELECT MAX(version) AS v FROM schema_version").fetchone()
     current = row["v"] or 0
+
     for version, script in enumerate(_MIGRATIONS, start=1):
-        if version > current:
+        if version <= current:
+            continue
+
+        # v4 was shipped before all installations recorded it. Never try to
+        # add edit_plans.name twice when a sprint already created the column.
+        if version == 4 and _column_exists(conn, "edit_plans", "name"):
+            pass
+        # v5's table may likewise have been created by the music sprint.
+        elif version == 5 and _table_exists(conn, "music_tracks"):
+            pass
+        else:
             conn.executescript(script)
-            conn.execute("INSERT INTO schema_version (version) VALUES (?)", (version,))
+
+        conn.execute(
+            "INSERT INTO schema_version (version) VALUES (?)", (version,)
+        )
+        current = version
+
     conn.commit()

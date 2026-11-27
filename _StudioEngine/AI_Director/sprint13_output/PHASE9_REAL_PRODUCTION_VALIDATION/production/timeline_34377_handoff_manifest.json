@@ -1,0 +1,113 @@
+{
+  "timeline_id": "timeline_34377",
+  "project_id": "project_5044",
+  "status": "READY_FOR_PRODUCTION",
+  "validation": {
+    "overall_status": "WARNING",
+    "has_errors": false,
+    "has_warnings": true,
+    "source_limited": true,
+    "source_limited_note": "Available source provides 35.9s but target duration is 45.0s. Timeline will be 35.9s (80% of target).",
+    "result_count": 51
+  },
+  "timeline_summary": {
+    "duration": 38.812,
+    "target_duration": 45.0,
+    "actual_duration": 38.812,
+    "frame_rate": 30.0,
+    "resolution": "1920x1080",
+    "aspect_ratio": "16:9",
+    "clip_count": 8,
+    "video_track_count": 4,
+    "audio_track_count": 5,
+    "transition_count": 8,
+    "title_count": 4,
+    "effect_count": 30,
+    "audio_placement_count": 2
+  },
+  "exports": {
+    "json": {
+      "path": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377_timeline.json",
+      "validation": {
+        "format": "json",
+        "path": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377_timeline.json",
+        "exists": true,
+        "non_empty": true,
+        "valid_structure": true,
+        "errors": [],
+        "file_size_bytes": 29533
+      }
+    },
+    "edl": {
+      "path": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377.edl",
+      "validation": {
+        "format": "edl",
+        "path": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377.edl",
+        "exists": true,
+        "non_empty": true,
+        "valid_structure": true,
+        "errors": [],
+        "file_size_bytes": 1320
+      }
+    },
+    "fcpxml": {
+      "path": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377.fcpxml",
+      "validation": {
+        "format": "fcpxml",
+        "path": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377.fcpxml",
+        "exists": true,
+        "non_empty": true,
+        "valid_structure": true,
+        "errors": [],
+        "file_size_bytes": 2834
+      }
+    },
+    "otio": {
+      "path": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377.otio",
+      "validation": {
+        "format": "otio",
+        "path": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377.otio",
+        "exists": true,
+        "non_empty": true,
+        "valid_structure": true,
+        "errors": [],
+        "file_size_bytes": 9226
+      }
+    }
+  },
+  "executor_instructions": {
+    "resolve": {
+      "format": "FCPXML",
+      "path": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377.fcpxml",
+      "note": "Import FCPXML into DaVinci Resolve. Verify media paths point to original camera files."
+    },
+    "ffmpeg": {
+      "format": "JSON manifest + EDL",
+      "json_path": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377_timeline.json",
+      "edl_path": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377.edl",
+      "note": "Use JSON manifest for render parameters. Use EDL for clip assembly order."
+    },
+    "production_renderer": {
+      "format": "JSON manifest",
+      "path": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377_timeline.json",
+      "note": "Feed JSON manifest to production_render.py render pipeline."
+    },
+    "dag_orchestrator": {
+      "format": "JSON manifest",
+      "path": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production\\timeline_34377_timeline.json",
+      "note": "Timeline ID and export paths can be used as stage outputs in the DAG.",
+      "timeline_compilation_stage_output": {
+        "timeline_id": "timeline_34377",
+        "export_dir": "sprint13_output\\PHASE9_REAL_PRODUCTION_VALIDATION\\production",
+        "formats": [
+          "json",
+          "edl",
+          "fcpxml",
+          "otio"
+        ]
+      }
+    }
+  },
+  "approval_required": false,
+  "next_phase": "Phase 6 - Production execution and rendering"
+}

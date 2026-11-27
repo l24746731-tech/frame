@@ -1,0 +1,23 @@
+{
+  "master_path": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\test_fix\\06_Master\\FRAME_Studio_Master_Draft.mp4",
+  "duration": 16.1,
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 2560,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "color_transfer": "iec61966-2-1",
+    "color_primaries": "bt709",
+    "avg_frame_rate": "30/1"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "avg_frame_rate": "0/0"
+  },
+  "size_bytes": 11280094
+}

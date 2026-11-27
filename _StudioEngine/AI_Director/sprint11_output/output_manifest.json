@@ -1,0 +1,72 @@
+{
+  "project_id": "proj_1652",
+  "outputs": {
+    "final_video": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\final_cinematic.mp4",
+    "opening_title": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\opening_title.mp4",
+    "lower_third": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\lower_third.mp4",
+    "audio": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\normalized_audio.wav",
+    "graded_footage": "C:\\davinci ai\\_VideoProductionStudio\\_StudioEngine\\AI_Director\\sprint11_output\\graded_footage.mp4"
+  },
+  "files": [
+    {
+      "name": "background_music.wav",
+      "size": 2880078
+    },
+    {
+      "name": "concat_list.txt",
+      "size": 297
+    },
+    {
+      "name": "concatenated.mp4",
+      "size": 8563517
+    },
+    {
+      "name": "final_cinematic.mp4",
+      "size": 8611050
+    },
+    {
+      "name": "graded_footage.mp4",
+      "size": 538188
+    },
+    {
+      "name": "lower_third.mp4",
+      "size": 20171
+    },
+    {
+      "name": "normalized_audio.wav",
+      "size": 2880078
+    },
+    {
+      "name": "opening_title.mp4",
+      "size": 22327
+    },
+    {
+      "name": "production_plan.json",
+      "size": 1116
+    },
+    {
+      "name": "shot_01.mp4",
+      "size": 412479
+    },
+    {
+      "name": "shot_05.mp4",
+      "size": 3515722
+    },
+    {
+      "name": "shot_10.mp4",
+      "size": 4637963
+    },
+    {
+      "name": "stage_execution_report.json",
+      "size": 3799
+    },
+    {
+      "name": "timeline_instructions.json",
+      "size": 4332
+    },
+    {
+      "name": "transitioned.mp4",
+      "size": 1626082
+    }
+  ]
+}
